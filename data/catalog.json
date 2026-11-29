@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T14:49:38.734740+00:00",
-  "total_channels": 401,
+  "updated_at": "2026-11-29T14:50:04.272668+00:00",
+  "total_channels": 402,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -2513,6 +2513,14 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/CANCAO_NOVA/index.m3u8"
+    },
+    {
+      "id": "TVCaravelas.br@SD",
+      "name": "TV Caravelas (1080p)",
+      "logo": "https://i.imgur.com/naVyW1Z.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8"
     },
     {
       "id": "TVCarioca.br@SD",
