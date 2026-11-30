@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:51:46.572211+00:00",
+  "updated_at": "2026-11-30T17:57:24.320880+00:00",
   "total_channels": 265,
   "channels": [
     {
@@ -80,17 +80,6 @@
       "format": "hls"
     },
     {
-      "id": "ArarunaTV.br@SD",
-      "name": "Araruna TV (614p)",
-      "logo": "https://i.imgur.com/jl39ula.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "AratuOn.br@SD",
       "name": "Aratu On (1080p)",
       "logo": "https://i.imgur.com/Ht4jCab.png",
@@ -168,17 +157,6 @@
       "format": "hls"
     },
     {
-      "id": "BoasNovas.br@SD",
-      "name": "Boas Novas (1080p)",
-      "logo": "https://i.imgur.com/ZqhizdP.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "BobEsponjaCalcaQuadrada.us@BR",
       "name": "Bob Esponja Calca Quadrada (720p)",
       "logo": "https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG.png",
@@ -240,6 +218,17 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "CanalSete.br@SD",
+      "name": "Canal Sete (1080p)",
+      "logo": "https://i.imgur.com/0cq0BPp.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -1048,17 +1037,6 @@
       "format": "hls"
     },
     {
-      "id": "NickOnlineBobEsponja.br@HD",
-      "name": "NickOnline Bob Esponja [Not 24/7]",
-      "logo": "https://x1colegal.com/nickonlinebobesponja.png",
-      "category": "Animation;Kids",
-      "source": "iptv-org",
-      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 218,
-      "format": "hls"
-    },
-    {
       "id": "NickOnline.br@HD",
       "name": "NickOnline HD (720p)",
       "logo": "https://x1colegal.com/logo.png",
@@ -1143,7 +1121,7 @@
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8",
       "validation": "media_detected",
-      "http_status": 200,
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -1741,17 +1719,6 @@
       "format": "hls"
     },
     {
-      "id": "PrimerTV.br@SD",
-      "name": "Primer TV (1080p)",
-      "logo": "https://i.imgur.com/PMptSP3.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "ProntosocorroHistoriasDeEmergencia.us@Brazil",
       "name": "Pronto-socorro: Historias De Emergencia",
       "logo": "https://i.imgur.com/0PkyJ3U.png",
@@ -1991,6 +1958,17 @@
       "url": "https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "SICTV.br@SD",
+      "name": "SIC TV (720p)",
+      "logo": "https://i.imgur.com/mHxQyB2.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -2352,17 +2330,6 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVBrasilOeste.br@SD",
-      "name": "TV Brasil Oeste (720p)",
-      "logo": "https://i.imgur.com/noqGfuy.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -2753,12 +2720,12 @@
       "format": "hls"
     },
     {
-      "id": "TVTerceiroAnjo.br@SD",
-      "name": "TV Terceiro Anjo (360p)",
-      "logo": "https://i.imgur.com/PExKWNv.png",
-      "category": "Religious",
+      "id": "TVSulBahia.br@SD",
+      "name": "TV Sul Bahia (320p)",
+      "logo": "https://i.imgur.com/qM6nMWm.png",
+      "category": "Undefined",
       "source": "iptv-org",
-      "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8",
+      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -2783,6 +2750,17 @@
       "url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "TVVicosa.br@SD",
+      "name": "TV Vicosa (480p)",
+      "logo": "https://i.imgur.com/TZF55f9.png",
+      "category": "Entertainment",
+      "source": "iptv-org",
+      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -2825,6 +2803,28 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVEBahia.br@SD",
+      "name": "TVE Bahia (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVERS.br@SD",
+      "name": "TVE RS (1080p)",
+      "logo": "https://i.imgur.com/MQ6lJpS.png",
+      "category": "Culture;Education",
+      "source": "iptv-org",
+      "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"

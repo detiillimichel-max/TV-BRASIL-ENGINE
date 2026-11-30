@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29T14:51:46.572211+00:00",
+  "updated_at": "2026-11-30T17:57:24.320880+00:00",
   "total_tested": 402,
   "total_media_detected": 265,
   "results": {
     "media_detected": 265,
-    "unavailable": 109,
-    "blocked": 27,
+    "unavailable": 108,
+    "blocked": 28,
     "unknown": 1
   },
   "channels": [
@@ -148,9 +148,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "AratuOn.br@SD",
@@ -324,9 +324,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "BobEsponjaCalcaQuadrada.us@BR",
@@ -533,9 +533,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "CanalSTART.br@SD",
@@ -1622,9 +1622,9 @@
       "category": "Animation;Kids",
       "source": "iptv-org",
       "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 218,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 530,
+      "format": null
     },
     {
       "id": "NickOnline.br@HD",
@@ -1711,7 +1711,7 @@
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8",
       "validation": "media_detected",
-      "http_status": 200,
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -2348,9 +2348,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "ProntosocorroHistoriasDeEmergencia.us@Brazil",
@@ -2865,9 +2865,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "SmithsonianChannelPlutoTV.us@BR",
@@ -3382,9 +3382,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -4097,9 +4097,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVSuldeMinas.br@SD",
@@ -4119,9 +4119,9 @@
       "category": "Religious",
       "source": "iptv-org",
       "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVThathi.br@SD",
@@ -4174,9 +4174,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVVilaReal.br@SD",
@@ -4240,9 +4240,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVERS.br@SD",
@@ -4251,9 +4251,9 @@
       "category": "Culture;Education",
       "source": "iptv-org",
       "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVideoNews.br@SD",
