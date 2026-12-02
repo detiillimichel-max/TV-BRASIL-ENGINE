@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T17:55:46.771669+00:00",
-  "total_channels": 402,
+  "updated_at": "2026-12-02T00:48:59.148525+00:00",
+  "total_channels": 388,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -123,14 +123,6 @@
       "url": "http://45.177.114.115/ARTE1/index.m3u8"
     },
     {
-      "id": "AugeTV.br@SD",
-      "name": "Auge TV (720p)",
-      "logo": "https://m.media-amazon.com/images/I/81UMY8nlXHL._SL500_.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/canalaugetv/canalaugetv/playlist.m3u8"
-    },
-    {
       "id": "AvatarAlendadeAang.us@BR",
       "name": "Avatar: A lenda de Aang",
       "logo": "https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png",
@@ -153,14 +145,6 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "http://170.83.16.50/AXN/index.m3u8"
-    },
-    {
-      "id": "BabyFirst.us@Brazil",
-      "name": "BabyFirst Brazil",
-      "logo": "https://i.imgur.com/WxLHBwu.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8"
     },
     {
       "id": "Band.br@SD",
@@ -193,14 +177,6 @@
       "category": "Culture;Education",
       "source": "iptv-org",
       "url": "https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8"
-    },
-    {
-      "id": "BemMelhor.br@SD",
-      "name": "Bem Melhor (720p)",
-      "logo": "https://www.ubplay.com.br/wp-content/uploads/sites/67/2025/10/capa-site-bemmelhor.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/bemmelhor/bemmelhor/playlist.m3u8"
     },
     {
       "id": "BETPlutoTV.us@BR",
@@ -268,11 +244,11 @@
     },
     {
       "id": "Canal25Jundiai.br@SD",
-      "name": "Canal 25 Jundiai (720p)",
+      "name": "Canal 25 Jundiai (404p) [Not 24/7]",
       "logo": "https://i.imgur.com/7igGMwH.png",
       "category": "Undefined",
       "source": "iptv-org",
-      "url": "https://cdn-tiva-stream01-msolutionbrasil-com-br.smartbit.co/hls/canal25/live.m3u8"
+      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
     },
     {
       "id": "Canal38.br@SD",
@@ -385,14 +361,6 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8"
-    },
-    {
-      "id": "CanalSTART.br@SD",
-      "name": "Canal START (720p)",
-      "logo": "https://storage.googleapis.com/soultv-prod-media/media/brand/Logomarca_CANAL_START_100X100_PNG_CrAzZzP.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-srv5-zcast-com-br.smartbit.co/canalstart/canalstart/playlist.m3u8"
     },
     {
       "id": "CanalUOL.br@SD",
@@ -568,7 +536,7 @@
       "logo": "https://i.imgur.com/Md3xibE.png",
       "category": "General",
       "source": "iptv-org",
-      "url": "https://cdn-tiva-stmv1-samcast-com-br.smartbit.co/demaistv6503/demaistv6503/playlist.m3u8"
+      "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8"
     },
     {
       "id": "DespertarTV.br@HD",
@@ -644,7 +612,7 @@
     },
     {
       "id": "ESPN3.br@SD",
-      "name": "ESPN 3 (Brazil) (1080p)",
+      "name": "ESPN 3 (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
       "category": "Sports",
       "source": "iptv-org",
@@ -652,7 +620,7 @@
     },
     {
       "id": "ESPN4.br@SD",
-      "name": "ESPN 4 (Brazil) (1080p)",
+      "name": "ESPN 4 (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
       "category": "Sports",
       "source": "iptv-org",
@@ -921,14 +889,6 @@
       "category": "Music",
       "source": "iptv-org",
       "url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8"
-    },
-    {
-      "id": "LiderTV.br@SD",
-      "name": "Lider TV (Brazil) (720p)",
-      "logo": "https://i0.wp.com/lidertv.com.br/wp-content/uploads/2024/11/cropped-cropped-LOGO-LIDER-EM-BAIXA.png?fit=512%2C228&ssl=1",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video08-logicahost-com-br.smartbit.co/lidertvssp/lidertvssp/playlist.m3u8"
     },
     {
       "id": "LifetimeLatinAmerica.us@Brazil",
@@ -1499,14 +1459,6 @@
       "url": "https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8"
     },
     {
-      "id": "PlutoTVKaraokeporStingray.us@BR",
-      "name": "Pluto TV Karaoke por Stingray (720p)",
-      "logo": "https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png",
-      "category": "Music",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-604b99d633a72b00078e05ad.m3u8"
-    },
-    {
       "id": "PlutoTVKFOOD.us@BR",
       "name": "Pluto TV KFOOD",
       "logo": "https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png",
@@ -1529,14 +1481,6 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8"
-    },
-    {
-      "id": "PlutoTVMinhaObsessaoFavorita.us@BR",
-      "name": "Pluto TV Minha Obsessao Favorita",
-      "logo": "https://images.pluto.tv/channels/61843f5e491af10007f7eefa/colorLogoPNG.png",
-      "category": "Education",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-61843f5e491af10007f7eefa.m3u8"
     },
     {
       "id": "PlutoTVMisterios.us@BR",
@@ -1875,14 +1819,6 @@
       "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
     },
     {
-      "id": "RedeMetropole.br@SD",
-      "name": "Rede Metropole (720p)",
-      "logo": "https://i.imgur.com/qJx9Zvd.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/metropole/index.m3u8"
-    },
-    {
       "id": "RedeMinas.br@SD",
       "name": "Rede Minas (720p)",
       "logo": "https://i.imgur.com/MtQWAHv.png",
@@ -1897,14 +1833,6 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://isaocorp.cloudecast.com/ngt/index.m3u8"
-    },
-    {
-      "id": "RedePremiumTV.br@SD",
-      "name": "Rede Premium TV (720p)",
-      "logo": "https://i.imgur.com/jMHaHAR.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-stmv2-samcast-com-br.smartbit.co/leonardo9878/leonardo9878/playlist.m3u8"
     },
     {
       "id": "RedeRC.br@SD",
@@ -2041,14 +1969,6 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8"
-    },
-    {
-      "id": "SeriesClassic.br@SD",
-      "name": "Series Classic (720p)",
-      "logo": "https://storage.googleapis.com/soultv-prod-media/media/img/mobile/featured/bg_mobile.jpg",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video10-logicahost-com-br.smartbit.co/serieclassic/serieclassic/playlist.m3u8"
     },
     {
       "id": "SertaoTV.br@SD",
@@ -2363,14 +2283,6 @@
       "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
     },
     {
-      "id": "TVAdorar.br@SD",
-      "name": "TV Adorar (720p)",
-      "logo": "https://storage.googleapis.com/soultv-prod-media/media/brand/Logo_Adorar_100x100_s5tW1gW.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/tvadorar/index.m3u8"
-    },
-    {
       "id": "TVAldeia.br@SD",
       "name": "TV Aldeia (720p)",
       "logo": "https://i.imgur.com/rsfnv4Z.png",
@@ -2523,14 +2435,6 @@
       "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8"
     },
     {
-      "id": "TVCarioca.br@SD",
-      "name": "TV Carioca (720p)",
-      "logo": "https://i.imgur.com/mVWydMw.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video03-logicahost-com-br.smartbit.co/cariocainternacional1/cariocainternacional1/playlist.m3u8"
-    },
-    {
       "id": "TVCidadedePetropolis.br@SD",
       "name": "TV Cidade de Petropolis (1080p) [Not 24/7]",
       "logo": "https://i.imgur.com/xUs8gHV.png",
@@ -2675,14 +2579,6 @@
       "url": "http://186.219.52.187/gazeta/index.m3u8"
     },
     {
-      "id": "TVGazin.br@SD",
-      "name": "TV Gazin (720p)",
-      "logo": "https://tvgazin.com.br/wp-content/uploads/2024/03/logo.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video09-logicahost-com-br.smartbit.co/tvgazin/tvgazin/playlist.m3u8"
-    },
-    {
       "id": "TVGideoes.br@SD",
       "name": "TV Gideoes (1080p) [Not 24/7]",
       "logo": "https://i.imgur.com/dDomKND.png",
@@ -2819,12 +2715,12 @@
       "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8"
     },
     {
-      "id": "TVMeio.br@SD",
-      "name": "TV Meio (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/pt/1/17/Logotipo_da_TV_Meio.png",
-      "category": "General",
+      "id": "TVMegaBrejo.br@HD",
+      "name": "TV Mega Brejo (1080i)",
+      "logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
+      "category": "Entertainment",
       "source": "iptv-org",
-      "url": "https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/redemeio/index.m3u8"
+      "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
     },
     {
       "id": "TVMetropole.br@SD",
@@ -2833,14 +2729,6 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
-    },
-    {
-      "id": "TVMon.br@SD",
-      "name": "TV Mon (720p)",
-      "logo": "https://i.imgur.com/Gjan8rl.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video10-logicahost-com-br.smartbit.co/tvmon/tvmon/playlist.m3u8"
     },
     {
       "id": "TVNatal.br@SD",

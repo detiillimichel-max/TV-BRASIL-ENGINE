@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-11-30T17:57:51.883878+00:00",
-  "total_retry_candidates": 143,
+  "updated_at": "2026-12-02T00:51:08.552454+00:00",
+  "total_retry_candidates": 124,
   "items": [
-    {
-      "id": "CartoonNetworkLatinAmerica.us@Brazil",
-      "name": "Cartoon Network Latin America Brazil",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Animation;Kids",
-      "retry_stage": "hls",
-      "retry_reason": "invalid_playlist"
-    },
     {
       "id": "CinturaoVerde.br@SD",
       "name": "Cinturao Verde",
@@ -31,6 +21,26 @@
       "category": "General",
       "retry_stage": "hls",
       "retry_reason": "invalid_playlist"
+    },
+    {
+      "id": "Nickelodeon.br@SD",
+      "name": "Nickelodeon (Brazil) (480p)",
+      "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "Kids",
+      "retry_stage": "hls",
+      "retry_reason": "not_found"
+    },
+    {
+      "id": "NickOnlineBobEsponja.br@HD",
+      "name": "NickOnline Bob Esponja [Not 24/7]",
+      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "Animation;Kids",
+      "retry_stage": "hls",
+      "retry_reason": "http_error"
     },
     {
       "id": "NickOnline.br@HD",
@@ -113,42 +123,12 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "ArarunaTV.br@SD",
-      "name": "Araruna TV (614p)",
-      "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "Arte1.br@SD",
       "name": "Arte 1 (720p)",
       "url": "http://45.177.114.115/ARTE1/index.m3u8",
       "source": "iptv-org",
       "format": "",
       "category": "Culture",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "AugeTV.br@SD",
-      "name": "Auge TV (720p)",
-      "url": "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/canalaugetv/canalaugetv/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "BabyFirst.us@Brazil",
-      "name": "BabyFirst Brazil",
-      "url": "https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Kids",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -183,16 +163,6 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "BemMelhor.br@SD",
-      "name": "Bem Melhor (720p)",
-      "url": "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/bemmelhor/bemmelhor/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "Blitstv.br@SD",
       "name": "Blitstv",
       "url": "https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8",
@@ -201,16 +171,6 @@
       "category": "Entertainment",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
-    },
-    {
-      "id": "BoasNovas.br@SD",
-      "name": "Boas Novas (1080p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
     },
     {
       "id": "BoxKidsTV.br@SD",
@@ -239,16 +199,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Entertainment",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "Canal25Jundiai.br@SD",
-      "name": "Canal 25 Jundiai (720p)",
-      "url": "https://cdn-tiva-stream01-msolutionbrasil-com-br.smartbit.co/hls/canal25/live.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -333,9 +283,9 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "CanalSTART.br@SD",
-      "name": "Canal START (720p)",
-      "url": "https://cdn-tiva-srv5-zcast-com-br.smartbit.co/canalstart/canalstart/playlist.m3u8",
+      "id": "CanalSete.br@SD",
+      "name": "Canal Sete (1080p)",
+      "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
       "source": "iptv-org",
       "format": "",
       "category": "General",
@@ -353,6 +303,16 @@
       "retry_reason": "unavailable"
     },
     {
+      "id": "CulturaFast.br@SD",
+      "name": "Cultura Fast (720p)",
+      "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
       "id": "CulturaPara.br@SD",
       "name": "Cultura Para (720p)",
       "url": "http://170.84.165.204/CANAL_21_HD/index.m3u8",
@@ -361,16 +321,6 @@
       "category": "General",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
-    },
-    {
-      "id": "DemaisTV.br@SD",
-      "name": "Demais TV (720p)",
-      "url": "https://cdn-tiva-stmv1-samcast-com-br.smartbit.co/demaistv6503/demaistv6503/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
     },
     {
       "id": "ElementalChannel.br@SD",
@@ -384,7 +334,7 @@
     },
     {
       "id": "ESPN3.br@SD",
-      "name": "ESPN 3 (Brazil) (1080p)",
+      "name": "ESPN 3 (1080p)",
       "url": "http://190.83.2.182:8090/ESPN3/index.m3u8",
       "source": "iptv-org",
       "format": "",
@@ -523,16 +473,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "LiderTV.br@SD",
-      "name": "Lider TV (Brazil) (720p)",
-      "url": "https://cdn-tiva-video08-logicahost-com-br.smartbit.co/lidertvssp/lidertvssp/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "MCMPop.fr@SD",
       "name": "MCM Pop",
       "url": "http://176.65.153.78:8201/play/a070/index.m3u8",
@@ -583,52 +523,12 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "NickOnlineBobEsponja.br@HD",
-      "name": "NickOnline Bob Esponja [Not 24/7]",
-      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Animation;Kids",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "PlayTV.br@SD",
       "name": "Play TV (Brazil) (720p)",
       "url": "http://45.177.114.115/PLAY_TV/index.m3u8",
       "source": "iptv-org",
       "format": "",
       "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "PlutoTVKaraokeporStingray.us@BR",
-      "name": "Pluto TV Karaoke por Stingray (720p)",
-      "url": "https://jmp2.uk/plu-604b99d633a72b00078e05ad.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Music",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "PlutoTVMinhaObsessaoFavorita.us@BR",
-      "name": "Pluto TV Minha Obsessao Favorita",
-      "url": "https://jmp2.uk/plu-61843f5e491af10007f7eefa.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Education",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "PrimerTV.br@SD",
-      "name": "Primer TV (1080p)",
-      "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -763,26 +663,6 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "RedeMetropole.br@SD",
-      "name": "Rede Metropole (720p)",
-      "url": "https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/metropole/index.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "RedePremiumTV.br@SD",
-      "name": "Rede Premium TV (720p)",
-      "url": "https://cdn-tiva-stmv2-samcast-com-br.smartbit.co/leonardo9878/leonardo9878/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Entertainment",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "RedeRC.br@SD",
       "name": "Rede RC (720p) [Not 24/7]",
       "url": "http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8",
@@ -831,16 +711,6 @@
       "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
-    },
-    {
-      "id": "SeriesClassic.br@SD",
-      "name": "Series Classic (720p)",
-      "url": "https://cdn-tiva-video10-logicahost-com-br.smartbit.co/serieclassic/serieclassic/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Series",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
     },
     {
       "id": "SertaoTV.br@SD",
@@ -943,16 +813,6 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "TVAdorar.br@SD",
-      "name": "TV Adorar (720p)",
-      "url": "https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/tvadorar/index.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "TVAparecida.br@SD",
       "name": "TV Aparecida (720p)",
       "url": "http://45.177.114.115/TV_APARECIDA_HD/index.m3u8",
@@ -1029,16 +889,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Legislative",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVCarioca.br@SD",
-      "name": "TV Carioca (720p)",
-      "url": "https://cdn-tiva-video03-logicahost-com-br.smartbit.co/cariocainternacional1/cariocainternacional1/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -1153,16 +1003,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "TVGazin.br@SD",
-      "name": "TV Gazin (720p)",
-      "url": "https://cdn-tiva-video09-logicahost-com-br.smartbit.co/tvgazin/tvgazin/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "TVGideoes.br@SD",
       "name": "TV Gideoes (1080p) [Not 24/7]",
       "url": "https://streaming01.zas.media/gideoes/programacao/playlist.m3u8",
@@ -1219,26 +1059,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Education",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVMeio.br@SD",
-      "name": "TV Meio (720p)",
-      "url": "https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/redemeio/index.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVMon.br@SD",
-      "name": "TV Mon (720p)",
-      "url": "https://cdn-tiva-video10-logicahost-com-br.smartbit.co/tvmon/tvmon/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -1309,16 +1129,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVTerceiroAnjo.br@SD",
-      "name": "TV Terceiro Anjo (360p)",
-      "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Religious",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },

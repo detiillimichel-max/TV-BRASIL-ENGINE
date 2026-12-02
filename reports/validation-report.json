@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-30T17:57:24.320880+00:00",
-  "total_tested": 402,
-  "total_media_detected": 265,
+  "updated_at": "2026-12-02T00:50:38.538161+00:00",
+  "total_tested": 388,
+  "total_media_detected": 271,
   "results": {
-    "media_detected": 265,
-    "unavailable": 108,
+    "media_detected": 271,
+    "unavailable": 88,
     "blocked": 28,
     "unknown": 1
   },
@@ -148,9 +148,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "AratuOn.br@SD",
@@ -170,17 +170,6 @@
       "category": "Culture",
       "source": "iptv-org",
       "url": "http://45.177.114.115/ARTE1/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
-    },
-    {
-      "id": "AugeTV.br@SD",
-      "name": "Auge TV (720p)",
-      "logo": "https://m.media-amazon.com/images/I/81UMY8nlXHL._SL500_.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/canalaugetv/canalaugetv/playlist.m3u8",
       "validation": "unavailable",
       "http_status": null,
       "format": null
@@ -217,17 +206,6 @@
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
-    },
-    {
-      "id": "BabyFirst.us@Brazil",
-      "name": "BabyFirst Brazil",
-      "logo": "https://i.imgur.com/WxLHBwu.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
     },
     {
       "id": "Band.br@SD",
@@ -274,17 +252,6 @@
       "format": "hls"
     },
     {
-      "id": "BemMelhor.br@SD",
-      "name": "Bem Melhor (720p)",
-      "logo": "https://www.ubplay.com.br/wp-content/uploads/sites/67/2025/10/capa-site-bemmelhor.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/bemmelhor/bemmelhor/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
-    },
-    {
       "id": "BETPlutoTV.us@BR",
       "name": "BET Pluto TV BR",
       "logo": "https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1756804608228.png",
@@ -324,9 +291,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "BobEsponjaCalcaQuadrada.us@BR",
@@ -374,14 +341,14 @@
     },
     {
       "id": "Canal25Jundiai.br@SD",
-      "name": "Canal 25 Jundiai (720p)",
+      "name": "Canal 25 Jundiai (404p) [Not 24/7]",
       "logo": "https://i.imgur.com/7igGMwH.png",
       "category": "Undefined",
       "source": "iptv-org",
-      "url": "https://cdn-tiva-stream01-msolutionbrasil-com-br.smartbit.co/hls/canal25/live.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "Canal38.br@SD",
@@ -533,17 +500,6 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "CanalSTART.br@SD",
-      "name": "Canal START (720p)",
-      "logo": "https://storage.googleapis.com/soultv-prod-media/media/brand/Logomarca_CANAL_START_100X100_PNG_CrAzZzP.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-srv5-zcast-com-br.smartbit.co/canalstart/canalstart/playlist.m3u8",
       "validation": "unavailable",
       "http_status": null,
       "format": null
@@ -764,9 +720,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "CulturaPara.br@SD",
@@ -785,10 +741,10 @@
       "logo": "https://i.imgur.com/Md3xibE.png",
       "category": "General",
       "source": "iptv-org",
-      "url": "https://cdn-tiva-stmv1-samcast-com-br.smartbit.co/demaistv6503/demaistv6503/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "DespertarTV.br@HD",
@@ -891,7 +847,7 @@
     },
     {
       "id": "ESPN3.br@SD",
-      "name": "ESPN 3 (Brazil) (1080p)",
+      "name": "ESPN 3 (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
       "category": "Sports",
       "source": "iptv-org",
@@ -902,7 +858,7 @@
     },
     {
       "id": "ESPN4.br@SD",
-      "name": "ESPN 4 (Brazil) (1080p)",
+      "name": "ESPN 4 (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
       "category": "Sports",
       "source": "iptv-org",
@@ -1275,17 +1231,6 @@
       "format": "hls"
     },
     {
-      "id": "LiderTV.br@SD",
-      "name": "Lider TV (Brazil) (720p)",
-      "logo": "https://i0.wp.com/lidertv.com.br/wp-content/uploads/2024/11/cropped-cropped-LOGO-LIDER-EM-BAIXA.png?fit=512%2C228&ssl=1",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video08-logicahost-com-br.smartbit.co/lidertvssp/lidertvssp/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
-    },
-    {
       "id": "LifetimeLatinAmerica.us@Brazil",
       "name": "Lifetime Latin America Brazil (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",
@@ -1622,9 +1567,9 @@
       "category": "Animation;Kids",
       "source": "iptv-org",
       "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "validation": "unavailable",
-      "http_status": 530,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 218,
+      "format": "hls"
     },
     {
       "id": "NickOnline.br@HD",
@@ -1711,7 +1656,7 @@
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8",
       "validation": "media_detected",
-      "http_status": 206,
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -2067,17 +2012,6 @@
       "format": "hls"
     },
     {
-      "id": "PlutoTVKaraokeporStingray.us@BR",
-      "name": "Pluto TV Karaoke por Stingray (720p)",
-      "logo": "https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png",
-      "category": "Music",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-604b99d633a72b00078e05ad.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
-    },
-    {
       "id": "PlutoTVKFOOD.us@BR",
       "name": "Pluto TV KFOOD",
       "logo": "https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png",
@@ -2109,17 +2043,6 @@
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
-    },
-    {
-      "id": "PlutoTVMinhaObsessaoFavorita.us@BR",
-      "name": "Pluto TV Minha Obsessao Favorita",
-      "logo": "https://images.pluto.tv/channels/61843f5e491af10007f7eefa/colorLogoPNG.png",
-      "category": "Education",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-61843f5e491af10007f7eefa.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
     },
     {
       "id": "PlutoTVMisterios.us@BR",
@@ -2348,9 +2271,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "ProntosocorroHistoriasDeEmergencia.us@Brazil",
@@ -2584,17 +2507,6 @@
       "format": "hls"
     },
     {
-      "id": "RedeMetropole.br@SD",
-      "name": "Rede Metropole (720p)",
-      "logo": "https://i.imgur.com/qJx9Zvd.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/metropole/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
-    },
-    {
       "id": "RedeMinas.br@SD",
       "name": "Rede Minas (720p)",
       "logo": "https://i.imgur.com/MtQWAHv.png",
@@ -2615,17 +2527,6 @@
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
-    },
-    {
-      "id": "RedePremiumTV.br@SD",
-      "name": "Rede Premium TV (720p)",
-      "logo": "https://i.imgur.com/jMHaHAR.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-stmv2-samcast-com-br.smartbit.co/leonardo9878/leonardo9878/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
     },
     {
       "id": "RedeRC.br@SD",
@@ -2812,17 +2713,6 @@
       "url": "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8",
       "validation": "blocked",
       "http_status": 403,
-      "format": null
-    },
-    {
-      "id": "SeriesClassic.br@SD",
-      "name": "Series Classic (720p)",
-      "logo": "https://storage.googleapis.com/soultv-prod-media/media/img/mobile/featured/bg_mobile.jpg",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video10-logicahost-com-br.smartbit.co/serieclassic/serieclassic/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
       "format": null
     },
     {
@@ -3255,17 +3145,6 @@
       "format": "hls"
     },
     {
-      "id": "TVAdorar.br@SD",
-      "name": "TV Adorar (720p)",
-      "logo": "https://storage.googleapis.com/soultv-prod-media/media/brand/Logo_Adorar_100x100_s5tW1gW.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/tvadorar/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
-    },
-    {
       "id": "TVAldeia.br@SD",
       "name": "TV Aldeia (720p)",
       "logo": "https://i.imgur.com/rsfnv4Z.png",
@@ -3475,17 +3354,6 @@
       "format": "hls"
     },
     {
-      "id": "TVCarioca.br@SD",
-      "name": "TV Carioca (720p)",
-      "logo": "https://i.imgur.com/mVWydMw.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video03-logicahost-com-br.smartbit.co/cariocainternacional1/cariocainternacional1/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
-    },
-    {
       "id": "TVCidadedePetropolis.br@SD",
       "name": "TV Cidade de Petropolis (1080p) [Not 24/7]",
       "logo": "https://i.imgur.com/xUs8gHV.png",
@@ -3684,17 +3552,6 @@
       "format": "hls"
     },
     {
-      "id": "TVGazin.br@SD",
-      "name": "TV Gazin (720p)",
-      "logo": "https://tvgazin.com.br/wp-content/uploads/2024/03/logo.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video09-logicahost-com-br.smartbit.co/tvgazin/tvgazin/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
-    },
-    {
       "id": "TVGideoes.br@SD",
       "name": "TV Gideoes (1080p) [Not 24/7]",
       "logo": "https://i.imgur.com/dDomKND.png",
@@ -3882,15 +3739,15 @@
       "format": "hls"
     },
     {
-      "id": "TVMeio.br@SD",
-      "name": "TV Meio (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/pt/1/17/Logotipo_da_TV_Meio.png",
-      "category": "General",
+      "id": "TVMegaBrejo.br@HD",
+      "name": "TV Mega Brejo (1080i)",
+      "logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
+      "category": "Entertainment",
       "source": "iptv-org",
-      "url": "https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/redemeio/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVMetropole.br@SD",
@@ -3902,17 +3759,6 @@
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
-    },
-    {
-      "id": "TVMon.br@SD",
-      "name": "TV Mon (720p)",
-      "logo": "https://i.imgur.com/Gjan8rl.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://cdn-tiva-video10-logicahost-com-br.smartbit.co/tvmon/tvmon/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
     },
     {
       "id": "TVNatal.br@SD",
@@ -4119,9 +3965,9 @@
       "category": "Religious",
       "source": "iptv-org",
       "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVThathi.br@SD",
