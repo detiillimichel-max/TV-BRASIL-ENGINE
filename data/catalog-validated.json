@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T00:50:38.538161+00:00",
-  "total_channels": 271,
+  "updated_at": "2026-12-03T06:00:27.950758+00:00",
+  "total_channels": 270,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -256,6 +256,17 @@
       "format": "hls"
     },
     {
+      "id": "CanalSete.br@SD",
+      "name": "Canal Sete (1080p)",
+      "logo": "https://i.imgur.com/0cq0BPp.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "CanalUOL.br@SD",
       "name": "Canal UOL (1080p)",
       "logo": "https://conteudo.imguol.com.br/c/play/logo_canaluol_2024.svg",
@@ -449,6 +460,17 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "CulturaFast.br@SD",
+      "name": "Cultura Fast (720p)",
+      "logo": "https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -1059,28 +1081,6 @@
       "format": "hls"
     },
     {
-      "id": "NickOnlineBobEsponja.br@HD",
-      "name": "NickOnline Bob Esponja [Not 24/7]",
-      "logo": "https://x1colegal.com/nickonlinebobesponja.png",
-      "category": "Animation;Kids",
-      "source": "iptv-org",
-      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 218,
-      "format": "hls"
-    },
-    {
-      "id": "NickOnline.br@HD",
-      "name": "NickOnline HD (720p)",
-      "logo": "https://x1colegal.com/logo.png",
-      "category": "Animation;Kids",
-      "source": "iptv-org",
-      "url": "https://x1colegal.com/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 218,
-      "format": "hls"
-    },
-    {
       "id": "NovaEraTV.br@SD",
       "name": "Nova Era TV (1080p) [Not 24/7]",
       "logo": "https://i.imgur.com/IK3F9Uq.png",
@@ -1186,17 +1186,6 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlenaTV.br@SD",
-      "name": "Plena TV (720p)",
-      "logo": "https://i.imgur.com/lH4RT7b.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -2379,6 +2368,17 @@
       "format": "hls"
     },
     {
+      "id": "TVBrasilOeste.br@SD",
+      "name": "TV Brasil Oeste (720p)",
+      "logo": "https://i.imgur.com/noqGfuy.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TVBRICSPortuguese.br@SD",
       "name": "TV BRICS Portuguese (1080p)",
       "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -2583,17 +2583,6 @@
       "category": "Culture",
       "source": "iptv-org",
       "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVLitoralRN.br@SD",
-      "name": "TV Litoral RN (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"

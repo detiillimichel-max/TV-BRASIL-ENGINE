@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-02T00:50:38.538161+00:00",
+  "updated_at": "2026-12-03T06:00:27.950758+00:00",
   "total_tested": 388,
-  "total_media_detected": 271,
+  "total_media_detected": 270,
   "results": {
-    "media_detected": 271,
+    "media_detected": 270,
     "unavailable": 88,
     "blocked": 28,
-    "unknown": 1
+    "unknown": 2
   },
   "channels": [
     {
@@ -500,9 +500,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "CanalUOL.br@SD",
@@ -720,9 +720,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "CulturaPara.br@SD",
@@ -930,7 +930,7 @@
       "source": "iptv-org",
       "url": "http://190.128.214.97:64333/play/a006/index.m3u8",
       "validation": "unavailable",
-      "http_status": 404,
+      "http_status": null,
       "format": null
     },
     {
@@ -1292,8 +1292,8 @@
       "category": "Music",
       "source": "iptv-org",
       "url": "http://176.65.153.78:8201/play/a070/index.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
+      "validation": "blocked",
+      "http_status": 403,
       "format": null
     },
     {
@@ -1567,9 +1567,9 @@
       "category": "Animation;Kids",
       "source": "iptv-org",
       "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 218,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 530,
+      "format": null
     },
     {
       "id": "NickOnline.br@HD",
@@ -1578,9 +1578,9 @@
       "category": "Animation;Kids",
       "source": "iptv-org",
       "url": "https://x1colegal.com/hls/stream.m3u8",
-      "validation": "media_detected",
+      "validation": "unknown",
       "http_status": 218,
-      "format": "hls"
+      "format": null
     },
     {
       "id": "NovaEraTV.br@SD",
@@ -1710,9 +1710,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "PlenitudeTV.br@SD",
@@ -3261,9 +3261,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -3679,9 +3679,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVMaanaim.br@SD",
