@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T06:00:27.950758+00:00",
-  "total_channels": 270,
+  "updated_at": "2026-12-04T06:41:15.726413+00:00",
+  "total_channels": 264,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -517,28 +517,6 @@
       "url": "https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8",
       "validation": "media_detected",
       "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "DiscoveryKidsLatinAmerica.us@Brazil",
-      "name": "Discovery Kids Latin America Brazil (720p) [Geo-blocked]",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "DiscoveryWorld.us@Brazil",
-      "name": "Discovery World Brazil (720p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/yNFmUkE.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
       "format": "hls"
     },
     {
@@ -1081,6 +1059,17 @@
       "format": "hls"
     },
     {
+      "id": "NickOnlineBobEsponja.br@HD",
+      "name": "NickOnline Bob Esponja [Not 24/7]",
+      "logo": "https://x1colegal.com/nickonlinebobesponja.png",
+      "category": "Animation;Kids",
+      "source": "iptv-org",
+      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
+      "validation": "media_detected",
+      "http_status": 218,
+      "format": "hls"
+    },
+    {
       "id": "NovaEraTV.br@SD",
       "name": "Nova Era TV (1080p) [Not 24/7]",
       "logo": "https://i.imgur.com/IK3F9Uq.png",
@@ -1186,6 +1175,17 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "PlenaTV.br@SD",
+      "name": "Plena TV (720p)",
+      "logo": "https://i.imgur.com/lH4RT7b.png",
+      "category": "News",
+      "source": "iptv-org",
+      "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -1928,17 +1928,6 @@
       "format": "hls"
     },
     {
-      "id": "RetroCartoon.br@SD",
-      "name": "Retro Cartoon (720p)",
-      "logo": "https://i.imgur.com/hIlEfhl.png",
-      "category": "Classic",
-      "source": "iptv-org",
-      "url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "RITTV.br@SD",
       "name": "RIT TV (1080p)",
       "logo": "https://i.imgur.com/Unjs1wi.png",
@@ -2137,17 +2126,6 @@
       "format": "hls"
     },
     {
-      "id": "TELE6.bo@SD",
-      "name": "TELE 6 (1080p)",
-      "logo": "https://i.imgur.com/p7tt72X.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TelecineAction.br@SD",
       "name": "Telecine Action (1080p)",
       "logo": "https://i.imgur.com/BHYWG0h.png",
@@ -2234,17 +2212,6 @@
       "validation": "media_detected",
       "http_status": 200,
       "format": "mpegts"
-    },
-    {
-      "id": "TNTLatinAmerica.us@Brazil",
-      "name": "TNT Latin America Brazil (720p) [Geo-blocked]",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "http://15.204.246.24:8080/TNTHD/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
     },
     {
       "id": "Tokusato.us@Brazil",
@@ -2346,17 +2313,6 @@
       "format": "hls"
     },
     {
-      "id": "TVArapuan.br@SD",
-      "name": "TV Arapuan (720p)",
-      "logo": "https://i.imgur.com/3395A2h.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TVBahia.br@HD",
       "name": "TV Bahia (1080i)",
       "logo": "https://i.imgur.com/sJOrvHg.png",
@@ -2398,17 +2354,6 @@
       "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVCAJUIWEB.br@HD",
-      "name": "TV CAJUI WEB (720p)",
-      "logo": "https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -2588,6 +2533,17 @@
       "format": "hls"
     },
     {
+      "id": "TVLitoralRN.br@SD",
+      "name": "TV Litoral RN (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TVMaanaim.br@SD",
       "name": "TV Maanaim (720p) [Not 24/7]",
       "logo": "https://i.imgur.com/PZhdHvf.png",
@@ -2742,17 +2698,6 @@
       "format": "hls"
     },
     {
-      "id": "TVSimCachoeiro.br@SD",
-      "name": "TV Sim Cachoeiro (720p)",
-      "logo": "https://i.imgur.com/t5oUK3C.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TVSimSaoMateus.br@SD",
       "name": "TV Sim Sao Mateus (720p)",
       "logo": "https://i.imgur.com/t5oUK3C.png",
@@ -2761,17 +2706,6 @@
       "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVSulBahia.br@SD",
-      "name": "TV Sul Bahia (320p)",
-      "logo": "https://i.imgur.com/qM6nMWm.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {

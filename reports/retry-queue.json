@@ -1,27 +1,7 @@
 {
-  "updated_at": "2026-12-03T06:01:02.061882+00:00",
-  "total_retry_candidates": 128,
+  "updated_at": "2026-12-04T06:42:07.665038+00:00",
+  "total_retry_candidates": 132,
   "items": [
-    {
-      "id": "AmazonSat.br@SD",
-      "name": "Amazon Sat (1080p)",
-      "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Undefined",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
-    },
-    {
-      "id": "BoasNovas.br@SD",
-      "name": "Boas Novas (1080p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Undefined",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
-    },
     {
       "id": "CartoonNetworkLatinAmerica.us@Brazil",
       "name": "Cartoon Network Latin America Brazil",
@@ -43,16 +23,6 @@
       "retry_reason": "invalid_playlist"
     },
     {
-      "id": "ISTV.br@SD",
-      "name": "ISTV (Brazil) (720p) [Not 24/7]",
-      "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Education",
-      "retry_stage": "hls",
-      "retry_reason": "connection_error"
-    },
-    {
       "id": "MBCBrasilTV.br@SD",
       "name": "MBC Brasil TV",
       "url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
@@ -61,6 +31,16 @@
       "category": "General",
       "retry_stage": "hls",
       "retry_reason": "invalid_playlist"
+    },
+    {
+      "id": "NickOnlineBobEsponja.br@HD",
+      "name": "NickOnline Bob Esponja [Not 24/7]",
+      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "Animation;Kids",
+      "retry_stage": "hls",
+      "retry_reason": "http_error"
     },
     {
       "id": "TCM10HD.br@SD",
@@ -93,14 +73,14 @@
       "retry_reason": "playlist_without_segments"
     },
     {
-      "id": "TVBrasilOeste.br@SD",
-      "name": "TV Brasil Oeste (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "id": "TVBRICSPortuguese.br@SD",
+      "name": "TV BRICS Portuguese (1080p)",
+      "url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8",
       "source": "iptv-org",
       "format": "hls",
       "category": "General",
       "retry_stage": "hls",
-      "retry_reason": "blocked"
+      "retry_reason": "timeout"
     },
     {
       "id": "AgroBrasilTV.br@SD",
@@ -333,6 +313,26 @@
       "retry_reason": "blocked"
     },
     {
+      "id": "DiscoveryKidsLatinAmerica.us@Brazil",
+      "name": "Discovery Kids Latin America Brazil (720p) [Geo-blocked]",
+      "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Kids",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "DiscoveryWorld.us@Brazil",
+      "name": "Discovery World Brazil (720p) [Geo-blocked]",
+      "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
       "id": "ElementalChannel.br@SD",
       "name": "Elemental Channel (1080p)",
       "url": "https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8",
@@ -533,16 +533,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "NickOnlineBobEsponja.br@HD",
-      "name": "NickOnline Bob Esponja [Not 24/7]",
-      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Animation;Kids",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "NickOnline.br@HD",
       "name": "NickOnline HD (720p)",
       "url": "https://x1colegal.com/hls/stream.m3u8",
@@ -559,16 +549,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "PlenaTV.br@SD",
-      "name": "Plena TV (720p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "News",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -713,6 +693,16 @@
       "retry_reason": "unavailable"
     },
     {
+      "id": "RetroCartoon.br@SD",
+      "name": "Retro Cartoon (720p)",
+      "url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Classic",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
       "id": "SantaCeciliaTV.br@SD",
       "name": "Santa Cecilia TV (1080p)",
       "url": "https://5fb29de4928ea.streamlock.net/2063/2063/playlist.m3u8",
@@ -813,6 +803,16 @@
       "retry_reason": "blocked"
     },
     {
+      "id": "TELE6.bo@SD",
+      "name": "TELE 6 (1080p)",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
       "id": "TerraViva.br@SD",
       "name": "Terra Viva (720p)",
       "url": "http://45.177.114.115/TERRAVIVA/index.m3u8",
@@ -831,6 +831,16 @@
       "category": "Music",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
+    },
+    {
+      "id": "TNTLatinAmerica.us@Brazil",
+      "name": "TNT Latin America Brazil (720p) [Geo-blocked]",
+      "url": "http://15.204.246.24:8080/TNTHD/index.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Undefined",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
     },
     {
       "id": "TravelBoxBrazil.br@SD",
@@ -859,6 +869,16 @@
       "source": "iptv-org",
       "format": "",
       "category": "Religious",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
+      "id": "TVArapuan.br@SD",
+      "name": "TV Arapuan (720p)",
+      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -901,6 +921,16 @@
       "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
+    },
+    {
+      "id": "TVCAJUIWEB.br@HD",
+      "name": "TV CAJUI WEB (720p)",
+      "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
     },
     {
       "id": "TVCamara2.br@SD",
@@ -1083,16 +1113,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "TVLitoralRN.br@SD",
-      "name": "TV Litoral RN (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "TVMackenzie.br@SD",
       "name": "TV Mackenzie (480p)",
       "url": "https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8",
@@ -1153,9 +1173,29 @@
       "retry_reason": "unavailable"
     },
     {
+      "id": "TVSimCachoeiro.br@SD",
+      "name": "TV Sim Cachoeiro (720p)",
+      "url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "News",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
       "id": "TVSolComunidade.br@SD",
       "name": "TV Sol Comunidade (480p) [Not 24/7]",
       "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Undefined",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
+      "id": "TVSulBahia.br@SD",
+      "name": "TV Sul Bahia (320p)",
+      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
       "source": "iptv-org",
       "format": "",
       "category": "Undefined",
