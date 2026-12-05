@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T06:41:15.726413+00:00",
-  "total_channels": 264,
+  "updated_at": "2026-12-05T14:59:21.382447+00:00",
+  "total_channels": 265,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -163,17 +163,6 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "BoasNovas.br@SD",
-      "name": "Boas Novas (1080p)",
-      "logo": "https://i.imgur.com/ZqhizdP.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -520,6 +509,28 @@
       "format": "hls"
     },
     {
+      "id": "DiscoveryKidsLatinAmerica.us@Brazil",
+      "name": "Discovery Kids Latin America Brazil (720p) [Geo-blocked]",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+      "category": "Kids",
+      "source": "iptv-org",
+      "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "DiscoveryWorld.us@Brazil",
+      "name": "Discovery World Brazil (720p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/yNFmUkE.png",
+      "category": "Entertainment",
+      "source": "iptv-org",
+      "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "DumDum.br@SD",
       "name": "DumDum (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg",
@@ -685,17 +696,6 @@
       "format": "hls"
     },
     {
-      "id": "ISTV.br@SD",
-      "name": "ISTV (Brazil) (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/RUKVrOH.png",
-      "category": "Education",
-      "source": "iptv-org",
-      "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "J3NEWSTV.br@SD",
       "name": "J3NEWS TV",
       "logo": "https://i.imgur.com/lezIQyL.png",
@@ -748,6 +748,17 @@
       "url": "https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8",
       "validation": "media_detected",
       "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "KpopTVPlay.br@SD",
+      "name": "KpopTV Play (720p)",
+      "logo": "https://i.imgur.com/Tf0vweF.png",
+      "category": "Music",
+      "source": "iptv-org",
+      "url": "https://live.kpoptv.top/cdn/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -1056,17 +1067,6 @@
       "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
       "validation": "media_detected",
       "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "NickOnlineBobEsponja.br@HD",
-      "name": "NickOnline Bob Esponja [Not 24/7]",
-      "logo": "https://x1colegal.com/nickonlinebobesponja.png",
-      "category": "Animation;Kids",
-      "source": "iptv-org",
-      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 218,
       "format": "hls"
     },
     {
@@ -1884,17 +1884,6 @@
       "format": "hls"
     },
     {
-      "id": "RedeTVMais.br@SD",
-      "name": "Rede TV! Mais (720p)",
-      "logo": "https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "RedeTV.br@SD",
       "name": "Rede TV! SD (720p)",
       "logo": "https://i.imgur.com/ZJgD38F.png",
@@ -2126,6 +2115,17 @@
       "format": "hls"
     },
     {
+      "id": "TELE6.bo@SD",
+      "name": "TELE 6 (1080p)",
+      "logo": "https://i.imgur.com/p7tt72X.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TelecineAction.br@SD",
       "name": "Telecine Action (1080p)",
       "logo": "https://i.imgur.com/BHYWG0h.png",
@@ -2214,6 +2214,17 @@
       "format": "mpegts"
     },
     {
+      "id": "TNTLatinAmerica.us@Brazil",
+      "name": "TNT Latin America Brazil (720p) [Geo-blocked]",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "http://15.204.246.24:8080/TNTHD/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "Tokusato.us@Brazil",
       "name": "Tokusato",
       "logo": "https://i.imgur.com/tWpjXtl.png",
@@ -2264,17 +2275,6 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "TVAFolha.br@SD",
-      "name": "TV A Folha (720p)",
-      "logo": "https://i.imgur.com/I7XGMhj.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -2589,7 +2589,7 @@
     },
     {
       "id": "TVMegaBrejo.br@HD",
-      "name": "TV Mega Brejo (1080i)",
+      "name": "TV Mega Brejo HD (1080i)",
       "logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
       "category": "Entertainment",
       "source": "iptv-org",
@@ -2706,6 +2706,17 @@
       "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVSulBahia.br@SD",
+      "name": "TV Sul Bahia (320p)",
+      "logo": "https://i.imgur.com/qM6nMWm.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
       "format": "hls"
     },
     {

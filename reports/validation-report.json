@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T06:41:15.726413+00:00",
+  "updated_at": "2026-12-05T14:59:21.382447+00:00",
   "total_tested": 388,
-  "total_media_detected": 264,
+  "total_media_detected": 265,
   "results": {
-    "media_detected": 264,
-    "unavailable": 90,
-    "blocked": 32,
+    "media_detected": 265,
+    "unavailable": 92,
+    "blocked": 29,
     "unknown": 2
   },
   "channels": [
@@ -291,9 +291,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "BobEsponjaCalcaQuadrada.us@BR",
@@ -786,9 +786,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "DiscoveryWorld.us@Brazil",
@@ -797,9 +797,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "DumDum.br@SD",
@@ -1105,9 +1105,9 @@
       "category": "Education",
       "source": "iptv-org",
       "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "J3NEWSTV.br@SD",
@@ -1177,14 +1177,14 @@
     },
     {
       "id": "KpopTVPlay.br@SD",
-      "name": "KpopTV Play (576p)",
+      "name": "KpopTV Play (720p)",
       "logo": "https://i.imgur.com/Tf0vweF.png",
       "category": "Music",
       "source": "iptv-org",
-      "url": "https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "url": "https://live.kpoptv.top/cdn/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "KuriakosKids.pt@SD",
@@ -1567,9 +1567,9 @@
       "category": "Animation;Kids",
       "source": "iptv-org",
       "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 218,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 530,
+      "format": null
     },
     {
       "id": "NickOnline.br@HD",
@@ -2568,9 +2568,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "RedeTV.br@SD",
@@ -2931,9 +2931,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TelecineAction.br@SD",
@@ -3052,9 +3052,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://15.204.246.24:8080/TNTHD/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "Tokusato.us@Brazil",
@@ -3140,9 +3140,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TVAldeia.br@SD",
@@ -3217,8 +3217,8 @@
       "category": "Legislative",
       "source": "iptv-org",
       "url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
+      "validation": "unavailable",
+      "http_status": null,
       "format": null
     },
     {
@@ -3740,7 +3740,7 @@
     },
     {
       "id": "TVMegaBrejo.br@HD",
-      "name": "TV Mega Brejo (1080i)",
+      "name": "TV Mega Brejo HD (1080i)",
       "logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
       "category": "Entertainment",
       "source": "iptv-org",
@@ -3943,9 +3943,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVSuldeMinas.br@SD",
