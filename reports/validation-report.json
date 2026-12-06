@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05T14:59:21.382447+00:00",
+  "updated_at": "2026-12-06T14:59:03.900783+00:00",
   "total_tested": 388,
-  "total_media_detected": 265,
+  "total_media_detected": 254,
   "results": {
-    "media_detected": 265,
-    "unavailable": 92,
-    "blocked": 29,
+    "media_detected": 254,
+    "unavailable": 102,
+    "blocked": 30,
     "unknown": 2
   },
   "channels": [
@@ -203,9 +203,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "http://170.83.16.50/AXN/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "Band.br@SD",
@@ -291,9 +291,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "BobEsponjaCalcaQuadrada.us@BR",
@@ -368,9 +368,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/CANAL_DO_BOI/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "CanaldoCriador.br@SD",
@@ -423,9 +423,9 @@
       "category": "Education",
       "source": "iptv-org",
       "url": "http://170.83.16.50/FUTURA/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "CanalGov.br@SD",
@@ -1105,9 +1105,9 @@
       "category": "Education",
       "source": "iptv-org",
       "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "J3NEWSTV.br@SD",
@@ -1237,9 +1237,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "http://170.83.16.50/LIFETIME/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "Loading.br@SD",
@@ -2579,9 +2579,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://170.83.16.50/REDE_TV/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "RedeVida.br@SD",
@@ -2777,9 +2777,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "SonyMovies.br@SD",
@@ -3074,9 +3074,9 @@
       "category": "Animation;Kids",
       "source": "iptv-org",
       "url": "http://170.83.16.50/TOONCAST/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TraceBrazuca.fr@HD",
@@ -3140,9 +3140,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVAldeia.br@SD",
@@ -3217,8 +3217,8 @@
       "category": "Legislative",
       "source": "iptv-org",
       "url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
+      "validation": "blocked",
+      "http_status": 403,
       "format": null
     },
     {
@@ -3338,9 +3338,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/CANCAO_NOVA/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TVCaravelas.br@SD",
@@ -3514,9 +3514,9 @@
       "category": "Religious",
       "source": "iptv-org",
       "url": "http://170.83.16.50/TV_EVANGELIZAR/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TVFronteira.br@SD",
@@ -3646,9 +3646,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TVLiberdade.br@SD",
@@ -3888,9 +3888,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/TV_SENADO/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TVSeries.br@SD",
@@ -3943,9 +3943,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVSuldeMinas.br@SD",
@@ -4075,9 +4075,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TVEBahia.br@SD",
@@ -4273,9 +4273,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/WOOHOO/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     }
   ]
 }
