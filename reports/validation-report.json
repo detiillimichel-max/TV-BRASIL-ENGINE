@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06T14:59:03.900783+00:00",
-  "total_tested": 388,
-  "total_media_detected": 254,
+  "updated_at": "2026-12-07T18:01:21.581799+00:00",
+  "total_tested": 381,
+  "total_media_detected": 267,
   "results": {
-    "media_detected": 254,
-    "unavailable": 102,
-    "blocked": 30,
+    "media_detected": 267,
+    "unavailable": 88,
+    "blocked": 24,
     "unknown": 2
   },
   "channels": [
@@ -203,9 +203,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "http://170.83.16.50/AXN/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "Band.br@SD",
@@ -368,9 +368,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/CANAL_DO_BOI/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "CanaldoCriador.br@SD",
@@ -423,9 +423,9 @@
       "category": "Education",
       "source": "iptv-org",
       "url": "http://170.83.16.50/FUTURA/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "CanalGov.br@SD",
@@ -1237,9 +1237,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "http://170.83.16.50/LIFETIME/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "Loading.br@SD",
@@ -2331,50 +2331,6 @@
       "format": null
     },
     {
-      "id": "RecordRS.br@SD",
-      "name": "Record RS (720p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/JLQWoNc.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://playpluspoa-lh.akamaihd.net/i/pp_poa@377864/index_720_av-p.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
-    },
-    {
-      "id": "RecordTVBelem.br@SD",
-      "name": "RecordTV Belem (720p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/gEEiN10.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://playpluspa-lh.akamaihd.net/i/pp_pa@377468/index_720_av-p.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
-    },
-    {
-      "id": "RecordTVBrasilia.br@SD",
-      "name": "RecordTV Brasilia (720p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/PZMas8Y.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://playplusbsa-lh.akamaihd.net/i/pp_bsa@377860/index_720_av-p.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
-    },
-    {
-      "id": "RecordTVGoias.br@SD",
-      "name": "RecordTV Goias (720p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/Fdoax1M.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://playplusgoya-lh.akamaihd.net/i/pp_gna@377833/index_720_av-p.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
-    },
-    {
       "id": "RecordTVInteriorSP.br@SD",
       "name": "RecordTV Interior SP",
       "logo": "https://i.imgur.com/VcHy0fu.png",
@@ -2384,39 +2340,6 @@
       "validation": "media_detected",
       "http_status": 200,
       "format": "mpegts"
-    },
-    {
-      "id": "RecordTVItapoan.br@SD",
-      "name": "RecordTV Itapoan (720p) [Geo-blocked]",
-      "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/13/Logotipo_da_RecordTV_Itapoan.png/500px-Logotipo_da_RecordTV_Itapoan.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://playplussdr-lh.akamaihd.net/i/pp_sdr@377858/index_720_av-b.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
-    },
-    {
-      "id": "RecordTVRio.br@SD",
-      "name": "RecordTV Rio (720p) [Geo-blocked]",
-      "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/c/ce/Logotipo_da_RecordTV_Rio.png/500px-Logotipo_da_RecordTV_Rio.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://playplusrjo-lh.akamaihd.net/i/pp_rj@377859/index_720_av-p.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
-    },
-    {
-      "id": "RecordTVSaoPaulo.br@SD",
-      "name": "RecordTV Sao Paulo (720p) [Geo-blocked]",
-      "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://playplusspo-lh.akamaihd.net/i/pp_sp@350176/index_720_av-p.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
     },
     {
       "id": "RedBullTV.at@BR",
@@ -2579,9 +2502,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://170.83.16.50/REDE_TV/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "RedeVida.br@SD",
@@ -2777,9 +2700,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "SonyMovies.br@SD",
@@ -3074,9 +2997,9 @@
       "category": "Animation;Kids",
       "source": "iptv-org",
       "url": "http://170.83.16.50/TOONCAST/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TraceBrazuca.fr@HD",
@@ -3195,9 +3118,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVAssembleiaCeara.br@SD",
@@ -3261,9 +3184,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -3338,9 +3261,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/CANCAO_NOVA/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVCaravelas.br@SD",
@@ -3514,9 +3437,9 @@
       "category": "Religious",
       "source": "iptv-org",
       "url": "http://170.83.16.50/TV_EVANGELIZAR/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVFronteira.br@SD",
@@ -3646,9 +3569,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVLiberdade.br@SD",
@@ -3888,9 +3811,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/TV_SENADO/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVSeries.br@SD",
@@ -3943,9 +3866,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVSuldeMinas.br@SD",
@@ -4053,9 +3976,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TVCRio.br@SD",
@@ -4075,9 +3998,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVEBahia.br@SD",
@@ -4273,9 +4196,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.83.16.50/WOOHOO/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     }
   ]
 }
