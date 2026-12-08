@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T18:01:57.170902+00:00",
-  "total_retry_candidates": 120,
+  "updated_at": "2026-12-08T17:32:04.914492+00:00",
+  "total_retry_candidates": 122,
   "items": [
     {
       "id": "CartoonNetworkLatinAmerica.us@Brazil",
@@ -23,6 +23,16 @@
       "retry_reason": "invalid_playlist"
     },
     {
+      "id": "J3NEWSTV.br@SD",
+      "name": "J3NEWS TV",
+      "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "News",
+      "retry_stage": "hls",
+      "retry_reason": "not_found"
+    },
+    {
       "id": "MBCBrasilTV.br@SD",
       "name": "MBC Brasil TV",
       "url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
@@ -33,24 +43,14 @@
       "retry_reason": "invalid_playlist"
     },
     {
-      "id": "RedeBrasil.br@SD",
-      "name": "Rede Brasil (1080p)",
-      "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
+      "id": "NickOnlineBobEsponja.br@HD",
+      "name": "NickOnline Bob Esponja [Not 24/7]",
+      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
       "source": "iptv-org",
       "format": "hls",
-      "category": "General",
+      "category": "Animation;Kids",
       "retry_stage": "hls",
       "retry_reason": "http_error"
-    },
-    {
-      "id": "TVAFolha.br@SD",
-      "name": "TV A Folha (720p)",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "News",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
     },
     {
       "id": "TVBahia.br@HD",
@@ -293,6 +293,26 @@
       "retry_reason": "blocked"
     },
     {
+      "id": "DiscoveryKidsLatinAmerica.us@Brazil",
+      "name": "Discovery Kids Latin America Brazil (720p) [Geo-blocked]",
+      "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Kids",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "DiscoveryWorld.us@Brazil",
+      "name": "Discovery World Brazil (720p) [Geo-blocked]",
+      "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
       "id": "ElementalChannel.br@SD",
       "name": "Elemental Channel (1080p)",
       "url": "https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8",
@@ -483,16 +503,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "NickOnlineBobEsponja.br@HD",
-      "name": "NickOnline Bob Esponja [Not 24/7]",
-      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Animation;Kids",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "NickOnline.br@HD",
       "name": "NickOnline HD (720p)",
       "url": "https://x1colegal.com/hls/stream.m3u8",
@@ -581,16 +591,6 @@
       "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
-    },
-    {
-      "id": "RedeTVMais.br@SD",
-      "name": "Rede TV! Mais (720p)",
-      "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
     },
     {
       "id": "RetroCartoon.br@SD",
@@ -723,6 +723,16 @@
       "retry_reason": "unavailable"
     },
     {
+      "id": "TNTLatinAmerica.us@Brazil",
+      "name": "TNT Latin America Brazil (720p) [Geo-blocked]",
+      "url": "http://15.204.246.24:8080/TNTHD/index.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Undefined",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
       "id": "TravelBoxBrazil.br@SD",
       "name": "Travel Box Brazil (720p)",
       "url": "http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8",
@@ -741,6 +751,16 @@
       "category": "General",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
+    },
+    {
+      "id": "TVAFolha.br@SD",
+      "name": "TV A Folha (720p)",
+      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "News",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
     },
     {
       "id": "TVAparecida.br@SD",
@@ -793,16 +813,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "TVBrasilOeste.br@SD",
-      "name": "TV Brasil Oeste (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
       "id": "TVCAJUIWEB.br@HD",
       "name": "TV CAJUI WEB (720p)",
       "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
@@ -811,6 +821,16 @@
       "category": "General",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
+    },
+    {
+      "id": "TVCamara.br@SD",
+      "name": "TV Camara (Brazil) (1080p)",
+      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Legislative",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
     },
     {
       "id": "TVCamara2.br@SD",
@@ -993,6 +1013,16 @@
       "retry_reason": "unavailable"
     },
     {
+      "id": "TVLitoralRN.br@SD",
+      "name": "TV Litoral RN (720p)",
+      "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
       "id": "TVMackenzie.br@SD",
       "name": "TV Mackenzie (480p)",
       "url": "https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8",
@@ -1099,16 +1129,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Education",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVPlusPet.br@SD",
-      "name": "TV+Pet",
-      "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Entertainment",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },

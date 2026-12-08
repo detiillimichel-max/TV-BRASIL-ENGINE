@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-07T18:01:57.119115+00:00",
-  "total_input_channels": 267,
-  "total_hls_tested": 259,
+  "updated_at": "2026-12-08T17:32:04.848679+00:00",
+  "total_input_channels": 266,
+  "total_hls_tested": 258,
   "total_other_formats_skipped": 8,
-  "total_playlist_and_segment_ok": 253,
+  "total_playlist_and_segment_ok": 252,
   "results": {
-    "playlist_and_segment_ok": 253,
+    "playlist_and_segment_ok": 252,
     "invalid_playlist": 3,
-    "http_error": 1,
     "not_found": 1,
+    "http_error": 1,
     "playlist_without_segments": 1
   },
   "channels": [
@@ -27,7 +27,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:22.108666+00:00"
+      "hls_checked_at": "2026-12-08T17:31:31.707404+00:00"
     },
     {
       "id": "1001Noites.br@SD",
@@ -43,8 +43,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 362,
-      "hls_checked_at": "2026-12-07T18:01:22.836530+00:00"
+      "segment_bytes_received": 363,
+      "hls_checked_at": "2026-12-08T17:31:32.351049+00:00"
     },
     {
       "id": "AdessoTV.br@SD",
@@ -60,8 +60,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 576,
-      "hls_checked_at": "2026-12-07T18:01:24.985206+00:00"
+      "segment_bytes_received": 589,
+      "hls_checked_at": "2026-12-08T17:31:34.119504+00:00"
     },
     {
       "id": "AdrenalinaPuraTV.us@Brazil",
@@ -77,8 +77,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 1030,
-      "hls_checked_at": "2026-12-07T18:01:22.472166+00:00"
+      "segment_bytes_received": 1031,
+      "hls_checked_at": "2026-12-08T17:31:31.387043+00:00"
     },
     {
       "id": "AmazonSat.br@SD",
@@ -95,7 +95,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:22.628170+00:00"
+      "hls_checked_at": "2026-12-08T17:31:32.438902+00:00"
     },
     {
       "id": "AngelTV.in@Portuguese",
@@ -112,7 +112,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 145,
-      "hls_checked_at": "2026-12-07T18:01:23.452539+00:00"
+      "hls_checked_at": "2026-12-08T17:31:32.058558+00:00"
     },
     {
       "id": "ArarunaTV.br@SD",
@@ -128,8 +128,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 818,
-      "hls_checked_at": "2026-12-07T18:01:23.105921+00:00"
+      "segment_bytes_received": 811,
+      "hls_checked_at": "2026-12-08T17:31:32.554359+00:00"
     },
     {
       "id": "AratuOn.br@SD",
@@ -145,8 +145,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 580,
-      "hls_checked_at": "2026-12-07T18:01:24.988389+00:00"
+      "segment_bytes_received": 595,
+      "hls_checked_at": "2026-12-08T17:31:34.420853+00:00"
     },
     {
       "id": "AvatarAlendadeAang.us@BR",
@@ -163,7 +163,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:23.151447+00:00"
+      "hls_checked_at": "2026-12-08T17:31:32.365696+00:00"
     },
     {
       "id": "AWTV.br@HD",
@@ -180,7 +180,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:23.647650+00:00"
+      "hls_checked_at": "2026-12-08T17:31:33.421576+00:00"
     },
     {
       "id": "AXN.br@SD",
@@ -196,8 +196,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:23.728023+00:00"
+      "segment_bytes_received": 304,
+      "hls_checked_at": "2026-12-08T17:31:33.074937+00:00"
     },
     {
       "id": "BemMaisTV.br@HD",
@@ -214,7 +214,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 233,
-      "hls_checked_at": "2026-12-07T18:01:24.252006+00:00"
+      "hls_checked_at": "2026-12-08T17:31:33.959008+00:00"
     },
     {
       "id": "BETPlutoTV.us@BR",
@@ -231,7 +231,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:23.803832+00:00"
+      "hls_checked_at": "2026-12-08T17:31:32.831877+00:00"
     },
     {
       "id": "BMCNews.br@SD",
@@ -248,7 +248,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 965,
-      "hls_checked_at": "2026-12-07T18:01:24.178277+00:00"
+      "hls_checked_at": "2026-12-08T17:31:33.167483+00:00"
     },
     {
       "id": "BoasNovas.br@SD",
@@ -264,8 +264,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 559,
-      "hls_checked_at": "2026-12-07T18:01:24.996115+00:00"
+      "segment_bytes_received": 542,
+      "hls_checked_at": "2026-12-08T17:31:34.419699+00:00"
     },
     {
       "id": "BobEsponjaCalcaQuadrada.us@BR",
@@ -282,7 +282,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 1036,
-      "hls_checked_at": "2026-12-07T18:01:24.656268+00:00"
+      "hls_checked_at": "2026-12-08T17:31:33.456132+00:00"
     },
     {
       "id": "Canal25Jundiai.br@SD",
@@ -299,7 +299,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:24.653155+00:00"
+      "hls_checked_at": "2026-12-08T17:31:34.172621+00:00"
     },
     {
       "id": "Canal38.br@SD",
@@ -315,8 +315,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 575,
-      "hls_checked_at": "2026-12-07T18:01:25.062323+00:00"
+      "segment_bytes_received": 589,
+      "hls_checked_at": "2026-12-08T17:31:34.460149+00:00"
     },
     {
       "id": "CanaldoBoi.br@SD",
@@ -333,7 +333,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:25.260591+00:00"
+      "hls_checked_at": "2026-12-08T17:31:34.670752+00:00"
     },
     {
       "id": "CanalFDR.br@SD",
@@ -350,7 +350,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 1657,
-      "hls_checked_at": "2026-12-07T18:01:25.138261+00:00"
+      "hls_checked_at": "2026-12-08T17:31:34.657567+00:00"
     },
     {
       "id": "CanalFutura.br@SD",
@@ -367,7 +367,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:25.576171+00:00"
+      "hls_checked_at": "2026-12-08T17:31:34.883564+00:00"
     },
     {
       "id": "CanalMetropolitanodeNoticias.br@SD",
@@ -384,7 +384,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:26.173448+00:00"
+      "hls_checked_at": "2026-12-08T17:31:35.655433+00:00"
     },
     {
       "id": "CanalSete.br@SD",
@@ -400,8 +400,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 237,
-      "hls_checked_at": "2026-12-07T18:01:26.714752+00:00"
+      "segment_bytes_received": 232,
+      "hls_checked_at": "2026-12-08T17:31:36.438348+00:00"
     },
     {
       "id": "CanalUOL.br@SD",
@@ -418,7 +418,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:26.043034+00:00"
+      "hls_checked_at": "2026-12-08T17:31:35.637420+00:00"
     },
     {
       "id": "CartoonNetworkLatinAmerica.us@Brazil",
@@ -432,7 +432,7 @@
       "format": "hls",
       "hls_validation": "invalid_playlist",
       "hls_http_status": null,
-      "hls_checked_at": "2026-12-07T18:01:25.732151+00:00"
+      "hls_checked_at": "2026-12-08T17:31:35.333668+00:00"
     },
     {
       "id": "CatveFM.br@SD",
@@ -448,8 +448,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 241,
-      "hls_checked_at": "2026-12-07T18:01:27.005913+00:00"
+      "segment_bytes_received": 233,
+      "hls_checked_at": "2026-12-08T17:31:36.580452+00:00"
     },
     {
       "id": "CatveMasterTV.br@SD",
@@ -465,8 +465,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 238,
-      "hls_checked_at": "2026-12-07T18:01:27.382513+00:00"
+      "segment_bytes_received": 227,
+      "hls_checked_at": "2026-12-08T17:31:36.847792+00:00"
     },
     {
       "id": "Catve2.br@SD",
@@ -482,8 +482,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 237,
-      "hls_checked_at": "2026-12-07T18:01:27.540934+00:00"
+      "segment_bytes_received": 232,
+      "hls_checked_at": "2026-12-08T17:31:37.241803+00:00"
     },
     {
       "id": "ChromaTV.br@SD",
@@ -499,8 +499,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 241,
-      "hls_checked_at": "2026-12-07T18:01:26.604430+00:00"
+      "segment_bytes_received": 244,
+      "hls_checked_at": "2026-12-08T17:31:36.477802+00:00"
     },
     {
       "id": "CineTerror.us@BR",
@@ -517,7 +517,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:26.836484+00:00"
+      "hls_checked_at": "2026-12-08T17:31:35.939297+00:00"
     },
     {
       "id": "CinturaoVerde.br@SD",
@@ -531,7 +531,7 @@
       "format": "hls",
       "hls_validation": "invalid_playlist",
       "hls_http_status": null,
-      "hls_checked_at": "2026-12-07T18:01:26.909821+00:00"
+      "hls_checked_at": "2026-12-08T17:31:36.246798+00:00"
     },
     {
       "id": "ClassiqueTV.br@SD",
@@ -548,7 +548,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:27.036813+00:00"
+      "hls_checked_at": "2026-12-08T17:31:36.679698+00:00"
     },
     {
       "id": "CNNBrasil.br@SD",
@@ -565,7 +565,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 442,
-      "hls_checked_at": "2026-12-07T18:01:27.154656+00:00"
+      "hls_checked_at": "2026-12-08T17:31:36.952821+00:00"
     },
     {
       "id": "COMBrasil.br@SD",
@@ -581,8 +581,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 569,
-      "hls_checked_at": "2026-12-07T18:01:27.195778+00:00"
+      "segment_bytes_received": 525,
+      "hls_checked_at": "2026-12-08T17:31:36.652729+00:00"
     },
     {
       "id": "ComedyCentralBrasil.br@SD",
@@ -599,7 +599,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:27.305485+00:00"
+      "hls_checked_at": "2026-12-08T17:31:36.993093+00:00"
     },
     {
       "id": "ComedyCentralPlutoTV.us@BR",
@@ -615,8 +615,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 1058,
-      "hls_checked_at": "2026-12-07T18:01:27.833505+00:00"
+      "segment_bytes_received": 1061,
+      "hls_checked_at": "2026-12-08T17:31:36.976817+00:00"
     },
     {
       "id": "ComedyCentralSouthPark.us@BR",
@@ -633,7 +633,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:28.046458+00:00"
+      "hls_checked_at": "2026-12-08T17:31:36.957239+00:00"
     },
     {
       "id": "ConectaMaisTV.br@SD",
@@ -650,7 +650,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 304,
-      "hls_checked_at": "2026-12-07T18:01:28.464118+00:00"
+      "hls_checked_at": "2026-12-08T17:31:38.321214+00:00"
     },
     {
       "id": "ConecTVBrasil.br@SD",
@@ -667,7 +667,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:27.854201+00:00"
+      "hls_checked_at": "2026-12-08T17:31:37.520876+00:00"
     },
     {
       "id": "ConexaoTV.br@SD",
@@ -684,7 +684,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 239,
-      "hls_checked_at": "2026-12-07T18:01:27.789244+00:00"
+      "hls_checked_at": "2026-12-08T17:31:37.502709+00:00"
     },
     {
       "id": "CSIMiami.us@BR",
@@ -700,13 +700,13 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:27.910628+00:00"
+      "segment_bytes_received": 1809,
+      "hls_checked_at": "2026-12-08T17:31:37.235601+00:00"
     },
     {
       "id": "CulturaFast.br@SD",
       "name": "Cultura Fast (720p)",
-      "logo": "https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png",
+      "logo": "https://i.ibb.co/HDv0ZPZ1/quadrada-3-pequeno-1723832301.png",
       "category": "General",
       "source": "iptv-org",
       "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
@@ -718,7 +718,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 1032,
-      "hls_checked_at": "2026-12-07T18:01:28.976963+00:00"
+      "hls_checked_at": "2026-12-08T17:31:38.188753+00:00"
     },
     {
       "id": "DemaisTV.br@SD",
@@ -735,7 +735,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:29.075088+00:00"
+      "hls_checked_at": "2026-12-08T17:31:38.452397+00:00"
     },
     {
       "id": "DespertarTV.br@HD",
@@ -752,7 +752,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:29.408548+00:00"
+      "hls_checked_at": "2026-12-08T17:31:38.943305+00:00"
     },
     {
       "id": "DetetivesMedicos.us@BR",
@@ -768,8 +768,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:28.559501+00:00"
+      "segment_bytes_received": 1915,
+      "hls_checked_at": "2026-12-08T17:31:37.788167+00:00"
     },
     {
       "id": "DiffrentStrokesArnold.us@Brazil",
@@ -786,41 +786,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:29.304713+00:00"
-    },
-    {
-      "id": "DiscoveryKidsLatinAmerica.us@Brazil",
-      "name": "Discovery Kids Latin America Brazil (720p) [Geo-blocked]",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls",
-      "hls_validation": "playlist_and_segment_ok",
-      "hls_playlist_type": "master",
-      "hls_http_status": 200,
-      "segment_http_status": 206,
-      "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:28.604584+00:00"
-    },
-    {
-      "id": "DiscoveryWorld.us@Brazil",
-      "name": "Discovery World Brazil (720p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/yNFmUkE.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls",
-      "hls_validation": "playlist_and_segment_ok",
-      "hls_playlist_type": "master",
-      "hls_http_status": 200,
-      "segment_http_status": 206,
-      "segment_bytes_received": 304,
-      "hls_checked_at": "2026-12-07T18:01:28.677059+00:00"
+      "hls_checked_at": "2026-12-08T17:31:37.791722+00:00"
     },
     {
       "id": "DumDum.br@SD",
@@ -837,7 +803,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:29.179298+00:00"
+      "hls_checked_at": "2026-12-08T17:31:38.487443+00:00"
     },
     {
       "id": "ElyTV.br@SD",
@@ -854,7 +820,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:29.264768+00:00"
+      "hls_checked_at": "2026-12-08T17:31:38.551798+00:00"
     },
     {
       "id": "ESPN.br@SD",
@@ -871,7 +837,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 353,
-      "hls_checked_at": "2026-12-07T18:01:29.417764+00:00"
+      "hls_checked_at": "2026-12-08T17:31:38.706498+00:00"
     },
     {
       "id": "ESPN4.br@SD",
@@ -888,7 +854,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 353,
-      "hls_checked_at": "2026-12-07T18:01:29.486441+00:00"
+      "hls_checked_at": "2026-12-08T17:31:38.816313+00:00"
     },
     {
       "id": "EUTV.br@SD",
@@ -905,7 +871,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 602,
-      "hls_checked_at": "2026-12-07T18:01:29.982326+00:00"
+      "hls_checked_at": "2026-12-08T17:31:39.356315+00:00"
     },
     {
       "id": "FailArmy.us@Brazil",
@@ -922,7 +888,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 989,
-      "hls_checked_at": "2026-12-07T18:01:29.939606+00:00"
+      "hls_checked_at": "2026-12-08T17:31:38.828154+00:00"
     },
     {
       "id": "FalaLitoral.br@SD",
@@ -938,8 +904,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 245,
-      "hls_checked_at": "2026-12-07T18:01:29.915837+00:00"
+      "segment_bytes_received": 243,
+      "hls_checked_at": "2026-12-08T17:31:39.349311+00:00"
     },
     {
       "id": "FIFAPlus.uk@Portuguese",
@@ -956,7 +922,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 1285,
-      "hls_checked_at": "2026-12-07T18:01:29.779524+00:00"
+      "hls_checked_at": "2026-12-08T17:31:39.409457+00:00"
     },
     {
       "id": "FilmesSuspense.us@BR",
@@ -973,7 +939,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:30.214246+00:00"
+      "hls_checked_at": "2026-12-08T17:31:39.095643+00:00"
     },
     {
       "id": "FonteTV.br@SD",
@@ -990,7 +956,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:30.484016+00:00"
+      "hls_checked_at": "2026-12-08T17:31:39.943494+00:00"
     },
     {
       "id": "GospelCartoon.br@SD",
@@ -1007,7 +973,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:30.123289+00:00"
+      "hls_checked_at": "2026-12-08T17:31:39.404251+00:00"
     },
     {
       "id": "GospelMovieTV.br@SD",
@@ -1024,7 +990,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:30.211769+00:00"
+      "hls_checked_at": "2026-12-08T17:31:39.501156+00:00"
     },
     {
       "id": "iCarly.us@BR",
@@ -1041,7 +1007,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:30.314023+00:00"
+      "hls_checked_at": "2026-12-08T17:31:39.612215+00:00"
     },
     {
       "id": "ISTV.br@SD",
@@ -1058,7 +1024,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:30.325906+00:00"
+      "hls_checked_at": "2026-12-08T17:31:39.894875+00:00"
     },
     {
       "id": "J3NEWSTV.br@SD",
@@ -1070,12 +1036,9 @@
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls",
-      "hls_validation": "playlist_and_segment_ok",
-      "hls_playlist_type": "media",
-      "hls_http_status": 200,
-      "segment_http_status": 206,
-      "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:31.227178+00:00"
+      "hls_validation": "not_found",
+      "hls_http_status": 404,
+      "hls_checked_at": "2026-12-08T17:31:40.530304+00:00"
     },
     {
       "id": "JornadanasEstrelasANovaGeracao.us@BR",
@@ -1092,7 +1055,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:30.809449+00:00"
+      "hls_checked_at": "2026-12-08T17:31:39.668798+00:00"
     },
     {
       "id": "JornadanasEstrelasDeepSpaceNine.us@BR",
@@ -1109,7 +1072,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:31.427227+00:00"
+      "hls_checked_at": "2026-12-08T17:31:39.792629+00:00"
     },
     {
       "id": "JornadanasEstrelasVoyager.us@BR",
@@ -1126,7 +1089,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:31.326800+00:00"
+      "hls_checked_at": "2026-12-08T17:31:39.884914+00:00"
     },
     {
       "id": "KenanKel.us@BR",
@@ -1143,7 +1106,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:30.674111+00:00"
+      "hls_checked_at": "2026-12-08T17:31:39.922690+00:00"
     },
     {
       "id": "KpopTVPlay.br@SD",
@@ -1160,7 +1123,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:30.833154+00:00"
+      "hls_checked_at": "2026-12-08T17:31:40.276771+00:00"
     },
     {
       "id": "KuriakosKids.pt@SD",
@@ -1176,8 +1139,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 280,
-      "hls_checked_at": "2026-12-07T18:01:32.005722+00:00"
+      "segment_bytes_received": 279,
+      "hls_checked_at": "2026-12-08T17:31:41.664861+00:00"
     },
     {
       "id": "Lke.br@SD",
@@ -1193,8 +1156,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 1470,
-      "hls_checked_at": "2026-12-07T18:01:31.142415+00:00"
+      "segment_bytes_received": 2048,
+      "hls_checked_at": "2026-12-08T17:31:39.992130+00:00"
     },
     {
       "id": "LamoreRockShowWebTV.br@SD",
@@ -1211,7 +1174,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 234,
-      "hls_checked_at": "2026-12-07T18:01:32.423702+00:00"
+      "hls_checked_at": "2026-12-08T17:31:41.728417+00:00"
     },
     {
       "id": "LifetimeLatinAmerica.us@Brazil",
@@ -1227,8 +1190,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:31.757151+00:00"
+      "segment_bytes_received": 304,
+      "hls_checked_at": "2026-12-08T17:31:40.656710+00:00"
     },
     {
       "id": "Loading.br@SD",
@@ -1245,7 +1208,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:31.510602+00:00"
+      "hls_checked_at": "2026-12-08T17:31:40.458919+00:00"
     },
     {
       "id": "MacGyver.us@BR",
@@ -1262,7 +1225,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:31.705562+00:00"
+      "hls_checked_at": "2026-12-08T17:31:40.571228+00:00"
     },
     {
       "id": "MasterChef.us@Brazil",
@@ -1279,7 +1242,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:32.078405+00:00"
+      "hls_checked_at": "2026-12-08T17:31:41.726146+00:00"
     },
     {
       "id": "MBCBrasilTV.br@SD",
@@ -1293,7 +1256,7 @@
       "format": "hls",
       "hls_validation": "invalid_playlist",
       "hls_http_status": null,
-      "hls_checked_at": "2026-12-07T18:01:31.943201+00:00"
+      "hls_checked_at": "2026-12-08T17:31:40.811617+00:00"
     },
     {
       "id": "MTVAreyoutheOne.us@BR",
@@ -1310,7 +1273,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:32.358984+00:00"
+      "hls_checked_at": "2026-12-08T17:31:40.838192+00:00"
     },
     {
       "id": "MTVBiggestPop.us@BR",
@@ -1327,7 +1290,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 1001,
-      "hls_checked_at": "2026-12-07T18:01:32.216708+00:00"
+      "hls_checked_at": "2026-12-08T17:31:40.997791+00:00"
     },
     {
       "id": "MTVCatfish.us@BR",
@@ -1343,8 +1306,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 1040,
-      "hls_checked_at": "2026-12-07T18:01:32.619536+00:00"
+      "segment_bytes_received": 1043,
+      "hls_checked_at": "2026-12-08T17:31:41.216735+00:00"
     },
     {
       "id": "MTVClassic.us@BR",
@@ -1360,8 +1323,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 1807,
-      "hls_checked_at": "2026-12-07T18:01:32.357838+00:00"
+      "segment_bytes_received": 2048,
+      "hls_checked_at": "2026-12-08T17:31:41.202146+00:00"
     },
     {
       "id": "MTVComoEx.us@BR",
@@ -1377,8 +1340,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:32.465723+00:00"
+      "segment_bytes_received": 1971,
+      "hls_checked_at": "2026-12-08T17:31:41.510332+00:00"
     },
     {
       "id": "MTVDating.us@BR",
@@ -1395,7 +1358,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 1043,
-      "hls_checked_at": "2026-12-07T18:01:32.939263+00:00"
+      "hls_checked_at": "2026-12-08T17:31:41.596881+00:00"
     },
     {
       "id": "MTVDrag.us@BR",
@@ -1411,8 +1374,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 1911,
-      "hls_checked_at": "2026-12-07T18:01:32.718382+00:00"
+      "segment_bytes_received": 1939,
+      "hls_checked_at": "2026-12-08T17:31:41.543691+00:00"
     },
     {
       "id": "MTVJovenseMaes.us@BR",
@@ -1429,7 +1392,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 1043,
-      "hls_checked_at": "2026-12-07T18:01:33.132671+00:00"
+      "hls_checked_at": "2026-12-08T17:31:41.911206+00:00"
     },
     {
       "id": "MTVPlutoTV.us@BR",
@@ -1446,7 +1409,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:33.072351+00:00"
+      "hls_checked_at": "2026-12-08T17:31:41.855002+00:00"
     },
     {
       "id": "MTVReality.us@BR",
@@ -1462,8 +1425,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 992,
-      "hls_checked_at": "2026-12-07T18:01:33.340951+00:00"
+      "segment_bytes_received": 2048,
+      "hls_checked_at": "2026-12-08T17:31:41.967912+00:00"
     },
     {
       "id": "MTVRocks.us@BR",
@@ -1480,7 +1443,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:33.232933+00:00"
+      "hls_checked_at": "2026-12-08T17:31:41.944877+00:00"
     },
     {
       "id": "MTVShore.us@BR",
@@ -1497,7 +1460,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:33.101346+00:00"
+      "hls_checked_at": "2026-12-08T17:31:42.004761+00:00"
     },
     {
       "id": "MyTimeMovieNetwork.br@SD",
@@ -1513,8 +1476,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 1347,
-      "hls_checked_at": "2026-12-07T18:01:33.343633+00:00"
+      "segment_bytes_received": 539,
+      "hls_checked_at": "2026-12-08T17:31:42.308416+00:00"
     },
     {
       "id": "Naruto.us@Brazil",
@@ -1531,7 +1494,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:33.455847+00:00"
+      "hls_checked_at": "2026-12-08T17:31:42.113611+00:00"
     },
     {
       "id": "NCIS.us@BR",
@@ -1548,7 +1511,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:33.849671+00:00"
+      "hls_checked_at": "2026-12-08T17:31:42.198537+00:00"
     },
     {
       "id": "NickJrClub.us@BR",
@@ -1564,8 +1527,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 1040,
-      "hls_checked_at": "2026-12-07T18:01:34.729561+00:00"
+      "segment_bytes_received": 1042,
+      "hls_checked_at": "2026-12-08T17:31:42.299319+00:00"
     },
     {
       "id": "Nickelodeon.br@SD",
@@ -1582,7 +1545,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:33.454608+00:00"
+      "hls_checked_at": "2026-12-08T17:31:42.458422+00:00"
     },
     {
       "id": "NickelodeonClassico.us@BR",
@@ -1599,7 +1562,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 1055,
-      "hls_checked_at": "2026-12-07T18:01:33.942197+00:00"
+      "hls_checked_at": "2026-12-08T17:31:42.377797+00:00"
     },
     {
       "id": "NickelodeonTeen.us@BR",
@@ -1615,8 +1578,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:33.789834+00:00"
+      "segment_bytes_received": 1030,
+      "hls_checked_at": "2026-12-08T17:31:42.470510+00:00"
     },
     {
       "id": "NickelodeonToons.us@BR",
@@ -1633,7 +1596,21 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 1036,
-      "hls_checked_at": "2026-12-07T18:01:34.532926+00:00"
+      "hls_checked_at": "2026-12-08T17:31:42.468916+00:00"
+    },
+    {
+      "id": "NickOnlineBobEsponja.br@HD",
+      "name": "NickOnline Bob Esponja [Not 24/7]",
+      "logo": "https://x1colegal.com/nickonlinebobesponja.png",
+      "category": "Animation;Kids",
+      "source": "iptv-org",
+      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
+      "validation": "media_detected",
+      "http_status": 218,
+      "format": "hls",
+      "hls_validation": "http_error",
+      "hls_http_status": 218,
+      "hls_checked_at": "2026-12-08T17:31:43.925599+00:00"
     },
     {
       "id": "NovaEraTV.br@SD",
@@ -1649,8 +1626,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 225,
-      "hls_checked_at": "2026-12-07T18:01:33.915198+00:00"
+      "segment_bytes_received": 229,
+      "hls_checked_at": "2026-12-08T17:31:42.864909+00:00"
     },
     {
       "id": "NovoTempo.br@SD",
@@ -1667,7 +1644,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:34.377833+00:00"
+      "hls_checked_at": "2026-12-08T17:31:43.068222+00:00"
     },
     {
       "id": "NTV.br@SD",
@@ -1684,7 +1661,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 565,
-      "hls_checked_at": "2026-12-07T18:01:35.097796+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.158837+00:00"
     },
     {
       "id": "Numbers.us@BR",
@@ -1701,7 +1678,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:34.281345+00:00"
+      "hls_checked_at": "2026-12-08T17:31:42.728721+00:00"
     },
     {
       "id": "ODiaTV.br@SD",
@@ -1717,8 +1694,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 232,
-      "hls_checked_at": "2026-12-07T18:01:34.164500+00:00"
+      "segment_bytes_received": 234,
+      "hls_checked_at": "2026-12-08T17:31:42.891350+00:00"
     },
     {
       "id": "OEncantadordeCaes.us@Brazil",
@@ -1735,7 +1712,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:34.540486+00:00"
+      "hls_checked_at": "2026-12-08T17:31:42.986776+00:00"
     },
     {
       "id": "OReinoInfantil.us@Brazil",
@@ -1752,7 +1729,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:34.670051+00:00"
+      "hls_checked_at": "2026-12-08T17:31:43.127485+00:00"
     },
     {
       "id": "OggyeasBaratasTontas.us@BR",
@@ -1769,7 +1746,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:35.383071+00:00"
+      "hls_checked_at": "2026-12-08T17:31:43.151909+00:00"
     },
     {
       "id": "OnePiece.us@BR",
@@ -1786,7 +1763,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:34.919204+00:00"
+      "hls_checked_at": "2026-12-08T17:31:43.248675+00:00"
     },
     {
       "id": "PetloversTV.br@SD",
@@ -1802,8 +1779,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 804,
-      "hls_checked_at": "2026-12-07T18:01:35.694438+00:00"
+      "segment_bytes_received": 811,
+      "hls_checked_at": "2026-12-08T17:31:44.238625+00:00"
     },
     {
       "id": "PlenaTV.br@SD",
@@ -1820,7 +1797,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 565,
-      "hls_checked_at": "2026-12-07T18:01:35.491759+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.016477+00:00"
     },
     {
       "id": "PlenitudeTV.br@SD",
@@ -1836,8 +1813,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 222,
-      "hls_checked_at": "2026-12-07T18:01:38.137569+00:00"
+      "segment_bytes_received": 229,
+      "hls_checked_at": "2026-12-08T17:31:45.480325+00:00"
     },
     {
       "id": "PlutoTVAliens.us@BR",
@@ -1854,7 +1831,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:35.300299+00:00"
+      "hls_checked_at": "2026-12-08T17:31:43.540843+00:00"
     },
     {
       "id": "PlutoTVAnimais.us@BR",
@@ -1871,7 +1848,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:36.625728+00:00"
+      "hls_checked_at": "2026-12-08T17:31:43.838365+00:00"
     },
     {
       "id": "PlutoTVAnimeAcao.us@BR",
@@ -1887,8 +1864,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:35.618325+00:00"
+      "segment_bytes_received": 2036,
+      "hls_checked_at": "2026-12-08T17:31:44.114460+00:00"
     },
     {
       "id": "PlutoTVAnime.us@BR",
@@ -1905,7 +1882,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:36.410140+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.180276+00:00"
     },
     {
       "id": "PlutoTVBangBang.us@BR",
@@ -1922,7 +1899,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:35.854295+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.273689+00:00"
     },
     {
       "id": "PlutoTVCanalUOL.us@BR",
@@ -1939,7 +1916,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:36.249463+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.523024+00:00"
     },
     {
       "id": "PlutoTVCineClassicos.us@BR",
@@ -1956,7 +1933,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:36.075378+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.423724+00:00"
     },
     {
       "id": "PlutoTVCineComedia.us@BR",
@@ -1973,7 +1950,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:36.334637+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.477325+00:00"
     },
     {
       "id": "PlutoTVCineComediaRomantica.us@BR",
@@ -1990,7 +1967,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:37.628471+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.505875+00:00"
     },
     {
       "id": "PlutoTVCineCrime.us@BR",
@@ -2007,7 +1984,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:36.551893+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.532682+00:00"
     },
     {
       "id": "PlutoTVCineDrama.us@BR",
@@ -2024,7 +2001,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:37.889212+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.736883+00:00"
     },
     {
       "id": "PlutoTVCineFamilia.us@BR",
@@ -2041,7 +2018,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:36.929763+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.772830+00:00"
     },
     {
       "id": "PlutoTVCineInspiracao.us@BR",
@@ -2058,7 +2035,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:36.925654+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.840591+00:00"
     },
     {
       "id": "PlutoTVCineRomance.us@BR",
@@ -2075,7 +2052,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:37.305122+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.792419+00:00"
     },
     {
       "id": "PlutoTVCineSucessos.us@BR",
@@ -2092,7 +2069,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:37.300086+00:00"
+      "hls_checked_at": "2026-12-08T17:31:44.811018+00:00"
     },
     {
       "id": "PlutoTVCozinha.us@BR",
@@ -2109,7 +2086,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:37.437608+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.023284+00:00"
     },
     {
       "id": "PlutoTVDesenhosClassicos.us@BR",
@@ -2126,7 +2103,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:37.981156+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.050815+00:00"
     },
     {
       "id": "PlutoTVEsportes.us@BR",
@@ -2142,8 +2119,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:37.664350+00:00"
+      "segment_bytes_received": 1887,
+      "hls_checked_at": "2026-12-08T17:31:45.110657+00:00"
     },
     {
       "id": "PlutoTVFiccaoCientifica.us@BR",
@@ -2160,7 +2137,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:37.797032+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.095740+00:00"
     },
     {
       "id": "PlutoTVFilmesAcao.us@BR",
@@ -2177,7 +2154,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.134677+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.097877+00:00"
     },
     {
       "id": "PlutoTVFilmesAventura.us@BR",
@@ -2194,7 +2171,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.074374+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.291163+00:00"
     },
     {
       "id": "PlutoTVFilmesdeLuta.us@BR",
@@ -2210,8 +2187,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.165298+00:00"
+      "segment_bytes_received": 1996,
+      "hls_checked_at": "2026-12-08T17:31:45.334229+00:00"
     },
     {
       "id": "PlutoTVFilmesNacionais.us@BR",
@@ -2228,7 +2205,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.401168+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.364198+00:00"
     },
     {
       "id": "PlutoTVHistoria.us@BR",
@@ -2245,7 +2222,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.359204+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.368400+00:00"
     },
     {
       "id": "PlutoTVInvestigacao.us@BR",
@@ -2262,7 +2239,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.453250+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.402509+00:00"
     },
     {
       "id": "PlutoTVJunior.us@BR",
@@ -2279,7 +2256,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.489573+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.568362+00:00"
     },
     {
       "id": "PlutoTVKFOOD.us@BR",
@@ -2296,7 +2273,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.526837+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.621409+00:00"
     },
     {
       "id": "PlutoTVKids.us@BR",
@@ -2313,7 +2290,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.541749+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.630595+00:00"
     },
     {
       "id": "PlutoTVKidsClub.us@BR",
@@ -2330,7 +2307,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.676241+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.652270+00:00"
     },
     {
       "id": "PlutoTVMisterios.us@BR",
@@ -2347,7 +2324,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.772747+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.814566+00:00"
     },
     {
       "id": "PlutoTVNatureza.us@BR",
@@ -2364,7 +2341,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.815784+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.744933+00:00"
     },
     {
       "id": "PlutoTVNegocioFechado.us@BR",
@@ -2381,7 +2358,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.856946+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.852846+00:00"
     },
     {
       "id": "PlutoTVNetmovies.us@BR",
@@ -2398,7 +2375,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:38.860066+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.009806+00:00"
     },
     {
       "id": "PlutoTVNovelas.us@BR",
@@ -2415,7 +2392,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:39.185317+00:00"
+      "hls_checked_at": "2026-12-08T17:31:45.939868+00:00"
     },
     {
       "id": "PlutoTVPaisagensporStingray.us@BR",
@@ -2431,8 +2408,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 1037,
-      "hls_checked_at": "2026-12-07T18:01:39.772552+00:00"
+      "segment_bytes_received": 2048,
+      "hls_checked_at": "2026-12-08T17:31:46.014732+00:00"
     },
     {
       "id": "PlutoTVPolicial.us@BR",
@@ -2449,7 +2426,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:39.155070+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.510766+00:00"
     },
     {
       "id": "PlutoTVRecordNews.us@BR",
@@ -2466,7 +2443,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 1025,
-      "hls_checked_at": "2026-12-07T18:01:39.301877+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.100867+00:00"
     },
     {
       "id": "PlutoTVRetro.us@BR",
@@ -2482,8 +2459,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:39.529439+00:00"
+      "segment_bytes_received": 1927,
+      "hls_checked_at": "2026-12-08T17:31:46.143739+00:00"
     },
     {
       "id": "PlutoTVSeriesAcao.us@BR",
@@ -2500,7 +2477,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:39.185917+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.210704+00:00"
     },
     {
       "id": "PlutoTVSeriesComedia.us@BR",
@@ -2516,8 +2493,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 2008,
-      "hls_checked_at": "2026-12-07T18:01:39.531927+00:00"
+      "segment_bytes_received": 2048,
+      "hls_checked_at": "2026-12-08T17:31:46.325843+00:00"
     },
     {
       "id": "PlutoTVSeriesCriminais.us@BR",
@@ -2534,7 +2511,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:39.532633+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.280142+00:00"
     },
     {
       "id": "PlutoTVSeriesDrama.us@BR",
@@ -2551,7 +2528,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:40.424105+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.438780+00:00"
     },
     {
       "id": "PlutoTVSeriesNovelescas.us@BR",
@@ -2568,7 +2545,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:39.623485+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.426880+00:00"
     },
     {
       "id": "PlutoTVSeriesSciFi.us@BR",
@@ -2585,7 +2562,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:39.888436+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.497018+00:00"
     },
     {
       "id": "PlutoTVShowsporStingray.us@BR",
@@ -2602,7 +2579,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 1060,
-      "hls_checked_at": "2026-12-07T18:01:39.936195+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.673183+00:00"
     },
     {
       "id": "PlutoTVTerrorTrash.us@BR",
@@ -2619,7 +2596,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:39.849237+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.603626+00:00"
     },
     {
       "id": "PlutoTVTurbo.us@BR",
@@ -2636,7 +2613,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:40.143070+00:00"
+      "hls_checked_at": "2026-12-08T17:31:47.226512+00:00"
     },
     {
       "id": "PlutoTVViagens.us@BR",
@@ -2653,7 +2630,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:40.141718+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.713197+00:00"
     },
     {
       "id": "PlutoTVVidaReal.us@BR",
@@ -2670,7 +2647,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:40.202892+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.776737+00:00"
     },
     {
       "id": "PrimerTV.br@SD",
@@ -2686,8 +2663,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 260,
-      "hls_checked_at": "2026-12-07T18:01:40.543161+00:00"
+      "segment_bytes_received": 259,
+      "hls_checked_at": "2026-12-08T17:31:47.273226+00:00"
     },
     {
       "id": "ProntosocorroHistoriasDeEmergencia.us@Brazil",
@@ -2704,7 +2681,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:40.309826+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.905222+00:00"
     },
     {
       "id": "RBATV.br@SD",
@@ -2721,7 +2698,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 552,
-      "hls_checked_at": "2026-12-07T18:01:40.532708+00:00"
+      "hls_checked_at": "2026-12-08T17:31:47.162569+00:00"
     },
     {
       "id": "RedBullTV.at@BR",
@@ -2738,7 +2715,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 1160,
-      "hls_checked_at": "2026-12-07T18:01:40.608962+00:00"
+      "hls_checked_at": "2026-12-08T17:31:46.982724+00:00"
     },
     {
       "id": "RedeBrasil.br@SD",
@@ -2750,9 +2727,12 @@
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls",
-      "hls_validation": "http_error",
-      "hls_http_status": 500,
-      "hls_checked_at": "2026-12-07T18:01:40.602990+00:00"
+      "hls_validation": "playlist_and_segment_ok",
+      "hls_playlist_type": "media",
+      "hls_http_status": 200,
+      "segment_http_status": 206,
+      "segment_bytes_received": 2048,
+      "hls_checked_at": "2026-12-08T17:31:47.659859+00:00"
     },
     {
       "id": "RedeFamilia.br@SD",
@@ -2769,7 +2749,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:40.884624+00:00"
+      "hls_checked_at": "2026-12-08T17:31:47.594859+00:00"
     },
     {
       "id": "RedeGospel.br@SD",
@@ -2786,7 +2766,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 602,
-      "hls_checked_at": "2026-12-07T18:01:40.786452+00:00"
+      "hls_checked_at": "2026-12-08T17:31:47.477878+00:00"
     },
     {
       "id": "RedeMeioNorte.br@SD",
@@ -2803,7 +2783,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:41.786835+00:00"
+      "hls_checked_at": "2026-12-08T17:31:48.660979+00:00"
     },
     {
       "id": "RedeMinas.br@SD",
@@ -2819,8 +2799,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 251,
-      "hls_checked_at": "2026-12-07T18:01:41.954893+00:00"
+      "segment_bytes_received": 252,
+      "hls_checked_at": "2026-12-08T17:31:48.572274+00:00"
     },
     {
       "id": "RedeNGT.br@SD",
@@ -2837,7 +2817,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:41.852618+00:00"
+      "hls_checked_at": "2026-12-08T17:31:48.773680+00:00"
     },
     {
       "id": "RedeSeculo21.br@SD",
@@ -2854,7 +2834,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:41.203260+00:00"
+      "hls_checked_at": "2026-12-08T17:31:48.164678+00:00"
     },
     {
       "id": "RedeSPTV.br@SD",
@@ -2870,8 +2850,25 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 819,
-      "hls_checked_at": "2026-12-07T18:01:41.941226+00:00"
+      "segment_bytes_received": 811,
+      "hls_checked_at": "2026-12-08T17:31:48.782973+00:00"
+    },
+    {
+      "id": "RedeTVMais.br@SD",
+      "name": "Rede TV! Mais (720p)",
+      "logo": "https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls",
+      "hls_validation": "playlist_and_segment_ok",
+      "hls_playlist_type": "master",
+      "hls_http_status": 200,
+      "segment_http_status": 200,
+      "segment_bytes_received": 588,
+      "hls_checked_at": "2026-12-08T17:31:48.157149+00:00"
     },
     {
       "id": "RedeTV.br@SD",
@@ -2887,8 +2884,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:41.490413+00:00"
+      "segment_bytes_received": 304,
+      "hls_checked_at": "2026-12-08T17:31:48.872901+00:00"
     },
     {
       "id": "RedeTVParana.br@SD",
@@ -2904,8 +2901,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 235,
-      "hls_checked_at": "2026-12-07T18:01:43.099798+00:00"
+      "segment_bytes_received": 230,
+      "hls_checked_at": "2026-12-08T17:31:50.278923+00:00"
     },
     {
       "id": "RITTV.br@SD",
@@ -2922,7 +2919,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 304,
-      "hls_checked_at": "2026-12-07T18:01:42.709523+00:00"
+      "hls_checked_at": "2026-12-08T17:31:50.006945+00:00"
     },
     {
       "id": "SBTInterior.br@SD",
@@ -2939,7 +2936,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 602,
-      "hls_checked_at": "2026-12-07T18:01:42.495509+00:00"
+      "hls_checked_at": "2026-12-08T17:31:49.663759+00:00"
     },
     {
       "id": "SBTNacional.br@SD",
@@ -2956,7 +2953,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:42.123330+00:00"
+      "hls_checked_at": "2026-12-08T17:31:49.159414+00:00"
     },
     {
       "id": "SBTNews.br@SD",
@@ -2973,7 +2970,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 1568,
-      "hls_checked_at": "2026-12-07T18:01:42.482492+00:00"
+      "hls_checked_at": "2026-12-08T17:31:49.452416+00:00"
     },
     {
       "id": "SBTNovaMutum.br@SD",
@@ -2989,8 +2986,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 817,
-      "hls_checked_at": "2026-12-07T18:01:43.088702+00:00"
+      "segment_bytes_received": 818,
+      "hls_checked_at": "2026-12-08T17:31:50.056322+00:00"
     },
     {
       "id": "SICTV.br@SD",
@@ -3007,7 +3004,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:43.075198+00:00"
+      "hls_checked_at": "2026-12-08T17:31:50.644717+00:00"
     },
     {
       "id": "SmithsonianChannelPlutoTV.us@BR",
@@ -3024,7 +3021,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:42.856664+00:00"
+      "hls_checked_at": "2026-12-08T17:31:49.731999+00:00"
     },
     {
       "id": "SonyChannel.br@SD",
@@ -3040,8 +3037,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:43.084908+00:00"
+      "segment_bytes_received": 304,
+      "hls_checked_at": "2026-12-08T17:31:50.374260+00:00"
     },
     {
       "id": "SOUTV.br@SD",
@@ -3057,8 +3054,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 812,
-      "hls_checked_at": "2026-12-07T18:01:43.864048+00:00"
+      "segment_bytes_received": 819,
+      "hls_checked_at": "2026-12-08T17:31:51.113362+00:00"
     },
     {
       "id": "SouthParkColecaoCartman.us@BR",
@@ -3075,7 +3072,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:43.719596+00:00"
+      "hls_checked_at": "2026-12-08T17:31:50.283343+00:00"
     },
     {
       "id": "SouthParkColecaoKenny.us@BR",
@@ -3092,7 +3089,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:43.435608+00:00"
+      "hls_checked_at": "2026-12-08T17:31:50.322612+00:00"
     },
     {
       "id": "SouthParkColecaoKyle.us@BR",
@@ -3109,7 +3106,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:43.902844+00:00"
+      "hls_checked_at": "2026-12-08T17:31:50.585571+00:00"
     },
     {
       "id": "SouthParkColecaoStan.us@BR",
@@ -3126,7 +3123,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:43.470733+00:00"
+      "hls_checked_at": "2026-12-08T17:31:50.541964+00:00"
     },
     {
       "id": "StarTrek.us@BR",
@@ -3143,7 +3140,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:43.473396+00:00"
+      "hls_checked_at": "2026-12-08T17:31:50.582640+00:00"
     },
     {
       "id": "StudioUniversalLatinAmerica.us@Brazil",
@@ -3160,7 +3157,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 304,
-      "hls_checked_at": "2026-12-07T18:01:44.073590+00:00"
+      "hls_checked_at": "2026-12-08T17:31:51.084489+00:00"
     },
     {
       "id": "STZTV.br@SD",
@@ -3177,7 +3174,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 589,
-      "hls_checked_at": "2026-12-07T18:01:43.922542+00:00"
+      "hls_checked_at": "2026-12-08T17:31:51.149117+00:00"
     },
     {
       "id": "TastemadeBrasil.us@Brazil",
@@ -3193,8 +3190,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 987,
-      "hls_checked_at": "2026-12-07T18:01:44.269224+00:00"
+      "segment_bytes_received": 989,
+      "hls_checked_at": "2026-12-08T17:31:50.950298+00:00"
     },
     {
       "id": "TCM10HD.br@SD",
@@ -3211,7 +3208,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:46.462805+00:00"
+      "hls_checked_at": "2026-12-08T17:31:52.648321+00:00"
     },
     {
       "id": "TELE6.bo@SD",
@@ -3227,8 +3224,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 347,
-      "hls_checked_at": "2026-12-07T18:01:44.265775+00:00"
+      "segment_bytes_received": 334,
+      "hls_checked_at": "2026-12-08T17:31:51.117930+00:00"
     },
     {
       "id": "TelecineCult.br@SD",
@@ -3245,7 +3242,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:45.118553+00:00"
+      "hls_checked_at": "2026-12-08T17:31:52.377832+00:00"
     },
     {
       "id": "TelecineFun.br@SD",
@@ -3262,7 +3259,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:45.151366+00:00"
+      "hls_checked_at": "2026-12-08T17:31:52.498644+00:00"
     },
     {
       "id": "TelecinePremium.br@SD",
@@ -3279,7 +3276,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:45.278369+00:00"
+      "hls_checked_at": "2026-12-08T17:31:52.529555+00:00"
     },
     {
       "id": "TelecineTouch.br@SD",
@@ -3296,7 +3293,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:45.501309+00:00"
+      "hls_checked_at": "2026-12-08T17:31:52.539209+00:00"
     },
     {
       "id": "ThePetCollective.us@Brazil",
@@ -3312,8 +3309,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 1017,
-      "hls_checked_at": "2026-12-07T18:01:44.677704+00:00"
+      "segment_bytes_received": 1019,
+      "hls_checked_at": "2026-12-08T17:31:51.471676+00:00"
     },
     {
       "id": "TimesBrasil.br@SD",
@@ -3330,24 +3327,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:45.174535+00:00"
-    },
-    {
-      "id": "TNTLatinAmerica.us@Brazil",
-      "name": "TNT Latin America Brazil (720p) [Geo-blocked]",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "http://15.204.246.24:8080/TNTHD/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls",
-      "hls_validation": "playlist_and_segment_ok",
-      "hls_playlist_type": "master",
-      "hls_http_status": 200,
-      "segment_http_status": 206,
-      "segment_bytes_received": 304,
-      "hls_checked_at": "2026-12-07T18:01:45.256523+00:00"
+      "hls_checked_at": "2026-12-08T17:31:51.681668+00:00"
     },
     {
       "id": "Tokusato.us@Brazil",
@@ -3363,8 +3343,25 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
+      "segment_bytes_received": 2029,
+      "hls_checked_at": "2026-12-08T17:31:51.951225+00:00"
+    },
+    {
+      "id": "TooncastBrasil.br@SD",
+      "name": "Tooncast Brasil (480p)",
+      "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+      "category": "Kids",
+      "source": "iptv-org",
+      "url": "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls",
+      "hls_validation": "playlist_and_segment_ok",
+      "hls_playlist_type": "media",
+      "hls_http_status": 200,
+      "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:45.516097+00:00"
+      "hls_checked_at": "2026-12-08T17:31:52.566561+00:00"
     },
     {
       "id": "Tooncast.us@Brazil",
@@ -3380,8 +3377,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:45.766130+00:00"
+      "segment_bytes_received": 324,
+      "hls_checked_at": "2026-12-08T17:31:53.087593+00:00"
     },
     {
       "id": "TraceBrazuca.fr@HD",
@@ -3398,7 +3395,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:46.008038+00:00"
+      "hls_checked_at": "2026-12-08T17:31:53.138547+00:00"
     },
     {
       "id": "TurmadaMonica.us@Brazil",
@@ -3414,8 +3411,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 1001,
-      "hls_checked_at": "2026-12-07T18:01:45.700376+00:00"
+      "segment_bytes_received": 1607,
+      "hls_checked_at": "2026-12-08T17:31:52.875251+00:00"
     },
     {
       "id": "TVACritica.br@SD",
@@ -3432,21 +3429,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 602,
-      "hls_checked_at": "2026-12-07T18:01:45.883983+00:00"
-    },
-    {
-      "id": "TVAFolha.br@SD",
-      "name": "TV A Folha (720p)",
-      "logo": "https://i.imgur.com/I7XGMhj.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls",
-      "hls_validation": "not_found",
-      "hls_http_status": 404,
-      "hls_checked_at": "2026-12-07T18:01:46.640135+00:00"
+      "hls_checked_at": "2026-12-08T17:31:53.029244+00:00"
     },
     {
       "id": "TVAldeia.br@SD",
@@ -3463,7 +3446,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:47.086008+00:00"
+      "hls_checked_at": "2026-12-08T17:31:53.614266+00:00"
     },
     {
       "id": "TVAliancaCatarinense.br@SD",
@@ -3479,8 +3462,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 818,
-      "hls_checked_at": "2026-12-07T18:01:46.728155+00:00"
+      "segment_bytes_received": 804,
+      "hls_checked_at": "2026-12-08T17:31:53.996584+00:00"
     },
     {
       "id": "TVAlternativa.br@SD",
@@ -3497,7 +3480,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:51.322775+00:00"
+      "hls_checked_at": "2026-12-08T17:31:53.946096+00:00"
     },
     {
       "id": "TVArapuan.br@SD",
@@ -3514,7 +3497,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 259,
-      "hls_checked_at": "2026-12-07T18:01:46.334752+00:00"
+      "hls_checked_at": "2026-12-08T17:31:53.465727+00:00"
     },
     {
       "id": "TVBahia.br@HD",
@@ -3528,7 +3511,24 @@
       "format": "hls",
       "hls_validation": "playlist_without_segments",
       "hls_http_status": null,
-      "hls_checked_at": "2026-12-07T18:01:46.642590+00:00"
+      "hls_checked_at": "2026-12-08T17:31:53.432084+00:00"
+    },
+    {
+      "id": "TVBrasilOeste.br@SD",
+      "name": "TV Brasil Oeste (720p)",
+      "logo": "https://i.imgur.com/noqGfuy.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls",
+      "hls_validation": "playlist_and_segment_ok",
+      "hls_playlist_type": "master",
+      "hls_http_status": 200,
+      "segment_http_status": 206,
+      "segment_bytes_received": 238,
+      "hls_checked_at": "2026-12-08T17:31:55.454897+00:00"
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -3545,7 +3545,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:48.017008+00:00"
+      "hls_checked_at": "2026-12-08T17:31:55.123830+00:00"
     },
     {
       "id": "TVBrusque.br@SD",
@@ -3561,25 +3561,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 230,
-      "hls_checked_at": "2026-12-07T18:01:48.488090+00:00"
-    },
-    {
-      "id": "TVCamara.br@SD",
-      "name": "TV Camara (Brazil) (1080p)",
-      "logo": "https://i.imgur.com/Sdou1Ab.png",
-      "category": "Legislative",
-      "source": "iptv-org",
-      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls",
-      "hls_validation": "playlist_and_segment_ok",
-      "hls_playlist_type": "master",
-      "hls_http_status": 200,
-      "segment_http_status": 200,
-      "segment_bytes_received": 834,
-      "hls_checked_at": "2026-12-07T18:01:48.240088+00:00"
+      "segment_bytes_received": 233,
+      "hls_checked_at": "2026-12-08T17:31:55.576699+00:00"
     },
     {
       "id": "TVCancaoNova.br@SD",
@@ -3595,8 +3578,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:47.338099+00:00"
+      "segment_bytes_received": 304,
+      "hls_checked_at": "2026-12-08T17:31:54.325100+00:00"
     },
     {
       "id": "TVCaravelas.br@SD",
@@ -3612,8 +3595,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 819,
-      "hls_checked_at": "2026-12-07T18:01:48.189803+00:00"
+      "segment_bytes_received": 815,
+      "hls_checked_at": "2026-12-08T17:31:54.959224+00:00"
     },
     {
       "id": "TVCidadeVerdeCuiaba.br@SD",
@@ -3630,7 +3613,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:49.431457+00:00"
+      "hls_checked_at": "2026-12-08T17:31:55.602775+00:00"
     },
     {
       "id": "TVClube.br@SD",
@@ -3646,8 +3629,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 242,
-      "hls_checked_at": "2026-12-07T18:01:48.546203+00:00"
+      "segment_bytes_received": 241,
+      "hls_checked_at": "2026-12-08T17:31:55.155524+00:00"
     },
     {
       "id": "TVComunitaria.br@SD",
@@ -3663,8 +3646,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 270,
-      "hls_checked_at": "2026-12-07T18:01:48.541483+00:00"
+      "segment_bytes_received": 273,
+      "hls_checked_at": "2026-12-08T17:31:55.416725+00:00"
     },
     {
       "id": "TVCuruca.br@SD",
@@ -3681,7 +3664,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:48.498406+00:00"
+      "hls_checked_at": "2026-12-08T17:31:55.536639+00:00"
     },
     {
       "id": "TVDifusao.br@SD",
@@ -3697,8 +3680,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 191,
-      "hls_checked_at": "2026-12-07T18:01:49.361001+00:00"
+      "segment_bytes_received": 190,
+      "hls_checked_at": "2026-12-08T17:31:56.647465+00:00"
     },
     {
       "id": "TVEvangelizar.br@SD",
@@ -3714,8 +3697,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:49.107020+00:00"
+      "segment_bytes_received": 304,
+      "hls_checked_at": "2026-12-08T17:31:56.122137+00:00"
     },
     {
       "id": "TVGazeta.br@SD",
@@ -3732,7 +3715,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:49.119111+00:00"
+      "hls_checked_at": "2026-12-08T17:31:56.143492+00:00"
     },
     {
       "id": "TVGRANDENATALHDTVBRASIL.br@SD",
@@ -3749,7 +3732,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:49.294583+00:00"
+      "hls_checked_at": "2026-12-08T17:31:56.246880+00:00"
     },
     {
       "id": "TVGuara.br@SD",
@@ -3765,8 +3748,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 825,
-      "hls_checked_at": "2026-12-07T18:01:50.241226+00:00"
+      "segment_bytes_received": 810,
+      "hls_checked_at": "2026-12-08T17:31:56.581923+00:00"
     },
     {
       "id": "TVGuarapari.br@SD",
@@ -3782,8 +3765,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 291,
-      "hls_checked_at": "2026-12-07T18:01:50.945482+00:00"
+      "segment_bytes_received": 287,
+      "hls_checked_at": "2026-12-08T17:31:57.780798+00:00"
     },
     {
       "id": "TVJustica.br@SD",
@@ -3800,7 +3783,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:49.877057+00:00"
+      "hls_checked_at": "2026-12-08T17:31:56.826085+00:00"
     },
     {
       "id": "TVLifeAmerica.br@HD",
@@ -3817,24 +3800,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:50.262697+00:00"
-    },
-    {
-      "id": "TVLitoralRN.br@SD",
-      "name": "TV Litoral RN (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls",
-      "hls_validation": "playlist_and_segment_ok",
-      "hls_playlist_type": "master",
-      "hls_http_status": 200,
-      "segment_http_status": 206,
-      "segment_bytes_received": 229,
-      "hls_checked_at": "2026-12-07T18:01:51.223643+00:00"
+      "hls_checked_at": "2026-12-08T17:31:57.255190+00:00"
     },
     {
       "id": "TVMaanaim.br@SD",
@@ -3850,8 +3816,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 362,
-      "hls_checked_at": "2026-12-07T18:01:51.099630+00:00"
+      "segment_bytes_received": 363,
+      "hls_checked_at": "2026-12-08T17:31:57.536925+00:00"
     },
     {
       "id": "TVMaisMarica.br@SD",
@@ -3868,7 +3834,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 236,
-      "hls_checked_at": "2026-12-07T18:01:50.878374+00:00"
+      "hls_checked_at": "2026-12-08T17:31:57.380348+00:00"
     },
     {
       "id": "TVManaBrasil.pt@SD",
@@ -3884,8 +3850,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 283,
-      "hls_checked_at": "2026-12-07T18:01:51.625547+00:00"
+      "segment_bytes_received": 279,
+      "hls_checked_at": "2026-12-08T17:31:58.345608+00:00"
     },
     {
       "id": "TVMarajoara.br@SD",
@@ -3902,7 +3868,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 234,
-      "hls_checked_at": "2026-12-07T18:01:52.792885+00:00"
+      "hls_checked_at": "2026-12-08T17:31:58.966271+00:00"
     },
     {
       "id": "TVMegaBrejo.br@HD",
@@ -3918,8 +3884,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 811,
-      "hls_checked_at": "2026-12-07T18:01:52.110262+00:00"
+      "segment_bytes_received": 804,
+      "hls_checked_at": "2026-12-08T17:31:58.615105+00:00"
     },
     {
       "id": "TVMetropole.br@SD",
@@ -3935,8 +3901,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 235,
-      "hls_checked_at": "2026-12-07T18:01:52.790320+00:00"
+      "segment_bytes_received": 233,
+      "hls_checked_at": "2026-12-08T17:31:59.212770+00:00"
     },
     {
       "id": "TVPadreCicero.br@SD",
@@ -3952,8 +3918,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 811,
-      "hls_checked_at": "2026-12-07T18:01:52.347284+00:00"
+      "segment_bytes_received": 818,
+      "hls_checked_at": "2026-12-08T17:31:58.713829+00:00"
     },
     {
       "id": "TVPaiEterno.br@SD",
@@ -3970,7 +3936,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:51.884206+00:00"
+      "hls_checked_at": "2026-12-08T17:31:58.474711+00:00"
     },
     {
       "id": "TVParanaTurismo.br@SD",
@@ -3987,7 +3953,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:52.217181+00:00"
+      "hls_checked_at": "2026-12-08T17:31:59.031243+00:00"
     },
     {
       "id": "TVPassoFundo.br@SD",
@@ -4004,7 +3970,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 541,
-      "hls_checked_at": "2026-12-07T18:01:52.343486+00:00"
+      "hls_checked_at": "2026-12-08T17:31:59.030025+00:00"
     },
     {
       "id": "TVPetropolis.br@SD",
@@ -4020,8 +3986,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 810,
-      "hls_checked_at": "2026-12-07T18:01:53.097629+00:00"
+      "segment_bytes_received": 816,
+      "hls_checked_at": "2026-12-08T17:31:59.967422+00:00"
     },
     {
       "id": "TVSaoRaimundo.br@SD",
@@ -4038,7 +4004,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:52.595709+00:00"
+      "hls_checked_at": "2026-12-08T17:31:59.521530+00:00"
     },
     {
       "id": "TVSenado.br@SD",
@@ -4055,7 +4021,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:52.939992+00:00"
+      "hls_checked_at": "2026-12-08T17:31:59.674731+00:00"
     },
     {
       "id": "TVSeries.br@SD",
@@ -4072,7 +4038,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:52.678139+00:00"
+      "hls_checked_at": "2026-12-08T17:31:59.444426+00:00"
     },
     {
       "id": "TVSimSaoMateus.br@SD",
@@ -4088,8 +4054,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 234,
-      "hls_checked_at": "2026-12-07T18:01:53.178309+00:00"
+      "segment_bytes_received": 235,
+      "hls_checked_at": "2026-12-08T17:31:59.822690+00:00"
     },
     {
       "id": "TVSulBahia.br@SD",
@@ -4105,8 +4071,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 223,
-      "hls_checked_at": "2026-12-07T18:01:53.641155+00:00"
+      "segment_bytes_received": 227,
+      "hls_checked_at": "2026-12-08T17:32:00.254086+00:00"
     },
     {
       "id": "TVTerceiroAnjo.br@SD",
@@ -4122,8 +4088,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 189,
-      "hls_checked_at": "2026-12-07T18:01:53.980098+00:00"
+      "segment_bytes_received": 193,
+      "hls_checked_at": "2026-12-08T17:32:01.919423+00:00"
     },
     {
       "id": "TVUFOP.br@HD",
@@ -4140,7 +4106,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:53.974937+00:00"
+      "hls_checked_at": "2026-12-08T17:32:00.863753+00:00"
     },
     {
       "id": "TVUniversal.br@SD",
@@ -4156,8 +4122,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 514,
-      "hls_checked_at": "2026-12-07T18:01:53.679352+00:00"
+      "segment_bytes_received": 513,
+      "hls_checked_at": "2026-12-08T17:32:00.278414+00:00"
     },
     {
       "id": "TVVicosa.br@SD",
@@ -4173,8 +4139,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 588,
-      "hls_checked_at": "2026-12-07T18:01:53.552032+00:00"
+      "segment_bytes_received": 601,
+      "hls_checked_at": "2026-12-08T17:32:00.091780+00:00"
     },
     {
       "id": "TVVilaReal.br@SD",
@@ -4191,7 +4157,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 565,
-      "hls_checked_at": "2026-12-07T18:01:56.644374+00:00"
+      "hls_checked_at": "2026-12-08T17:32:00.857103+00:00"
     },
     {
       "id": "TVZoom.br@SD",
@@ -4208,7 +4174,24 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 589,
-      "hls_checked_at": "2026-12-07T18:01:56.671878+00:00"
+      "hls_checked_at": "2026-12-08T17:32:01.102090+00:00"
+    },
+    {
+      "id": "TVPlusPet.br@SD",
+      "name": "TV+Pet",
+      "logo": "https://www.tvmaispet.com.br/images/tvpet-logo.png",
+      "category": "Entertainment",
+      "source": "iptv-org",
+      "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls",
+      "hls_validation": "playlist_and_segment_ok",
+      "hls_playlist_type": "media",
+      "hls_http_status": 200,
+      "segment_http_status": 206,
+      "segment_bytes_received": 2048,
+      "hls_checked_at": "2026-12-08T17:32:01.462033+00:00"
     },
     {
       "id": "TVCOMMaceio.br@SD",
@@ -4225,7 +4208,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:54.122248+00:00"
+      "hls_checked_at": "2026-12-08T17:32:01.042805+00:00"
     },
     {
       "id": "TVEBahia.br@SD",
@@ -4241,8 +4224,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 723,
-      "hls_checked_at": "2026-12-07T18:01:54.805151+00:00"
+      "segment_bytes_received": 755,
+      "hls_checked_at": "2026-12-08T17:32:02.307622+00:00"
     },
     {
       "id": "TVERS.br@SD",
@@ -4258,8 +4241,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 738,
-      "hls_checked_at": "2026-12-07T18:01:56.121567+00:00"
+      "segment_bytes_received": 725,
+      "hls_checked_at": "2026-12-08T17:32:03.114664+00:00"
     },
     {
       "id": "TVideoNews.br@SD",
@@ -4275,8 +4258,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 200,
-      "segment_bytes_received": 818,
-      "hls_checked_at": "2026-12-07T18:01:55.137725+00:00"
+      "segment_bytes_received": 811,
+      "hls_checked_at": "2026-12-08T17:32:02.561346+00:00"
     },
     {
       "id": "TVitape.br@SD",
@@ -4293,7 +4276,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:54.618021+00:00"
+      "hls_checked_at": "2026-12-08T17:32:01.690339+00:00"
     },
     {
       "id": "TVLatinaSat.br@HD",
@@ -4310,7 +4293,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:56.025421+00:00"
+      "hls_checked_at": "2026-12-08T17:32:02.996018+00:00"
     },
     {
       "id": "TVNBN.br@SD",
@@ -4327,7 +4310,7 @@
       "hls_http_status": 200,
       "segment_http_status": 200,
       "segment_bytes_received": 589,
-      "hls_checked_at": "2026-12-07T18:01:56.870140+00:00"
+      "hls_checked_at": "2026-12-08T17:32:04.847888+00:00"
     },
     {
       "id": "UMATV.br@HD",
@@ -4344,7 +4327,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:55.905122+00:00"
+      "hls_checked_at": "2026-12-08T17:32:02.796827+00:00"
     },
     {
       "id": "UnisulTV.br@SD",
@@ -4361,7 +4344,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 2048,
-      "hls_checked_at": "2026-12-07T18:01:57.118367+00:00"
+      "hls_checked_at": "2026-12-08T17:32:03.795967+00:00"
     },
     {
       "id": "VEJAPlusTV.br@HD",
@@ -4378,7 +4361,7 @@
       "hls_http_status": 200,
       "segment_http_status": 206,
       "segment_bytes_received": 593,
-      "hls_checked_at": "2026-12-07T18:01:56.235329+00:00"
+      "hls_checked_at": "2026-12-08T17:32:02.857308+00:00"
     },
     {
       "id": "WooHoo.br@SD",
@@ -4394,8 +4377,8 @@
       "hls_playlist_type": "master",
       "hls_http_status": 200,
       "segment_http_status": 206,
-      "segment_bytes_received": 303,
-      "hls_checked_at": "2026-12-07T18:01:56.727127+00:00"
+      "segment_bytes_received": 304,
+      "hls_checked_at": "2026-12-08T17:32:03.504936+00:00"
     }
   ]
 }

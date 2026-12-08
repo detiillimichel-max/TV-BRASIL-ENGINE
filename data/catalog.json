@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T17:59:41.165430+00:00",
-  "total_channels": 381,
+  "updated_at": "2026-12-08T17:29:41.296299+00:00",
+  "total_channels": 382,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -517,7 +517,7 @@
     {
       "id": "CulturaFast.br@SD",
       "name": "Cultura Fast (720p)",
-      "logo": "https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png",
+      "logo": "https://i.ibb.co/HDv0ZPZ1/quadrada-3-pequeno-1723832301.png",
       "category": "General",
       "source": "iptv-org",
       "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8"
@@ -2169,6 +2169,14 @@
       "category": "Animation",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8"
+    },
+    {
+      "id": "TooncastBrasil.br@SD",
+      "name": "Tooncast Brasil (480p)",
+      "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+      "category": "Kids",
+      "source": "iptv-org",
+      "url": "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8"
     },
     {
       "id": "Tooncast.us@Brazil",
