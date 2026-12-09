@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:29:41.296299+00:00",
+  "updated_at": "2026-12-09T19:46:30.800126+00:00",
   "total_channels": 382,
   "channels": [
     {
@@ -628,11 +628,11 @@
     },
     {
       "id": "EUTV.br@SD",
-      "name": "EUTV (720p)",
+      "name": "EUTV (1080p)",
       "logo": "https://i.imgur.com/8PxpamC.png",
       "category": "General",
       "source": "iptv-org",
-      "url": "https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
+      "url": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8"
     },
     {
       "id": "FailArmy.us@Brazil",

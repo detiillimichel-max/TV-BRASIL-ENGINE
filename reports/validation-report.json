@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:31:30.835131+00:00",
+  "updated_at": "2026-12-09T19:48:05.335087+00:00",
   "total_tested": 382,
   "total_media_detected": 266,
   "results": {
@@ -27,9 +27,9 @@
       "category": "Shop",
       "source": "iptv-org",
       "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "AELatinAmerica.us@Brazil",
@@ -500,9 +500,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "CanalUOL.br@SD",
@@ -869,13 +869,13 @@
     },
     {
       "id": "EUTV.br@SD",
-      "name": "EUTV (720p)",
+      "name": "EUTV (1080p)",
       "logo": "https://i.imgur.com/8PxpamC.png",
       "category": "General",
       "source": "iptv-org",
-      "url": "https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
+      "url": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8",
       "validation": "media_detected",
-      "http_status": 200,
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -2579,9 +2579,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "SBTKids.br@SD",
@@ -3074,9 +3074,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVAldeia.br@SD",
@@ -3239,9 +3239,9 @@
       "category": "Legislative",
       "source": "iptv-org",
       "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVCamara2.br@SD",
@@ -3251,7 +3251,7 @@
       "source": "iptv-org",
       "url": "https://stream3.camara.gov.br/tv2/manifest.m3u8",
       "validation": "unavailable",
-      "http_status": null,
+      "http_status": 404,
       "format": null
     },
     {
@@ -3613,9 +3613,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVMaanaim.br@SD",
