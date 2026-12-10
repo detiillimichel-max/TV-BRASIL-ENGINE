@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09T19:48:05.335087+00:00",
+  "updated_at": "2026-12-10T21:43:43.690366+00:00",
   "total_tested": 382,
   "total_media_detected": 266,
   "results": {
     "media_detected": 266,
-    "unavailable": 89,
-    "blocked": 25,
+    "unavailable": 91,
+    "blocked": 23,
     "unknown": 2
   },
   "channels": [
@@ -27,9 +27,9 @@
       "category": "Shop",
       "source": "iptv-org",
       "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "AELatinAmerica.us@Brazil",
@@ -346,9 +346,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "Canal38.br@SD",
@@ -500,9 +500,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "CanalUOL.br@SD",
@@ -610,9 +610,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "COMBrasil.br@SD",
@@ -786,9 +786,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "DiscoveryWorld.us@Brazil",
@@ -797,9 +797,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "DumDum.br@SD",
@@ -830,9 +830,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "ESPN.br@SD",
@@ -1567,9 +1567,9 @@
       "category": "Animation;Kids",
       "source": "iptv-org",
       "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 218,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 530,
+      "format": null
     },
     {
       "id": "NickOnline.br@HD",
@@ -2579,9 +2579,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "SBTKids.br@SD",
@@ -2854,9 +2854,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TelecineAction.br@SD",
@@ -2975,9 +2975,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://15.204.246.24:8080/TNTHD/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "Tokusato.us@Brazil",
@@ -3129,9 +3129,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVAssembleiaCeara.br@SD",

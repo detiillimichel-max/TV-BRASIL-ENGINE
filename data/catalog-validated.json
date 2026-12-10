@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:48:05.335087+00:00",
+  "updated_at": "2026-12-10T21:43:43.690366+00:00",
   "total_channels": 266,
   "channels": [
     {
@@ -11,6 +11,17 @@
       "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
       "validation": "media_detected",
       "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "1001Noites.br@SD",
+      "name": "1001 Noites (480p)",
+      "logo": "https://i.imgur.com/dWA9y2J.png",
+      "category": "Shop",
+      "source": "iptv-org",
+      "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -179,17 +190,6 @@
       "format": "hls"
     },
     {
-      "id": "Canal25Jundiai.br@SD",
-      "name": "Canal 25 Jundiai (404p) [Not 24/7]",
-      "logo": "https://i.imgur.com/7igGMwH.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "Canal38.br@SD",
       "name": "Canal 38 (720p)",
       "logo": "https://i.imgur.com/co7TCWC.png",
@@ -240,6 +240,17 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "CanalSete.br@SD",
+      "name": "Canal Sete (1080p)",
+      "logo": "https://i.imgur.com/0cq0BPp.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -339,17 +350,6 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "CNNBrasil.br@SD",
-      "name": "CNN Brasil (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -498,23 +498,34 @@
       "format": "hls"
     },
     {
+      "id": "DiscoveryKidsLatinAmerica.us@Brazil",
+      "name": "Discovery Kids Latin America Brazil (720p) [Geo-blocked]",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+      "category": "Kids",
+      "source": "iptv-org",
+      "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "DiscoveryWorld.us@Brazil",
+      "name": "Discovery World Brazil (720p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/yNFmUkE.png",
+      "category": "Entertainment",
+      "source": "iptv-org",
+      "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "DumDum.br@SD",
       "name": "DumDum (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg",
       "category": "Kids",
       "source": "iptv-org",
       "url": "http://186.219.52.187/zoomoo/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "ElyTV.br@SD",
-      "name": "ElyTV (360p)",
-      "logo": "https://i.imgur.com/1eHNe91.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -1045,17 +1056,6 @@
       "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
       "validation": "media_detected",
       "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "NickOnlineBobEsponja.br@HD",
-      "name": "NickOnline Bob Esponja [Not 24/7]",
-      "logo": "https://x1colegal.com/nickonlinebobesponja.png",
-      "category": "Animation;Kids",
-      "source": "iptv-org",
-      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 218,
       "format": "hls"
     },
     {
@@ -1928,6 +1928,17 @@
       "format": "hls"
     },
     {
+      "id": "SBTInterior.br@SD",
+      "name": "SBT Interior (720p)",
+      "logo": "https://i.imgur.com/IkZfa4j.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "SBTNacional.br@SD",
       "name": "SBT Nacional (1080p)",
       "logo": "https://i.imgur.com/tc1ALuu.png",
@@ -2104,17 +2115,6 @@
       "format": "hls"
     },
     {
-      "id": "TELE6.bo@SD",
-      "name": "TELE 6 (1080p)",
-      "logo": "https://i.imgur.com/p7tt72X.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TelecineAction.br@SD",
       "name": "Telecine Action (1080p)",
       "logo": "https://i.imgur.com/BHYWG0h.png",
@@ -2201,6 +2201,17 @@
       "validation": "media_detected",
       "http_status": 200,
       "format": "mpegts"
+    },
+    {
+      "id": "TNTLatinAmerica.us@Brazil",
+      "name": "TNT Latin America Brazil (720p) [Geo-blocked]",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "http://15.204.246.24:8080/TNTHD/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "Tokusato.us@Brazil",
@@ -2308,17 +2319,6 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVArapuan.br@SD",
-      "name": "TV Arapuan (720p)",
-      "logo": "https://i.imgur.com/3395A2h.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
