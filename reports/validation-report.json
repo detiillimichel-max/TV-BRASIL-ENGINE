@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-10T21:43:43.690366+00:00",
+  "updated_at": "2026-12-11T22:44:57.697013+00:00",
   "total_tested": 382,
-  "total_media_detected": 266,
+  "total_media_detected": 268,
   "results": {
-    "media_detected": 266,
-    "unavailable": 91,
-    "blocked": 23,
-    "unknown": 2
+    "media_detected": 268,
+    "unavailable": 90,
+    "blocked": 21,
+    "unknown": 3
   },
   "channels": [
     {
@@ -346,9 +346,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "Canal38.br@SD",
@@ -830,9 +830,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "ESPN.br@SD",
@@ -1567,8 +1567,8 @@
       "category": "Animation;Kids",
       "source": "iptv-org",
       "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "validation": "unavailable",
-      "http_status": 530,
+      "validation": "unknown",
+      "http_status": 218,
       "format": null
     },
     {
@@ -2854,9 +2854,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TelecineAction.br@SD",
@@ -3129,9 +3129,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVAssembleiaCeara.br@SD",
@@ -3382,8 +3382,8 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
+      "validation": "unavailable",
+      "http_status": 404,
       "format": null
     },
     {
@@ -3855,9 +3855,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVSolComunidade.br@SD",
@@ -4053,9 +4053,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVLatinaSat.br@HD",

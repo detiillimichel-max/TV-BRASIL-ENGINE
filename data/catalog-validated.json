@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T21:43:43.690366+00:00",
-  "total_channels": 266,
+  "updated_at": "2026-12-11T22:44:57.697013+00:00",
+  "total_channels": 268,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -187,6 +187,17 @@
       "url": "https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8",
       "validation": "media_detected",
       "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "Canal25Jundiai.br@SD",
+      "name": "Canal 25 Jundiai (404p) [Not 24/7]",
+      "logo": "https://i.imgur.com/7igGMwH.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -526,6 +537,17 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "http://186.219.52.187/zoomoo/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "ElyTV.br@SD",
+      "name": "ElyTV (360p)",
+      "logo": "https://i.imgur.com/1eHNe91.png",
+      "category": "Entertainment",
+      "source": "iptv-org",
+      "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -2115,6 +2137,17 @@
       "format": "hls"
     },
     {
+      "id": "TELE6.bo@SD",
+      "name": "TELE 6 (1080p)",
+      "logo": "https://i.imgur.com/p7tt72X.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TelecineAction.br@SD",
       "name": "Telecine Action (1080p)",
       "logo": "https://i.imgur.com/BHYWG0h.png",
@@ -2319,6 +2352,17 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVArapuan.br@SD",
+      "name": "TV Arapuan (720p)",
+      "logo": "https://i.imgur.com/3395A2h.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -2709,17 +2753,6 @@
       "format": "hls"
     },
     {
-      "id": "TVSimSaoMateus.br@SD",
-      "name": "TV Sim Sao Mateus (720p)",
-      "logo": "https://i.imgur.com/t5oUK3C.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TVSulBahia.br@SD",
       "name": "TV Sul Bahia (320p)",
       "logo": "https://i.imgur.com/qM6nMWm.png",
@@ -2849,17 +2882,6 @@
       "url": "https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "TVitape.br@SD",
-      "name": "TVitape (720p)",
-      "logo": "https://i.imgur.com/XeqcwKe.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
       "format": "hls"
     },
     {

@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-10T21:44:19.486398+00:00",
-  "total_retry_candidates": 127,
+  "updated_at": "2026-12-11T22:45:30.971449+00:00",
+  "total_retry_candidates": 124,
   "items": [
     {
-      "id": "CartoonNetworkLatinAmerica.us@Brazil",
-      "name": "Cartoon Network Latin America Brazil",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
+      "id": "BoasNovas.br@SD",
+      "name": "Boas Novas (1080p)",
+      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
       "source": "iptv-org",
       "format": "hls",
-      "category": "Animation;Kids",
+      "category": "Undefined",
       "retry_stage": "hls",
-      "retry_reason": "invalid_playlist"
+      "retry_reason": "not_found"
     },
     {
       "id": "CinturaoVerde.br@SD",
@@ -21,16 +21,6 @@
       "category": "General",
       "retry_stage": "hls",
       "retry_reason": "invalid_playlist"
-    },
-    {
-      "id": "DemaisTV.br@SD",
-      "name": "Demais TV (720p)",
-      "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "General",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
     },
     {
       "id": "MBCBrasilTV.br@SD",
@@ -63,9 +53,9 @@
       "retry_reason": "not_found"
     },
     {
-      "id": "TCM10HD.br@SD",
-      "name": "TCM 10 HD (1080p)",
-      "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
+      "id": "TVAFolha.br@SD",
+      "name": "TV A Folha (720p)",
+      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
       "source": "iptv-org",
       "format": "hls",
       "category": "News",
@@ -73,12 +63,12 @@
       "retry_reason": "not_found"
     },
     {
-      "id": "TVAFolha.br@SD",
-      "name": "TV A Folha (720p)",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
+      "id": "TVAldeia.br@SD",
+      "name": "TV Aldeia (720p)",
+      "url": "https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8",
       "source": "iptv-org",
       "format": "hls",
-      "category": "News",
+      "category": "General",
       "retry_stage": "hls",
       "retry_reason": "not_found"
     },
@@ -93,14 +83,14 @@
       "retry_reason": "playlist_without_segments"
     },
     {
-      "id": "TVLifeAmerica.br@HD",
-      "name": "TV Life America (720p)",
-      "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8",
+      "id": "TVBrasilOeste.br@SD",
+      "name": "TV Brasil Oeste (720p)",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "source": "iptv-org",
       "format": "hls",
-      "category": "Culture",
+      "category": "General",
       "retry_stage": "hls",
-      "retry_reason": "not_found"
+      "retry_reason": "blocked"
     },
     {
       "id": "TVPlusPet.br@SD",
@@ -243,16 +233,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "Canal25Jundiai.br@SD",
-      "name": "Canal 25 Jundiai (404p) [Not 24/7]",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "CanaldoCriador.br@SD",
       "name": "Canal do Criador (1080p)",
       "url": "https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8",
@@ -371,16 +351,6 @@
       "category": "Entertainment",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
-    },
-    {
-      "id": "ElyTV.br@SD",
-      "name": "ElyTV (360p)",
-      "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Entertainment",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
     },
     {
       "id": "ESPN3.br@SD",
@@ -570,7 +540,7 @@
       "format": "",
       "category": "Animation;Kids",
       "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
+      "retry_reason": "unknown"
     },
     {
       "id": "NickOnline.br@HD",
@@ -773,16 +743,6 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "TELE6.bo@SD",
-      "name": "TELE 6 (1080p)",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "TerraViva.br@SD",
       "name": "Terra Viva (720p)",
       "url": "http://45.177.114.115/TERRAVIVA/index.m3u8",
@@ -829,16 +789,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Religious",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVArapuan.br@SD",
-      "name": "TV Arapuan (720p)",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -960,7 +910,7 @@
       "format": "",
       "category": "General",
       "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
+      "retry_reason": "unavailable"
     },
     {
       "id": "TVDifusoraLeste.br@SD",
@@ -1143,6 +1093,16 @@
       "retry_reason": "unavailable"
     },
     {
+      "id": "TVSimSaoMateus.br@SD",
+      "name": "TV Sim Sao Mateus (720p)",
+      "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "News",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
       "id": "TVSolComunidade.br@SD",
       "name": "TV Sol Comunidade (480p) [Not 24/7]",
       "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
@@ -1186,6 +1146,16 @@
       "id": "TVCRio.br@SD",
       "name": "TVC-Rio",
       "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
+      "id": "TVitape.br@SD",
+      "name": "TVitape (720p)",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
       "source": "iptv-org",
       "format": "",
       "category": "General",
