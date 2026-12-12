@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T22:44:57.697013+00:00",
-  "total_tested": 382,
-  "total_media_detected": 268,
+  "updated_at": "2026-12-12T21:23:53.482660+00:00",
+  "total_tested": 383,
+  "total_media_detected": 264,
   "results": {
-    "media_detected": 268,
-    "unavailable": 90,
-    "blocked": 21,
+    "media_detected": 264,
+    "unavailable": 93,
+    "blocked": 23,
     "unknown": 3
   },
   "channels": [
@@ -1495,6 +1495,17 @@
       "format": "hls"
     },
     {
+      "id": "NatureTime.ca@BR",
+      "name": "NatureTime BR (720p)",
+      "logo": "https://i.imgur.com/72JmyjM.png",
+      "category": "Documentary",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "NCIS.us@BR",
       "name": "NCIS",
       "logo": "https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png",
@@ -1633,9 +1644,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "OEncantadordeCaes.us@Brazil",
@@ -2359,9 +2370,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 500,
+      "format": null
     },
     {
       "id": "RedeCNTRiodeJaneiro.br@SD",
@@ -2579,9 +2590,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "SBTKids.br@SD",
@@ -3129,9 +3140,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVAssembleiaCeara.br@SD",
@@ -3195,9 +3206,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -3382,8 +3393,8 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
+      "validation": "blocked",
+      "http_status": 403,
       "format": null
     },
     {
@@ -3954,9 +3965,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVVilaReal.br@SD",
@@ -4053,9 +4064,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVLatinaSat.br@HD",

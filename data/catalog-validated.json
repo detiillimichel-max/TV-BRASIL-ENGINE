@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T22:44:57.697013+00:00",
-  "total_channels": 268,
+  "updated_at": "2026-12-12T21:23:53.482660+00:00",
+  "total_channels": 264,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -1015,6 +1015,17 @@
       "format": "hls"
     },
     {
+      "id": "NatureTime.ca@BR",
+      "name": "NatureTime BR (720p)",
+      "logo": "https://i.imgur.com/72JmyjM.png",
+      "category": "Documentary",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "NCIS.us@BR",
       "name": "NCIS",
       "logo": "https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png",
@@ -1122,17 +1133,6 @@
       "url": "https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8",
       "validation": "media_detected",
       "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "ODiaTV.br@SD",
-      "name": "O Dia TV (450p)",
-      "logo": "https://i.imgur.com/1LUbAVP.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
       "format": "hls"
     },
     {
@@ -1807,17 +1807,6 @@
       "format": "hls"
     },
     {
-      "id": "RedeBrasil.br@SD",
-      "name": "Rede Brasil (1080p)",
-      "logo": "https://i.imgur.com/TXJKwzZ.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "RedeFamilia.br@SD",
       "name": "Rede Familia (720p)",
       "logo": "https://i.imgur.com/7KVFCrQ.png",
@@ -1947,17 +1936,6 @@
       "url": "https://acesso.ecast.site:3648/live/ritlive.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "SBTInterior.br@SD",
-      "name": "SBT Interior (720p)",
-      "logo": "https://i.imgur.com/IkZfa4j.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -2357,34 +2335,12 @@
       "format": "hls"
     },
     {
-      "id": "TVArapuan.br@SD",
-      "name": "TV Arapuan (720p)",
-      "logo": "https://i.imgur.com/3395A2h.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TVBahia.br@HD",
       "name": "TV Bahia (1080i)",
       "logo": "https://i.imgur.com/sJOrvHg.png",
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVBrasilOeste.br@SD",
-      "name": "TV Brasil Oeste (720p)",
-      "logo": "https://i.imgur.com/noqGfuy.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -2797,17 +2753,6 @@
       "format": "hls"
     },
     {
-      "id": "TVVicosa.br@SD",
-      "name": "TV Vicosa (480p)",
-      "logo": "https://i.imgur.com/TZF55f9.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TVVilaReal.br@SD",
       "name": "TV Vila Real (720p)",
       "logo": "https://i.imgur.com/Z1uWe7g.png",
@@ -2882,6 +2827,17 @@
       "url": "https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "TVitape.br@SD",
+      "name": "TVitape (720p)",
+      "logo": "https://i.imgur.com/XeqcwKe.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
       "format": "hls"
     },
     {
