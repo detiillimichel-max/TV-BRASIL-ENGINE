@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12T21:23:53.482660+00:00",
-  "total_tested": 383,
-  "total_media_detected": 264,
+  "updated_at": "2026-12-13T20:42:32.576709+00:00",
+  "total_tested": 382,
+  "total_media_detected": 268,
   "results": {
-    "media_detected": 264,
-    "unavailable": 93,
-    "blocked": 23,
+    "media_detected": 268,
+    "unavailable": 90,
+    "blocked": 21,
     "unknown": 3
   },
   "channels": [
@@ -500,9 +500,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "CanalUOL.br@SD",
@@ -924,14 +924,14 @@
     },
     {
       "id": "FishTV.br@SD",
-      "name": "Fish TV (1080p)",
+      "name": "Fish TV (720p)",
       "logo": "https://www.fishtv.com/public/site/images/logos/fishtv.svg",
       "category": "Outdoor",
       "source": "iptv-org",
-      "url": "http://190.128.214.97:64333/play/a006/index.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "url": "http://170.83.16.50/FISH_TV/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "FonteTV.br@SD",
@@ -1298,14 +1298,14 @@
     },
     {
       "id": "MCMTop.fr@SD",
-      "name": "MCM Top (France)",
+      "name": "MCM Top (France) (576p)",
       "logo": "https://i.imgur.com/EVtWQLd.png",
       "category": "Music",
       "source": "iptv-org",
-      "url": "http://185.228.163.146:8000/play/a00g/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "MKKWebTV.br@SD",
@@ -1573,11 +1573,11 @@
     },
     {
       "id": "NickOnlineBobEsponja.br@HD",
-      "name": "NickOnline Bob Esponja [Not 24/7]",
+      "name": "NickOnline Bob Esponja (720p) [Not 24/7]",
       "logo": "https://x1colegal.com/nickonlinebobesponja.png",
       "category": "Animation;Kids",
       "source": "iptv-org",
-      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
+      "url": "https://bob.x1co.com.br/hls/stream.m3u8",
       "validation": "unknown",
       "http_status": 218,
       "format": null
@@ -1644,9 +1644,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "OEncantadordeCaes.us@Brazil",
@@ -2370,9 +2370,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
-      "validation": "unavailable",
-      "http_status": 500,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "RedeCNTRiodeJaneiro.br@SD",
@@ -3206,9 +3206,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -3231,17 +3231,6 @@
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
-    },
-    {
-      "id": "TVCAJUIWEB.br@HD",
-      "name": "TV CAJUI WEB (720p)",
-      "logo": "https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
     },
     {
       "id": "TVCamara.br@SD",

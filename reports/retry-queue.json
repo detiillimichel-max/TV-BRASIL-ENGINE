@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-12-12T21:24:26.637534+00:00",
-  "total_retry_candidates": 126,
+  "updated_at": "2026-12-13T20:43:01.069007+00:00",
+  "total_retry_candidates": 121,
   "items": [
-    {
-      "id": "CartoonNetworkLatinAmerica.us@Brazil",
-      "name": "Cartoon Network Latin America Brazil",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Animation;Kids",
-      "retry_stage": "hls",
-      "retry_reason": "invalid_playlist"
-    },
     {
       "id": "CinturaoVerde.br@SD",
       "name": "Cinturao Verde",
@@ -49,6 +39,16 @@
       "source": "iptv-org",
       "format": "hls",
       "category": "Undefined",
+      "retry_stage": "hls",
+      "retry_reason": "not_found"
+    },
+    {
+      "id": "TCM10HD.br@SD",
+      "name": "TCM 10 HD (1080p)",
+      "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "News",
       "retry_stage": "hls",
       "retry_reason": "not_found"
     },
@@ -283,6 +283,16 @@
       "retry_reason": "blocked"
     },
     {
+      "id": "CanalSete.br@SD",
+      "name": "Canal Sete (1080p)",
+      "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
       "id": "CNNBrasil.br@SD",
       "name": "CNN Brasil (1080p)",
       "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8",
@@ -329,16 +339,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Sports",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "FishTV.br@SD",
-      "name": "Fish TV (1080p)",
-      "url": "http://190.128.214.97:64333/play/a006/index.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Outdoor",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -463,16 +463,6 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "MCMTop.fr@SD",
-      "name": "MCM Top (France)",
-      "url": "http://185.228.163.146:8000/play/a00g/index.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Music",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "MKKWebTV.br@SD",
       "name": "MKK Web TV (720p) [Not 24/7]",
       "url": "https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8",
@@ -504,8 +494,8 @@
     },
     {
       "id": "NickOnlineBobEsponja.br@HD",
-      "name": "NickOnline Bob Esponja [Not 24/7]",
-      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
+      "name": "NickOnline Bob Esponja (720p) [Not 24/7]",
+      "url": "https://bob.x1co.com.br/hls/stream.m3u8",
       "source": "iptv-org",
       "format": "",
       "category": "Animation;Kids",
@@ -521,16 +511,6 @@
       "category": "Animation;Kids",
       "retry_stage": "stream_probe",
       "retry_reason": "unknown"
-    },
-    {
-      "id": "ODiaTV.br@SD",
-      "name": "O Dia TV (450p)",
-      "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
     },
     {
       "id": "PlayTV.br@SD",
@@ -569,16 +549,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "News",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "RedeBrasil.br@SD",
-      "name": "Rede Brasil (1080p)",
-      "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -841,26 +811,6 @@
       "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVBrasilOeste.br@SD",
-      "name": "TV Brasil Oeste (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "TVCAJUIWEB.br@HD",
-      "name": "TV CAJUI WEB (720p)",
-      "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
     },
     {
       "id": "TVCamara2.br@SD",
