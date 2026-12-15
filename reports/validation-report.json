@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T20:42:32.576709+00:00",
+  "updated_at": "2026-12-15T00:03:31.934409+00:00",
   "total_tested": 382,
-  "total_media_detected": 268,
+  "total_media_detected": 267,
   "results": {
-    "media_detected": 268,
-    "unavailable": 90,
+    "unavailable": 91,
+    "media_detected": 267,
     "blocked": 21,
     "unknown": 3
   },
@@ -16,9 +16,9 @@
       "category": "Entertainment;General;Movies;Music",
       "source": "iptv-org",
       "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 500,
+      "format": null
     },
     {
       "id": "1001Noites.br@SD",
@@ -346,9 +346,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "Canal38.br@SD",
@@ -500,9 +500,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "CanalUOL.br@SD",
@@ -720,9 +720,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "CulturaPara.br@SD",
@@ -2590,9 +2590,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "SBTKids.br@SD",
@@ -3008,9 +3008,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "Tooncast.us@Brazil",
@@ -3140,9 +3140,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVAssembleiaCeara.br@SD",
@@ -3382,8 +3382,8 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
+      "validation": "unavailable",
+      "http_status": 404,
       "format": null
     },
     {
@@ -3460,7 +3460,7 @@
       "source": "iptv-org",
       "url": "https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8",
       "validation": "unavailable",
-      "http_status": 404,
+      "http_status": null,
       "format": null
     },
     {
@@ -3954,9 +3954,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVVilaReal.br@SD",
@@ -4152,9 +4152,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://umatv.nuvemplay.live/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 500,
+      "format": null
     },
     {
       "id": "UnisulTV.br@SD",

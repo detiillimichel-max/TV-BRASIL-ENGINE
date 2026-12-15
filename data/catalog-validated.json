@@ -1,18 +1,7 @@
 {
-  "updated_at": "2026-12-13T20:42:32.576709+00:00",
-  "total_channels": 268,
+  "updated_at": "2026-12-15T00:03:31.934409+00:00",
+  "total_channels": 267,
   "channels": [
-    {
-      "id": "PlusMaisUm.br@HD",
-      "name": "+MaisUm (720p)",
-      "logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
-      "category": "Entertainment;General;Movies;Music",
-      "source": "iptv-org",
-      "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
     {
       "id": "1001Noites.br@SD",
       "name": "1001 Noites (480p)",
@@ -190,17 +179,6 @@
       "format": "hls"
     },
     {
-      "id": "Canal25Jundiai.br@SD",
-      "name": "Canal 25 Jundiai (404p) [Not 24/7]",
-      "logo": "https://i.imgur.com/7igGMwH.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "Canal38.br@SD",
       "name": "Canal 38 (720p)",
       "logo": "https://i.imgur.com/co7TCWC.png",
@@ -251,6 +229,17 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "CanalSete.br@SD",
+      "name": "Canal Sete (1080p)",
+      "logo": "https://i.imgur.com/0cq0BPp.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -438,17 +427,6 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "CulturaFast.br@SD",
-      "name": "Cultura Fast (720p)",
-      "logo": "https://i.ibb.co/HDv0ZPZ1/quadrada-3-pequeno-1723832301.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -1972,6 +1950,17 @@
       "format": "hls"
     },
     {
+      "id": "SBTInterior.br@SD",
+      "name": "SBT Interior (720p)",
+      "logo": "https://i.imgur.com/IkZfa4j.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "SBTNacional.br@SD",
       "name": "SBT Nacional (1080p)",
       "logo": "https://i.imgur.com/tc1ALuu.png",
@@ -2269,17 +2258,6 @@
       "format": "hls"
     },
     {
-      "id": "TooncastBrasil.br@SD",
-      "name": "Tooncast Brasil (480p)",
-      "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "Tooncast.us@Brazil",
       "name": "Tooncast Brazil (720p)",
       "logo": "https://i.imgur.com/3yXRbQy.png",
@@ -2363,6 +2341,17 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVArapuan.br@SD",
+      "name": "TV Arapuan (720p)",
+      "logo": "https://i.imgur.com/3395A2h.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -2797,6 +2786,17 @@
       "format": "hls"
     },
     {
+      "id": "TVVicosa.br@SD",
+      "name": "TV Vicosa (480p)",
+      "logo": "https://i.imgur.com/TZF55f9.png",
+      "category": "Entertainment",
+      "source": "iptv-org",
+      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TVVilaReal.br@SD",
       "name": "TV Vila Real (720p)",
       "logo": "https://i.imgur.com/Z1uWe7g.png",
@@ -2904,17 +2904,6 @@
       "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "UMATV.br@HD",
-      "name": "UMA TV",
-      "logo": "https://i.imgur.com/m0RVb79.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://umatv.nuvemplay.live/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
       "format": "hls"
     },
     {
