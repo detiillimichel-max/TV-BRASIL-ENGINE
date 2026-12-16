@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15T00:03:31.934409+00:00",
-  "total_tested": 382,
-  "total_media_detected": 267,
+  "updated_at": "2026-12-16T01:48:36.385987+00:00",
+  "total_tested": 409,
+  "total_media_detected": 294,
   "results": {
-    "unavailable": 91,
-    "media_detected": 267,
-    "blocked": 21,
+    "media_detected": 294,
+    "unavailable": 90,
+    "blocked": 22,
     "unknown": 3
   },
   "channels": [
@@ -16,9 +16,9 @@
       "category": "Entertainment;General;Movies;Music",
       "source": "iptv-org",
       "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
-      "validation": "unavailable",
-      "http_status": 500,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "1001Noites.br@SD",
@@ -137,6 +137,17 @@
       "category": "Religious",
       "source": "iptv-org",
       "url": "https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "AnimalPlanet.br@HD",
+      "name": "Animal Planet (Brazil) HD (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+      "category": "Documentary",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -346,9 +357,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "Canal38.br@SD",
@@ -517,13 +528,24 @@
     },
     {
       "id": "CartoonNetworkLatinAmerica.us@Brazil",
-      "name": "Cartoon Network Latin America Brazil",
+      "name": "Cartoon Network Latin America Brazil (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
       "category": "Animation;Kids",
       "source": "iptv-org",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
+      "url": "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8",
       "validation": "media_detected",
-      "http_status": 200,
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "CartoonitoLatinAmerica.us@Brazil",
+      "name": "Cartoonito Latin America Brazil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+      "category": "Animation;Kids",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -579,6 +601,17 @@
       "url": "https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8",
       "validation": "media_detected",
       "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "Cinemax.br@SD",
+      "name": "Cinemax (Brazil) (720p)",
+      "logo": "https://i.imgur.com/cZWoJWD.png",
+      "category": "Movies",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -720,9 +753,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "CulturaPara.br@SD",
@@ -780,23 +813,67 @@
       "format": "hls"
     },
     {
+      "id": "DiscoveryChannelLatinAmerica.us@Brazil",
+      "name": "Discovery Channel Latin America Brazil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "category": "Entertainment",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "DiscoveryKidsLatinAmerica.us@Brazil",
-      "name": "Discovery Kids Latin America Brazil (720p) [Geo-blocked]",
+      "name": "Discovery Kids Latin America Brazil (720p)",
       "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
       "category": "Kids",
       "source": "iptv-org",
-      "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
+      "url": "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "DiscoveryScienceLatinAmerica.us@Brazil",
+      "name": "Discovery Science Latin America Brazil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
+      "category": "Science",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "DiscoveryTheater.br@SD",
+      "name": "Discovery Theater (720p)",
+      "logo": "https://i.imgur.com/T07gvEb.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "DiscoveryTurboLatinAmerica.us@Brazil",
+      "name": "Discovery Turbo Latin America Brazil (720p)",
+      "logo": "https://i.imgur.com/1pQPxu3.png",
+      "category": "Auto",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
     },
     {
       "id": "DiscoveryWorld.us@Brazil",
-      "name": "Discovery World Brazil (720p) [Geo-blocked]",
+      "name": "Discovery World Brazil (720p)",
       "logo": "https://i.imgur.com/yNFmUkE.png",
       "category": "Entertainment",
       "source": "iptv-org",
-      "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
+      "url": "https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -846,6 +923,17 @@
       "format": "hls"
     },
     {
+      "id": "ESPN.br@HD",
+      "name": "ESPN (Brazil) HD (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+      "category": "Sports",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "ESPN3.br@SD",
       "name": "ESPN 3 (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
@@ -857,6 +945,17 @@
       "format": null
     },
     {
+      "id": "ESPN3.br@HD",
+      "name": "ESPN 3 HD (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
+      "category": "Sports",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "ESPN4.br@SD",
       "name": "ESPN 4 (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
@@ -865,6 +964,17 @@
       "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
       "validation": "media_detected",
       "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "ESPN4.br@HD",
+      "name": "ESPN 4 HD (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+      "category": "Sports",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -1066,6 +1176,94 @@
       "format": "hls"
     },
     {
+      "id": "HBO.br@HD",
+      "name": "HBO (Brazil) HD (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+      "category": "Movies;Series",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "HBO2.br@SD",
+      "name": "HBO 2 (Brazil) (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
+      "category": "Movies;Series",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "HBOFamily.br@SD",
+      "name": "HBO Family (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png",
+      "category": "Family",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "HBOMundi.br@SD",
+      "name": "HBO Mundi (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",
+      "category": "Movies",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "HBOPop.br@SD",
+      "name": "HBO Pop (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
+      "category": "Movies",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "HBOSignature.br@SD",
+      "name": "HBO Signature (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png",
+      "category": "Movies",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "HBOPlus.br@SD",
+      "name": "HBO+ (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "HGTVLatinAmerica.us@Brazil",
+      "name": "HGTV Latin America Brazil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",
+      "category": "Lifestyle",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "History.br@SD",
       "name": "History (Brazil) (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
@@ -1096,6 +1294,17 @@
       "url": "https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8",
       "validation": "media_detected",
       "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "InvestigationDiscovery.br@SD",
+      "name": "Investigation Discovery (Brazil) (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+      "category": "Documentary",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -1942,7 +2151,7 @@
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8",
       "validation": "media_detected",
-      "http_status": 200,
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -2496,6 +2705,17 @@
       "format": "hls"
     },
     {
+      "id": "RedeTV.br@HD",
+      "name": "Rede TV! (720p)",
+      "logo": "https://i.imgur.com/ZJgD38F.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "RedeTVMais.br@SD",
       "name": "Rede TV! Mais (720p)",
       "logo": "https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png",
@@ -2590,9 +2810,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "SBTKids.br@SD",
@@ -2782,6 +3002,17 @@
       "format": "hls"
     },
     {
+      "id": "Space.ar@Brazil",
+      "name": "Space Brazil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "SporTV2.br@SD",
       "name": "SporTV 2 (1080p)",
       "logo": "https://i.imgur.com/pBiUnb2.png",
@@ -2859,15 +3090,26 @@
       "format": "hls"
     },
     {
+      "id": "TCMLatinAmerica.us@Brazil",
+      "name": "TCM Latin America Brazil (720p)",
+      "logo": "https://i.imgur.com/QpDkrmT.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TELE6.bo@SD",
       "name": "TELE 6 (1080p)",
       "logo": "https://i.imgur.com/p7tt72X.png",
       "category": "General",
       "source": "iptv-org",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TelecineAction.br@SD",
@@ -2981,11 +3223,33 @@
     },
     {
       "id": "TNTLatinAmerica.us@Brazil",
-      "name": "TNT Latin America Brazil (720p) [Geo-blocked]",
+      "name": "TNT Latin America Brazil (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
       "category": "Undefined",
       "source": "iptv-org",
-      "url": "http://15.204.246.24:8080/TNTHD/index.m3u8",
+      "url": "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TNTNovelas.us@Brazil",
+      "name": "TNT Novelas Brazil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png",
+      "category": "Series",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TNTSeriesLatinAmerica.us@Brazil",
+      "name": "TNT Series Latin America Brazil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",
+      "category": "Series",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -3000,17 +3264,6 @@
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
-    },
-    {
-      "id": "TooncastBrasil.br@SD",
-      "name": "Tooncast Brasil (480p)",
-      "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
     },
     {
       "id": "Tooncast.us@Brazil",
@@ -3085,9 +3338,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVAldeia.br@SD",
@@ -3140,9 +3393,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVAssembleiaCeara.br@SD",
@@ -3206,9 +3459,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -3382,8 +3635,8 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
+      "validation": "blocked",
+      "http_status": 403,
       "format": null
     },
     {
@@ -3440,6 +3693,17 @@
       "validation": "blocked",
       "http_status": 403,
       "format": null
+    },
+    {
+      "id": "TVEscola.br@SD",
+      "name": "TV Escola (720p)",
+      "logo": "https://i.imgur.com/OF6aGQj.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVEvangelizar.br@SD",
@@ -4152,9 +4416,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://umatv.nuvemplay.live/hls/stream.m3u8",
-      "validation": "unavailable",
-      "http_status": 500,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "UnisulTV.br@SD",
@@ -4179,6 +4443,28 @@
       "format": null
     },
     {
+      "id": "UrbanDocs.br@SD",
+      "name": "Urban Docs (720p)",
+      "logo": "https://i.imgur.com/hOSHO1T.png",
+      "category": "Documentary",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "UrbanKids.br@SD",
+      "name": "Urban Kids (720p)",
+      "logo": "https://i.imgur.com/bDIeiIH.png",
+      "category": "Kids",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "VEJAPlusTV.br@HD",
       "name": "VEJA+ TV (1080p)",
       "logo": "https://i.imgur.com/n0pxHo4.png",
@@ -4199,6 +4485,17 @@
       "validation": "unavailable",
       "http_status": null,
       "format": null
+    },
+    {
+      "id": "WarnerChannel.us@Brazil",
+      "name": "Warner Channel Brazil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
+      "category": "Movies",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "WooHoo.br@SD",
