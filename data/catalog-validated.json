@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T01:48:36.385987+00:00",
-  "total_channels": 294,
+  "updated_at": "2026-12-16T16:33:16.215627+00:00",
+  "total_channels": 291,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -1660,7 +1660,7 @@
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8",
       "validation": "media_detected",
-      "http_status": 206,
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -2071,17 +2071,6 @@
       "format": "hls"
     },
     {
-      "id": "RedeGospel.br@SD",
-      "name": "Rede Gospel (1080p)",
-      "logo": "https://i.imgur.com/mttSwgO.png",
-      "category": "Religious",
-      "source": "iptv-org",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "RedeMeioNorte.br@SD",
       "name": "Rede Meio Norte (720p)",
       "logo": "https://i.imgur.com/KVdTi0M.png",
@@ -2200,6 +2189,17 @@
       "url": "https://acesso.ecast.site:3648/live/ritlive.m3u8",
       "validation": "media_detected",
       "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "SBTInterior.br@SD",
+      "name": "SBT Interior (720p)",
+      "logo": "https://i.imgur.com/IkZfa4j.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -2396,6 +2396,17 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TELE6.bo@SD",
+      "name": "TELE 6 (1080p)",
+      "logo": "https://i.imgur.com/p7tt72X.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -2830,17 +2841,6 @@
       "format": "hls"
     },
     {
-      "id": "TVLitoralRN.br@SD",
-      "name": "TV Litoral RN (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TVMaanaim.br@SD",
       "name": "TV Maanaim (720p) [Not 24/7]",
       "logo": "https://i.imgur.com/PZhdHvf.png",
@@ -3050,17 +3050,6 @@
       "format": "hls"
     },
     {
-      "id": "TVVilaReal.br@SD",
-      "name": "TV Vila Real (720p)",
-      "logo": "https://i.imgur.com/Z1uWe7g.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "TVZoom.br@SD",
       "name": "TV Zoom (720p)",
       "logo": "https://i.imgur.com/jCGrjf5.png",
@@ -3089,28 +3078,6 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVEBahia.br@SD",
-      "name": "TVE Bahia (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVERS.br@SD",
-      "name": "TVE RS (1080p)",
-      "logo": "https://i.imgur.com/MQ6lJpS.png",
-      "category": "Culture;Education",
-      "source": "iptv-org",
-      "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
