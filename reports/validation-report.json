@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T16:33:16.215627+00:00",
-  "total_tested": 409,
-  "total_media_detected": 291,
+  "updated_at": "2026-12-17T12:11:22.228272+00:00",
+  "total_tested": 414,
+  "total_media_detected": 295,
   "results": {
-    "media_detected": 291,
-    "unavailable": 93,
-    "blocked": 22,
+    "media_detected": 295,
+    "unavailable": 95,
+    "blocked": 21,
     "unknown": 3
   },
   "channels": [
@@ -27,9 +27,9 @@
       "category": "Shop",
       "source": "iptv-org",
       "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "AELatinAmerica.us@Brazil",
@@ -230,6 +230,17 @@
       "format": null
     },
     {
+      "id": "BandRS.br@SD",
+      "name": "Band RS (720p)",
+      "logo": "https://i.imgur.com/qgYBM8k.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "BandSports.br@SD",
       "name": "Band Sports (1080p)",
       "logo": "https://i.imgur.com/EuPvzJe.png",
@@ -302,9 +313,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "BobEsponjaCalcaQuadrada.us@BR",
@@ -879,6 +890,17 @@
       "format": "hls"
     },
     {
+      "id": "DreamWorksChannelLatinAmerica.us@Brazil",
+      "name": "DreamWorks Channel Latin America Brazil (720p)",
+      "logo": "https://i.imgur.com/mZnH8ep.png",
+      "category": "Animation",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "DumDum.br@SD",
       "name": "DumDum (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg",
@@ -1006,6 +1028,17 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "FashionTV.br@SD",
+      "name": "FashionTV (Brazil) (720p)",
+      "logo": "https://i.imgur.com/cZWKyuM.png",
+      "category": "Lifestyle",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -1930,9 +1963,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "PlenitudeTV.br@SD",
@@ -2562,6 +2595,17 @@
       "format": "mpegts"
     },
     {
+      "id": "RecordTVSaoPaulo.br@SD",
+      "name": "RecordTV Sao Paulo (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "RedBullTV.at@BR",
       "name": "Red Bull TV BR (1080p)",
       "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
@@ -2579,9 +2623,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 500,
+      "format": null
     },
     {
       "id": "RedeCNTRiodeJaneiro.br@SD",
@@ -2634,9 +2678,9 @@
       "category": "Religious",
       "source": "iptv-org",
       "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "RedeMeioNorte.br@SD",
@@ -3266,6 +3310,17 @@
       "format": "hls"
     },
     {
+      "id": "TooncastBrasil.br@SD",
+      "name": "Tooncast Brasil",
+      "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+      "category": "Kids",
+      "source": "iptv-org",
+      "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "Tooncast.us@Brazil",
       "name": "Tooncast Brazil (720p)",
       "logo": "https://i.imgur.com/3yXRbQy.png",
@@ -3338,9 +3393,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVAldeia.br@SD",
@@ -3426,9 +3481,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TVBirigui.br@SD",
@@ -3459,9 +3514,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -3954,9 +4009,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TVNatal.br@SD",
@@ -4196,9 +4251,9 @@
       "category": "Culture;Education;Public",
       "source": "iptv-org",
       "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TVUniversal.br@SD",
@@ -4229,9 +4284,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVZoom.br@SD",
@@ -4284,9 +4339,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVERS.br@SD",
@@ -4295,9 +4350,9 @@
       "category": "Culture;Education",
       "source": "iptv-org",
       "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVideoNews.br@SD",

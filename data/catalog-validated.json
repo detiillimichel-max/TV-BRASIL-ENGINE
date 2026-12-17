@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T16:33:16.215627+00:00",
-  "total_channels": 291,
+  "updated_at": "2026-12-17T12:11:22.228272+00:00",
+  "total_channels": 295,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -11,17 +11,6 @@
       "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "1001Noites.br@SD",
-      "name": "1001 Noites (480p)",
-      "logo": "https://i.imgur.com/dWA9y2J.png",
-      "category": "Shop",
-      "source": "iptv-org",
-      "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -146,6 +135,17 @@
       "format": "hls"
     },
     {
+      "id": "BandRS.br@SD",
+      "name": "Band RS (720p)",
+      "logo": "https://i.imgur.com/qgYBM8k.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "BemMaisTV.br@HD",
       "name": "Bem Mais TV (1080p)",
       "logo": "https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg",
@@ -174,17 +174,6 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "BoasNovas.br@SD",
-      "name": "Boas Novas (1080p)",
-      "logo": "https://i.imgur.com/ZqhizdP.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -608,6 +597,17 @@
       "format": "hls"
     },
     {
+      "id": "DreamWorksChannelLatinAmerica.us@Brazil",
+      "name": "DreamWorks Channel Latin America Brazil (720p)",
+      "logo": "https://i.imgur.com/mZnH8ep.png",
+      "category": "Animation",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "DumDum.br@SD",
       "name": "DumDum (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg",
@@ -713,6 +713,17 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "FashionTV.br@SD",
+      "name": "FashionTV (Brazil) (720p)",
+      "logo": "https://i.imgur.com/cZWKyuM.png",
+      "category": "Lifestyle",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -1433,17 +1444,6 @@
       "format": "hls"
     },
     {
-      "id": "PlenaTV.br@SD",
-      "name": "Plena TV (720p)",
-      "logo": "https://i.imgur.com/lH4RT7b.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "PlenitudeTV.br@SD",
       "name": "Plenitude TV (1080p)",
       "logo": "",
@@ -2038,6 +2038,17 @@
       "format": "mpegts"
     },
     {
+      "id": "RecordTVSaoPaulo.br@SD",
+      "name": "RecordTV Sao Paulo (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "RedBullTV.at@BR",
       "name": "Red Bull TV BR (1080p)",
       "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
@@ -2049,17 +2060,6 @@
       "format": "hls"
     },
     {
-      "id": "RedeBrasil.br@SD",
-      "name": "Rede Brasil (1080p)",
-      "logo": "https://i.imgur.com/TXJKwzZ.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "RedeFamilia.br@SD",
       "name": "Rede Familia (720p)",
       "logo": "https://i.imgur.com/7KVFCrQ.png",
@@ -2068,6 +2068,17 @@
       "url": "http://186.219.52.187/rede_familia/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "RedeGospel.br@SD",
+      "name": "Rede Gospel (1080p)",
+      "logo": "https://i.imgur.com/mttSwgO.png",
+      "category": "Religious",
+      "source": "iptv-org",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -2544,6 +2555,17 @@
       "format": "hls"
     },
     {
+      "id": "TooncastBrasil.br@SD",
+      "name": "Tooncast Brasil",
+      "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+      "category": "Kids",
+      "source": "iptv-org",
+      "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "Tooncast.us@Brazil",
       "name": "Tooncast Brazil (720p)",
       "logo": "https://i.imgur.com/3yXRbQy.png",
@@ -2588,6 +2610,17 @@
       "format": "hls"
     },
     {
+      "id": "TVAFolha.br@SD",
+      "name": "TV A Folha (720p)",
+      "logo": "https://i.imgur.com/I7XGMhj.png",
+      "category": "News",
+      "source": "iptv-org",
+      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "TVAldeia.br@SD",
       "name": "TV Aldeia (720p)",
       "logo": "https://i.imgur.com/rsfnv4Z.png",
@@ -2621,12 +2654,12 @@
       "format": "hls"
     },
     {
-      "id": "TVBahia.br@HD",
-      "name": "TV Bahia (1080i)",
-      "logo": "https://i.imgur.com/sJOrvHg.png",
-      "category": "Undefined",
+      "id": "TVBrasilOeste.br@SD",
+      "name": "TV Brasil Oeste (720p)",
+      "logo": "https://i.imgur.com/noqGfuy.png",
+      "category": "General",
       "source": "iptv-org",
-      "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -2896,17 +2929,6 @@
       "format": "hls"
     },
     {
-      "id": "TVMetropole.br@SD",
-      "name": "TV Metropole (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/bJyjLpg.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TVPadreCicero.br@SD",
       "name": "TV Padre Cicero (720p)",
       "logo": "https://i.imgur.com/Y7b29VG.png",
@@ -3017,17 +3039,6 @@
       "format": "hls"
     },
     {
-      "id": "TVUFOP.br@HD",
-      "name": "TV UFOP (1080p)",
-      "logo": "https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",
-      "category": "Culture;Education;Public",
-      "source": "iptv-org",
-      "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TVUniversal.br@SD",
       "name": "TV Universal (480p)",
       "logo": "https://i.imgur.com/TIsk5zN.png",
@@ -3047,6 +3058,17 @@
       "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVVilaReal.br@SD",
+      "name": "TV Vila Real (720p)",
+      "logo": "https://i.imgur.com/Z1uWe7g.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -3078,6 +3100,28 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVEBahia.br@SD",
+      "name": "TVE Bahia (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVERS.br@SD",
+      "name": "TVE RS (1080p)",
+      "logo": "https://i.imgur.com/MQ6lJpS.png",
+      "category": "Culture;Education",
+      "source": "iptv-org",
+      "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
