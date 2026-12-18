@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T12:11:22.228272+00:00",
-  "total_tested": 414,
-  "total_media_detected": 295,
+  "updated_at": "2026-12-18T11:51:08.903099+00:00",
+  "total_tested": 415,
+  "total_media_detected": 266,
   "results": {
-    "media_detected": 295,
-    "unavailable": 95,
-    "blocked": 21,
+    "media_detected": 266,
+    "unavailable": 91,
+    "blocked": 55,
     "unknown": 3
   },
   "channels": [
@@ -27,9 +27,9 @@
       "category": "Shop",
       "source": "iptv-org",
       "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "AELatinAmerica.us@Brazil",
@@ -148,9 +148,9 @@
       "category": "Documentary",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "ArarunaTV.br@SD",
@@ -236,9 +236,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "BandSports.br@SD",
@@ -313,9 +313,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "BobEsponjaCalcaQuadrada.us@BR",
@@ -544,9 +544,9 @@
       "category": "Animation;Kids",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "CartoonitoLatinAmerica.us@Brazil",
@@ -555,9 +555,9 @@
       "category": "Animation;Kids",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "CatveFM.br@SD",
@@ -566,9 +566,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "CatveMasterTV.br@SD",
@@ -577,9 +577,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "Catve2.br@SD",
@@ -588,9 +588,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "ChromaTV.br@SD",
@@ -621,9 +621,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "CinturaoVerde.br@SD",
@@ -830,9 +830,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "DiscoveryKidsLatinAmerica.us@Brazil",
@@ -841,9 +841,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "DiscoveryScienceLatinAmerica.us@Brazil",
@@ -852,9 +852,9 @@
       "category": "Science",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "DiscoveryTheater.br@SD",
@@ -863,9 +863,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "DiscoveryTurboLatinAmerica.us@Brazil",
@@ -874,9 +874,9 @@
       "category": "Auto",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "DiscoveryWorld.us@Brazil",
@@ -885,9 +885,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "DreamWorksChannelLatinAmerica.us@Brazil",
@@ -951,9 +951,9 @@
       "category": "Sports",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "ESPN3.br@SD",
@@ -973,9 +973,9 @@
       "category": "Sports",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "ESPN4.br@SD",
@@ -995,9 +995,9 @@
       "category": "Sports",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "EUTV.br@SD",
@@ -1039,9 +1039,9 @@
       "category": "Lifestyle",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "FIFAPlus.uk@Portuguese",
@@ -1083,6 +1083,17 @@
       "category": "Religious",
       "source": "iptv-org",
       "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "FoodNetworkLatinAmerica.us@Brazil",
+      "name": "Food Network Latin America Brazil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+      "category": "Cooking",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -1215,9 +1226,9 @@
       "category": "Movies;Series",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "HBO2.br@SD",
@@ -1226,9 +1237,9 @@
       "category": "Movies;Series",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "HBOFamily.br@SD",
@@ -1237,9 +1248,9 @@
       "category": "Family",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "HBOMundi.br@SD",
@@ -1248,9 +1259,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "HBOPop.br@SD",
@@ -1259,9 +1270,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "HBOSignature.br@SD",
@@ -1270,20 +1281,20 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "HBOPlus.br@SD",
       "name": "HBO+ (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png",
-      "category": "Undefined",
+      "category": "Movies",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "HGTVLatinAmerica.us@Brazil",
@@ -1292,9 +1303,9 @@
       "category": "Lifestyle",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "History.br@SD",
@@ -1336,9 +1347,9 @@
       "category": "Documentary",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "ISTV.br@SD",
@@ -1963,9 +1974,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "PlenitudeTV.br@SD",
@@ -2623,9 +2634,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
-      "validation": "unavailable",
-      "http_status": 500,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "RedeCNTRiodeJaneiro.br@SD",
@@ -2755,9 +2766,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "RedeTVMais.br@SD",
@@ -2811,7 +2822,7 @@
       "source": "iptv-org",
       "url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8",
       "validation": "unavailable",
-      "http_status": 404,
+      "http_status": null,
       "format": null
     },
     {
@@ -2972,7 +2983,7 @@
       "id": "SonyChannel.br@SD",
       "name": "Sony Channel (Brazil) (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
-      "category": "Undefined",
+      "category": "Movies",
       "source": "iptv-org",
       "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
       "validation": "media_detected",
@@ -3052,9 +3063,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "SporTV2.br@SD",
@@ -3140,9 +3151,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "TELE6.bo@SD",
@@ -3269,12 +3280,12 @@
       "id": "TNTLatinAmerica.us@Brazil",
       "name": "TNT Latin America Brazil (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
-      "category": "Undefined",
+      "category": "General",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "TNTNovelas.us@Brazil",
@@ -3283,9 +3294,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "TNTSeriesLatinAmerica.us@Brazil",
@@ -3294,9 +3305,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "Tokusato.us@Brazil",
@@ -3393,9 +3404,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVAldeia.br@SD",
@@ -3448,9 +3459,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVAssembleiaCeara.br@SD",
@@ -3481,9 +3492,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVBirigui.br@SD",
@@ -3756,9 +3767,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "TVEvangelizar.br@SD",
@@ -4009,9 +4020,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVNatal.br@SD",
@@ -4251,9 +4262,9 @@
       "category": "Culture;Education;Public",
       "source": "iptv-org",
       "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVUniversal.br@SD",
@@ -4504,9 +4515,9 @@
       "category": "Documentary",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "UrbanKids.br@SD",
@@ -4515,9 +4526,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "VEJAPlusTV.br@HD",
@@ -4548,9 +4559,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "WooHoo.br@SD",

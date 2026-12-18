@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T12:09:37.975058+00:00",
-  "total_channels": 414,
+  "updated_at": "2026-12-18T11:49:28.378948+00:00",
+  "total_channels": 415,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -787,6 +787,14 @@
       "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8"
     },
     {
+      "id": "FoodNetworkLatinAmerica.us@Brazil",
+      "name": "Food Network Latin America Brazil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+      "category": "Cooking",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8"
+    },
+    {
       "id": "ForaTedioTV.br@SD",
       "name": "Fora Tedio TV (720p)",
       "logo": "https://i.imgur.com/R9ul4T1.png",
@@ -926,7 +934,7 @@
       "id": "HBOPlus.br@SD",
       "name": "HBO+ (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png",
-      "category": "Undefined",
+      "category": "Movies",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8"
     },
@@ -2158,7 +2166,7 @@
       "id": "SonyChannel.br@SD",
       "name": "Sony Channel (Brazil) (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
-      "category": "Undefined",
+      "category": "Movies",
       "source": "iptv-org",
       "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8"
     },
@@ -2374,7 +2382,7 @@
       "id": "TNTLatinAmerica.us@Brazil",
       "name": "TNT Latin America Brazil (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
-      "category": "Undefined",
+      "category": "General",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8"
     },
