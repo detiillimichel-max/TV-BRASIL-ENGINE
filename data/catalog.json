@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T11:49:28.378948+00:00",
-  "total_channels": 415,
+  "updated_at": "2026-12-19T11:17:23.569191+00:00",
+  "total_channels": 410,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -56,7 +56,7 @@
       "logo": "https://i.imgur.com/5XyopHf.png",
       "category": "Education;Outdoor",
       "source": "iptv-org",
-      "url": "http://170.83.49.66:8083/AGROCANALHD/index.m3u8"
+      "url": "http://186.219.52.187/agro_canal/index.m3u8"
     },
     {
       "id": "AgroMais.br@SD",
@@ -81,14 +81,6 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
-    },
-    {
-      "id": "AMCLatinAmerica.us@Brazil",
-      "name": "AMC Latin America Brazil (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "http://170.83.49.66:8083/AMCHD/index.m3u8"
     },
     {
       "id": "AngelTV.in@Portuguese",
@@ -235,14 +227,6 @@
       "url": "https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8"
     },
     {
-      "id": "BoxKidsTV.br@SD",
-      "name": "Box Kids TV (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/1/18/Boxkidstv.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "http://170.83.49.66:8083/BOXKIDSHD/index.m3u8"
-    },
-    {
       "id": "BR8TV.br@SD",
       "name": "BR8 TV",
       "logo": "https://i.ibb.co/1QZv2q1/Br8-fb-graph.png",
@@ -360,7 +344,7 @@
       "logo": "https://i.imgur.com/w9R9IIX.png",
       "category": "Outdoor",
       "source": "iptv-org",
-      "url": "http://170.83.49.66:8083/CANALRURALHD/index.m3u8"
+      "url": "http://186.219.52.187/canal_rural/index.m3u8"
     },
     {
       "id": "CanalSaude.br@SD",
@@ -803,14 +787,6 @@
       "url": "https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8"
     },
     {
-      "id": "Futura.br@SD",
-      "name": "Futura (720p)",
-      "logo": "https://i.ibb.co/Pz6Nqk7w/logo-futura-vazado.png",
-      "category": "Education",
-      "source": "iptv-org",
-      "url": "http://170.83.49.66:8083/FUTURAHD/index.m3u8"
-    },
-    {
       "id": "Geekdot.br@SD",
       "name": "Geekdot (720p)",
       "logo": "https://i.imgur.com/jML1u4O.png",
@@ -1024,7 +1000,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png",
       "category": "News",
       "source": "iptv-org",
-      "url": "http://170.83.49.66:8083/JOVEMPANNEWSHD/index.m3u8"
+      "url": "http://186.219.52.187/jp_news/index.m3u8"
     },
     {
       "id": "KenanKel.us@BR",
@@ -1233,14 +1209,6 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8"
-    },
-    {
-      "id": "MusicBoxBrazil.br@SD",
-      "name": "Music Box Brazil (720p)",
-      "logo": "https://i.imgur.com/CDPCF2X.png",
-      "category": "Music",
-      "source": "iptv-org",
-      "url": "http://170.83.49.66:8083/MUSICBOXBRASILHD/index.m3u8"
     },
     {
       "id": "MyTimeMovieNetwork.br@SD",
@@ -1920,7 +1888,7 @@
       "logo": "https://i.imgur.com/jcasAmw.png",
       "category": "Undefined",
       "source": "iptv-org",
-      "url": "http://170.83.49.66:8083/REDECNTHD/index.m3u8"
+      "url": "http://170.84.165.204/CNT_HD/index.m3u8"
     },
     {
       "id": "RedeCNTSalvador.br@SD",
@@ -2166,7 +2134,7 @@
       "id": "SonyChannel.br@SD",
       "name": "Sony Channel (Brazil) (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
-      "category": "Movies",
+      "category": "Entertainment",
       "source": "iptv-org",
       "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8"
     },
@@ -2382,7 +2350,7 @@
       "id": "TNTLatinAmerica.us@Brazil",
       "name": "TNT Latin America Brazil (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
-      "category": "General",
+      "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8"
     },
@@ -2433,14 +2401,6 @@
       "category": "Music",
       "source": "iptv-org",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8"
-    },
-    {
-      "id": "TravelBoxBrazil.br@SD",
-      "name": "Travel Box Brazil (720p)",
-      "logo": "https://i.imgur.com/3tBJERH.png",
-      "category": "Travel",
-      "source": "iptv-org",
-      "url": "http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8"
     },
     {
       "id": "TurmadaMonica.us@Brazil",
