@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T11:19:12.227758+00:00",
+  "updated_at": "2026-12-20T11:27:34.304608+00:00",
   "total_tested": 410,
-  "total_media_detected": 265,
+  "total_media_detected": 263,
   "results": {
-    "media_detected": 265,
-    "unavailable": 86,
+    "media_detected": 263,
+    "unavailable": 88,
     "blocked": 56,
     "unknown": 3
   },
@@ -412,9 +412,9 @@
       "category": "Education;General",
       "source": "iptv-org",
       "url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 523,
+      "format": null
     },
     {
       "id": "CanalFutura.br@SD",
@@ -1930,9 +1930,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "PlenitudeTV.br@SD",
@@ -2645,9 +2645,9 @@
       "category": "Religious",
       "source": "iptv-org",
       "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "RedeMeioNorte.br@SD",
@@ -3063,9 +3063,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://187.102.210.46/universo/index.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "STZTV.br@SD",
@@ -3437,9 +3437,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVBirigui.br@SD",
@@ -3800,9 +3800,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVGraoPara.br@SD",
@@ -3833,9 +3833,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVInterlagos.br@SD",
@@ -3965,9 +3965,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVNatal.br@SD",
@@ -4152,9 +4152,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVSuldeMinas.br@SD",
@@ -4416,9 +4416,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "UMATV.br@HD",
