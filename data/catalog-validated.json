@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T11:27:34.304608+00:00",
-  "total_channels": 263,
+  "updated_at": "2026-12-21T13:55:55.760382+00:00",
+  "total_channels": 270,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -231,6 +231,17 @@
       "url": "http://170.83.16.50/CANAL_DO_BOI/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "CanalFDR.br@SD",
+      "name": "Canal FDR (1080p)",
+      "logo": "https://i.imgur.com/7SE4CkE.png",
+      "category": "Education;General",
+      "source": "iptv-org",
+      "url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -1213,6 +1224,17 @@
       "format": "hls"
     },
     {
+      "id": "PlenaTV.br@SD",
+      "name": "Plena TV (720p)",
+      "logo": "https://i.imgur.com/lH4RT7b.png",
+      "category": "News",
+      "source": "iptv-org",
+      "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "PlenitudeTV.br@SD",
       "name": "Plenitude TV (1080p)",
       "logo": "",
@@ -1851,6 +1873,17 @@
       "format": "hls"
     },
     {
+      "id": "RedeGospel.br@SD",
+      "name": "Rede Gospel (1080p)",
+      "logo": "https://i.imgur.com/mttSwgO.png",
+      "category": "Religious",
+      "source": "iptv-org",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "RedeMeioNorte.br@SD",
       "name": "Rede Meio Norte (720p)",
       "logo": "https://i.imgur.com/KVdTi0M.png",
@@ -2148,6 +2181,17 @@
       "format": "hls"
     },
     {
+      "id": "TELE6.bo@SD",
+      "name": "TELE 6 (1080p)",
+      "logo": "https://i.imgur.com/p7tt72X.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TelecineAction.br@SD",
       "name": "Telecine Action (1080p)",
       "logo": "https://i.imgur.com/BHYWG0h.png",
@@ -2346,6 +2390,17 @@
       "format": "hls"
     },
     {
+      "id": "TVArapuan.br@SD",
+      "name": "TV Arapuan (720p)",
+      "logo": "https://i.imgur.com/3395A2h.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TVBahia.br@HD",
       "name": "TV Bahia (1080i)",
       "logo": "https://i.imgur.com/sJOrvHg.png",
@@ -2509,6 +2564,17 @@
       "validation": "media_detected",
       "http_status": 200,
       "format": "mpegts"
+    },
+    {
+      "id": "TVGRANDENATALHDTVBRASIL.br@SD",
+      "name": "TV GRANDE NATAL HDTV BRASIL (1080p)",
+      "logo": "https://i.imgur.com/MTuErdw.png",
+      "category": "Entertainment",
+      "source": "iptv-org",
+      "url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVGuara.br@SD",
@@ -2709,6 +2775,17 @@
       "format": "hls"
     },
     {
+      "id": "TVSulBahia.br@SD",
+      "name": "TV Sul Bahia (320p)",
+      "logo": "https://i.imgur.com/qM6nMWm.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "TVTerceiroAnjo.br@SD",
       "name": "TV Terceiro Anjo (360p)",
       "logo": "https://i.imgur.com/PExKWNv.png",
@@ -2750,17 +2827,6 @@
       "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVVilaReal.br@SD",
-      "name": "TV Vila Real (720p)",
-      "logo": "https://i.imgur.com/Z1uWe7g.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -2847,6 +2913,17 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "TVNBN.br@SD",
+      "name": "TVNBN (720p)",
+      "logo": "https://i.imgur.com/zoHBxn1.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"

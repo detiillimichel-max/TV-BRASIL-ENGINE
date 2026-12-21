@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T11:27:57.371301+00:00",
-  "total_retry_candidates": 153,
+  "updated_at": "2026-12-21T13:56:29.040085+00:00",
+  "total_retry_candidates": 146,
   "items": [
     {
       "id": "CinturaoVerde.br@SD",
@@ -21,16 +21,6 @@
       "category": "General",
       "retry_stage": "hls",
       "retry_reason": "invalid_playlist"
-    },
-    {
-      "id": "TCM10HD.br@SD",
-      "name": "TCM 10 HD (1080p)",
-      "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "News",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
     },
     {
       "id": "TVAFolha.br@SD",
@@ -61,6 +51,16 @@
       "category": "General",
       "retry_stage": "hls",
       "retry_reason": "blocked"
+    },
+    {
+      "id": "TVPetropolis.br@SD",
+      "name": "TV Petropolis (720p)",
+      "url": "https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "General",
+      "retry_stage": "hls",
+      "retry_reason": "not_found"
     },
     {
       "id": "AgroBrasilTV.br@SD",
@@ -209,16 +209,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Education",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "CanalFDR.br@SD",
-      "name": "Canal FDR (1080p)",
-      "url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Education;General",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -703,16 +693,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "PlenaTV.br@SD",
-      "name": "Plena TV (720p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "News",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "RCTVBrasil.br@SD",
       "name": "RCTV Brasil",
       "url": "https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8",
@@ -771,16 +751,6 @@
       "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
-    },
-    {
-      "id": "RedeGospel.br@SD",
-      "name": "Rede Gospel (1080p)",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Religious",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
     },
     {
       "id": "RedeRC.br@SD",
@@ -933,16 +903,6 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "TELE6.bo@SD",
-      "name": "TELE 6 (1080p)",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "TerraViva.br@SD",
       "name": "Terra Viva (720p)",
       "url": "http://45.177.114.115/TERRAVIVA/index.m3u8",
@@ -1009,16 +969,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Religious",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVArapuan.br@SD",
-      "name": "TV Arapuan (720p)",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -1223,16 +1173,6 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "TVGRANDENATALHDTVBRASIL.br@SD",
-      "name": "TV GRANDE NATAL HDTV BRASIL (1080p)",
-      "url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Entertainment",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "TVGraoPara.br@SD",
       "name": "TV Grao Para (720p)",
       "url": "https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8",
@@ -1363,16 +1303,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "TVSulBahia.br@SD",
-      "name": "TV Sul Bahia (320p)",
-      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "TVSuldeMinas.br@SD",
       "name": "TV Sul de Minas (720p)",
       "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
@@ -1399,6 +1329,16 @@
       "source": "iptv-org",
       "format": "",
       "category": "Education",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
+      "id": "TVVilaReal.br@SD",
+      "name": "TV Vila Real (720p)",
+      "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -1469,16 +1409,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVNBN.br@SD",
-      "name": "TVNBN (720p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
