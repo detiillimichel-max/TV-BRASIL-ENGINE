@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:55:55.760382+00:00",
+  "updated_at": "2026-12-22T13:16:47.495978+00:00",
   "total_channels": 270,
   "channels": [
     {
@@ -136,7 +136,7 @@
     },
     {
       "id": "AXN.br@SD",
-      "name": "AXN (Brazil) (720p)",
+      "name": "AXN (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
       "category": "Movies",
       "source": "iptv-org",
@@ -697,7 +697,7 @@
     },
     {
       "id": "ISTV.br@SD",
-      "name": "ISTV (Brazil) (720p) [Not 24/7]",
+      "name": "ISTV (720p) [Not 24/7]",
       "logo": "https://i.imgur.com/RUKVrOH.png",
       "category": "Education",
       "source": "iptv-org",
@@ -873,11 +873,11 @@
     },
     {
       "id": "MCMTop.fr@SD",
-      "name": "MCM Top (France) (576p)",
+      "name": "MCM Top (1080p)",
       "logo": "https://i.imgur.com/EVtWQLd.png",
       "category": "Music",
       "source": "iptv-org",
-      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -1016,7 +1016,7 @@
     },
     {
       "id": "MyTimeMovieNetwork.br@SD",
-      "name": "MyTime Movie Network (Brazil) (720p)",
+      "name": "MyTime Movie Network (720p)",
       "logo": "https://i.imgur.com/aiGQtzI.png",
       "category": "Movies",
       "source": "iptv-org",
@@ -1060,7 +1060,7 @@
     },
     {
       "id": "NickJrClub.us@BR",
-      "name": "Nick Jr. Club (United States) BR (720p)",
+      "name": "Nick Jr. Club BR (720p)",
       "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
       "category": "Kids",
       "source": "iptv-org",
@@ -1071,7 +1071,7 @@
     },
     {
       "id": "Nickelodeon.br@SD",
-      "name": "Nickelodeon (Brazil) (480p)",
+      "name": "Nickelodeon (480p)",
       "logo": "https://i.imgur.com/E84jnP8.png",
       "category": "Kids",
       "source": "iptv-org",
@@ -1137,7 +1137,7 @@
     },
     {
       "id": "NTV.br@SD",
-      "name": "NTV (Brazil) (720p)",
+      "name": "NTV (720p)",
       "logo": "https://i.imgur.com/n79nkVC.png",
       "category": "Entertainment;General",
       "source": "iptv-org",
@@ -1324,7 +1324,7 @@
     },
     {
       "id": "PlutoTVCineComedia.us@BR",
-      "name": "Pluto TV Cine Comedia (United States) BR",
+      "name": "Pluto TV Cine Comedia BR",
       "logo": "https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png",
       "category": "Movies",
       "source": "iptv-org",
@@ -1500,7 +1500,7 @@
     },
     {
       "id": "PlutoTVHistoria.us@BR",
-      "name": "Pluto TV Historia (United States)",
+      "name": "Pluto TV Historia",
       "logo": "https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoPNG_1754405659295.png",
       "category": "Undefined",
       "source": "iptv-org",
@@ -2061,7 +2061,7 @@
     },
     {
       "id": "SonyChannel.br@SD",
-      "name": "Sony Channel (Brazil) (720p)",
+      "name": "Sony Channel (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
       "category": "Entertainment",
       "source": "iptv-org",
@@ -2412,17 +2412,6 @@
       "format": "hls"
     },
     {
-      "id": "TVBrasilOeste.br@SD",
-      "name": "TV Brasil Oeste (720p)",
-      "logo": "https://i.imgur.com/noqGfuy.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TVBRICSPortuguese.br@SD",
       "name": "TV BRICS Portuguese (1080p)",
       "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -2446,7 +2435,7 @@
     },
     {
       "id": "TVCamara.br@SD",
-      "name": "TV Camara (Brazil) (1080p)",
+      "name": "TV Camara (1080p)",
       "logo": "https://i.imgur.com/Sdou1Ab.png",
       "category": "Legislative",
       "source": "iptv-org",
@@ -2754,7 +2743,7 @@
     },
     {
       "id": "TVSenado.br@SD",
-      "name": "TV Senado (Brazil) (720p)",
+      "name": "TV Senado (720p)",
       "logo": "https://i.imgur.com/duy6waL.png",
       "category": "Undefined",
       "source": "iptv-org",
@@ -2827,6 +2816,17 @@
       "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVVilaReal.br@SD",
+      "name": "TV Vila Real (720p)",
+      "logo": "https://i.imgur.com/Z1uWe7g.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
       "format": "hls"
     },
     {

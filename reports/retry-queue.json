@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T13:56:29.040085+00:00",
-  "total_retry_candidates": 146,
+  "updated_at": "2026-12-22T13:17:17.297947+00:00",
+  "total_retry_candidates": 145,
   "items": [
     {
       "id": "CinturaoVerde.br@SD",
@@ -43,22 +43,12 @@
       "retry_reason": "playlist_without_segments"
     },
     {
-      "id": "TVBrasilOeste.br@SD",
-      "name": "TV Brasil Oeste (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "id": "TVPadreCicero.br@SD",
+      "name": "TV Padre Cicero (720p)",
+      "url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8",
       "source": "iptv-org",
       "format": "hls",
-      "category": "General",
-      "retry_stage": "hls",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "TVPetropolis.br@SD",
-      "name": "TV Petropolis (720p)",
-      "url": "https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "General",
+      "category": "Religious",
       "retry_stage": "hls",
       "retry_reason": "not_found"
     },
@@ -94,7 +84,7 @@
     },
     {
       "id": "AnimalPlanet.br@HD",
-      "name": "Animal Planet (Brazil) HD (720p)",
+      "name": "Animal Planet HD (720p)",
       "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8",
       "source": "iptv-org",
       "format": "",
@@ -274,7 +264,7 @@
     },
     {
       "id": "Cinemax.br@SD",
-      "name": "Cinemax (Brazil) (720p)",
+      "name": "Cinemax (720p)",
       "url": "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8",
       "source": "iptv-org",
       "format": "",
@@ -384,23 +374,13 @@
     },
     {
       "id": "ESPN.br@SD",
-      "name": "ESPN (Brazil) (1080p)",
+      "name": "ESPN (1080p)",
       "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
       "source": "iptv-org",
       "format": "",
       "category": "Sports",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
-    },
-    {
-      "id": "ESPN.br@HD",
-      "name": "ESPN (Brazil) HD (720p)",
-      "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Sports",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
     },
     {
       "id": "ESPN3.br@SD",
@@ -443,8 +423,18 @@
       "retry_reason": "blocked"
     },
     {
+      "id": "ESPN.br@HD",
+      "name": "ESPN HD (720p)",
+      "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Sports",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
       "id": "FashionTV.br@SD",
-      "name": "FashionTV (Brazil) (720p)",
+      "name": "FashionTV (720p)",
       "url": "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8",
       "source": "iptv-org",
       "format": "",
@@ -513,18 +503,8 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "HBO.br@HD",
-      "name": "HBO (Brazil) HD (720p)",
-      "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Movies;Series",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
       "id": "HBO2.br@SD",
-      "name": "HBO 2 (Brazil) (720p)",
+      "name": "HBO 2 (720p)",
       "url": "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8",
       "source": "iptv-org",
       "format": "",
@@ -539,6 +519,16 @@
       "source": "iptv-org",
       "format": "",
       "category": "Family",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "HBO.br@HD",
+      "name": "HBO HD (720p)",
+      "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies;Series",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
     },
@@ -594,7 +584,7 @@
     },
     {
       "id": "History.br@SD",
-      "name": "History (Brazil) (720p)",
+      "name": "History (720p)",
       "url": "http://45.177.114.114/HISTORY/index.m3u8",
       "source": "iptv-org",
       "format": "",
@@ -614,7 +604,7 @@
     },
     {
       "id": "InvestigationDiscovery.br@SD",
-      "name": "Investigation Discovery (Brazil) (720p)",
+      "name": "Investigation Discovery (720p)",
       "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8",
       "source": "iptv-org",
       "format": "",
@@ -684,7 +674,7 @@
     },
     {
       "id": "PlayTV.br@SD",
-      "name": "Play TV (Brazil) (720p)",
+      "name": "Play TV (720p)",
       "url": "http://45.177.114.115/PLAY_TV/index.m3u8",
       "source": "iptv-org",
       "format": "",
@@ -854,7 +844,7 @@
     },
     {
       "id": "SonyMovies.br@SD",
-      "name": "Sony Movies (Brazil) (720p)",
+      "name": "Sony Movies (720p)",
       "url": "http://45.177.114.115/SONY_MOVIES/index.m3u8",
       "source": "iptv-org",
       "format": "",
@@ -1011,6 +1001,16 @@
       "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
+    },
+    {
+      "id": "TVBrasilOeste.br@SD",
+      "name": "TV Brasil Oeste (720p)",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
     },
     {
       "id": "TVCamara2.br@SD",
@@ -1329,16 +1329,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Education",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVVilaReal.br@SD",
-      "name": "TV Vila Real (720p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },

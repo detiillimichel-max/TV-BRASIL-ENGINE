@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21T13:55:55.760382+00:00",
+  "updated_at": "2026-12-22T13:16:47.495978+00:00",
   "total_tested": 410,
   "total_media_detected": 270,
   "results": {
     "media_detected": 270,
-    "unavailable": 81,
-    "blocked": 56,
+    "unavailable": 80,
+    "blocked": 57,
     "unknown": 3
   },
   "channels": [
@@ -132,7 +132,7 @@
     },
     {
       "id": "AnimalPlanet.br@HD",
-      "name": "Animal Planet (Brazil) HD (720p)",
+      "name": "Animal Planet HD (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
       "category": "Documentary",
       "source": "iptv-org",
@@ -198,7 +198,7 @@
     },
     {
       "id": "AXN.br@SD",
-      "name": "AXN (Brazil) (720p)",
+      "name": "AXN (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
       "category": "Movies",
       "source": "iptv-org",
@@ -594,7 +594,7 @@
     },
     {
       "id": "Cinemax.br@SD",
-      "name": "Cinemax (Brazil) (720p)",
+      "name": "Cinemax (720p)",
       "logo": "https://i.imgur.com/cZWoJWD.png",
       "category": "Movies",
       "source": "iptv-org",
@@ -913,24 +913,13 @@
     },
     {
       "id": "ESPN.br@SD",
-      "name": "ESPN (Brazil) (1080p)",
+      "name": "ESPN (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
       "category": "Sports",
       "source": "iptv-org",
       "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
       "validation": "unavailable",
       "http_status": null,
-      "format": null
-    },
-    {
-      "id": "ESPN.br@HD",
-      "name": "ESPN (Brazil) HD (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-      "category": "Sports",
-      "source": "iptv-org",
-      "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
       "format": null
     },
     {
@@ -978,6 +967,17 @@
       "format": null
     },
     {
+      "id": "ESPN.br@HD",
+      "name": "ESPN HD (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+      "category": "Sports",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8",
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
+    },
+    {
       "id": "EUTV.br@SD",
       "name": "EUTV (1080p)",
       "logo": "https://i.imgur.com/8PxpamC.png",
@@ -1012,7 +1012,7 @@
     },
     {
       "id": "FashionTV.br@SD",
-      "name": "FashionTV (Brazil) (720p)",
+      "name": "FashionTV (720p)",
       "logo": "https://i.imgur.com/cZWKyuM.png",
       "category": "Lifestyle",
       "source": "iptv-org",
@@ -1187,19 +1187,8 @@
       "format": "hls"
     },
     {
-      "id": "HBO.br@HD",
-      "name": "HBO (Brazil) HD (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
-      "category": "Movies;Series",
-      "source": "iptv-org",
-      "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
-    },
-    {
       "id": "HBO2.br@SD",
-      "name": "HBO 2 (Brazil) (720p)",
+      "name": "HBO 2 (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
       "category": "Movies;Series",
       "source": "iptv-org",
@@ -1215,6 +1204,17 @@
       "category": "Family",
       "source": "iptv-org",
       "url": "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8",
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
+    },
+    {
+      "id": "HBO.br@HD",
+      "name": "HBO HD (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+      "category": "Movies;Series",
+      "source": "iptv-org",
+      "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
       "validation": "blocked",
       "http_status": 403,
       "format": null
@@ -1276,7 +1276,7 @@
     },
     {
       "id": "History.br@SD",
-      "name": "History (Brazil) (720p)",
+      "name": "History (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
       "category": "Documentary",
       "source": "iptv-org",
@@ -1309,7 +1309,7 @@
     },
     {
       "id": "InvestigationDiscovery.br@SD",
-      "name": "Investigation Discovery (Brazil) (720p)",
+      "name": "Investigation Discovery (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
       "category": "Documentary",
       "source": "iptv-org",
@@ -1320,7 +1320,7 @@
     },
     {
       "id": "ISTV.br@SD",
-      "name": "ISTV (Brazil) (720p) [Not 24/7]",
+      "name": "ISTV (720p) [Not 24/7]",
       "logo": "https://i.imgur.com/RUKVrOH.png",
       "category": "Education",
       "source": "iptv-org",
@@ -1518,11 +1518,11 @@
     },
     {
       "id": "MCMTop.fr@SD",
-      "name": "MCM Top (France) (576p)",
+      "name": "MCM Top (1080p)",
       "logo": "https://i.imgur.com/EVtWQLd.png",
       "category": "Music",
       "source": "iptv-org",
-      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -1672,7 +1672,7 @@
     },
     {
       "id": "MyTimeMovieNetwork.br@SD",
-      "name": "MyTime Movie Network (Brazil) (720p)",
+      "name": "MyTime Movie Network (720p)",
       "logo": "https://i.imgur.com/aiGQtzI.png",
       "category": "Movies",
       "source": "iptv-org",
@@ -1727,7 +1727,7 @@
     },
     {
       "id": "NickJrClub.us@BR",
-      "name": "Nick Jr. Club (United States) BR (720p)",
+      "name": "Nick Jr. Club BR (720p)",
       "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
       "category": "Kids",
       "source": "iptv-org",
@@ -1738,7 +1738,7 @@
     },
     {
       "id": "Nickelodeon.br@SD",
-      "name": "Nickelodeon (Brazil) (480p)",
+      "name": "Nickelodeon (480p)",
       "logo": "https://i.imgur.com/E84jnP8.png",
       "category": "Kids",
       "source": "iptv-org",
@@ -1826,7 +1826,7 @@
     },
     {
       "id": "NTV.br@SD",
-      "name": "NTV (Brazil) (720p)",
+      "name": "NTV (720p)",
       "logo": "https://i.imgur.com/n79nkVC.png",
       "category": "Entertainment;General",
       "source": "iptv-org",
@@ -1914,7 +1914,7 @@
     },
     {
       "id": "PlayTV.br@SD",
-      "name": "Play TV (Brazil) (720p)",
+      "name": "Play TV (720p)",
       "logo": "https://i.imgur.com/Ikrj3lk.png",
       "category": "Undefined",
       "source": "iptv-org",
@@ -2024,7 +2024,7 @@
     },
     {
       "id": "PlutoTVCineComedia.us@BR",
-      "name": "Pluto TV Cine Comedia (United States) BR",
+      "name": "Pluto TV Cine Comedia BR",
       "logo": "https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png",
       "category": "Movies",
       "source": "iptv-org",
@@ -2200,7 +2200,7 @@
     },
     {
       "id": "PlutoTVHistoria.us@BR",
-      "name": "Pluto TV Historia (United States)",
+      "name": "Pluto TV Historia",
       "logo": "https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoPNG_1754405659295.png",
       "category": "Undefined",
       "source": "iptv-org",
@@ -2937,7 +2937,7 @@
     },
     {
       "id": "SonyChannel.br@SD",
-      "name": "Sony Channel (Brazil) (720p)",
+      "name": "Sony Channel (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
       "category": "Entertainment",
       "source": "iptv-org",
@@ -2948,7 +2948,7 @@
     },
     {
       "id": "SonyMovies.br@SD",
-      "name": "Sony Movies (Brazil) (720p)",
+      "name": "Sony Movies (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
       "category": "Movies",
       "source": "iptv-org",
@@ -3470,9 +3470,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -3498,7 +3498,7 @@
     },
     {
       "id": "TVCamara.br@SD",
-      "name": "TV Camara (Brazil) (1080p)",
+      "name": "TV Camara (1080p)",
       "logo": "https://i.imgur.com/Sdou1Ab.png",
       "category": "Legislative",
       "source": "iptv-org",
@@ -4092,7 +4092,7 @@
     },
     {
       "id": "TVSenado.br@SD",
-      "name": "TV Senado (Brazil) (720p)",
+      "name": "TV Senado (720p)",
       "logo": "https://i.imgur.com/duy6waL.png",
       "category": "Undefined",
       "source": "iptv-org",
@@ -4240,9 +4240,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVZoom.br@SD",
