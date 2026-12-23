@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-22T13:17:17.297947+00:00",
-  "total_retry_candidates": 145,
+  "updated_at": "2026-12-23T12:58:02.004461+00:00",
+  "total_retry_candidates": 119,
   "items": [
+    {
+      "id": "CartoonNetworkLatinAmerica.us@Brazil",
+      "name": "Cartoon Network Latin America Brazil (720p)",
+      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "Animation;Kids",
+      "retry_stage": "hls",
+      "retry_reason": "invalid_playlist"
+    },
+    {
+      "id": "CartoonitoLatinAmerica.us@Brazil",
+      "name": "Cartoonito Latin America Brazil (720p)",
+      "url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "Animation;Kids",
+      "retry_stage": "hls",
+      "retry_reason": "invalid_playlist"
+    },
     {
       "id": "CinturaoVerde.br@SD",
       "name": "Cinturao Verde",
@@ -9,6 +29,16 @@
       "source": "iptv-org",
       "format": "hls",
       "category": "General",
+      "retry_stage": "hls",
+      "retry_reason": "invalid_playlist"
+    },
+    {
+      "id": "DiscoveryKidsLatinAmerica.us@Brazil",
+      "name": "Discovery Kids Latin America Brazil (720p)",
+      "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "Kids",
       "retry_stage": "hls",
       "retry_reason": "invalid_playlist"
     },
@@ -43,12 +73,22 @@
       "retry_reason": "playlist_without_segments"
     },
     {
-      "id": "TVPadreCicero.br@SD",
-      "name": "TV Padre Cicero (720p)",
-      "url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8",
+      "id": "TVLatinaSat.br@HD",
+      "name": "TVLatinaSat (720p)",
+      "url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8",
       "source": "iptv-org",
       "format": "hls",
-      "category": "Religious",
+      "category": "General",
+      "retry_stage": "hls",
+      "retry_reason": "not_found"
+    },
+    {
+      "id": "TVNBN.br@SD",
+      "name": "TVNBN (720p)",
+      "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "General",
       "retry_stage": "hls",
       "retry_reason": "not_found"
     },
@@ -83,16 +123,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "AnimalPlanet.br@HD",
-      "name": "Animal Planet HD (720p)",
-      "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Documentary",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
       "id": "Arte1.br@SD",
       "name": "Arte 1 (720p)",
       "url": "http://45.177.114.115/ARTE1/index.m3u8",
@@ -106,16 +136,6 @@
       "id": "Band.br@SD",
       "name": "Band (720p)",
       "url": "http://170.84.165.204/BAND_HD/index.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "BandRS.br@SD",
-      "name": "Band RS (720p)",
-      "url": "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8",
       "source": "iptv-org",
       "format": "",
       "category": "General",
@@ -151,6 +171,16 @@
       "category": "Entertainment",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
+    },
+    {
+      "id": "BoasNovas.br@SD",
+      "name": "Boas Novas (1080p)",
+      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Undefined",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
     },
     {
       "id": "BR8TV.br@SD",
@@ -243,34 +273,14 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "CartoonNetworkLatinAmerica.us@Brazil",
-      "name": "Cartoon Network Latin America Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8",
+      "id": "CanalSete.br@SD",
+      "name": "Canal Sete (1080p)",
+      "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
       "source": "iptv-org",
       "format": "",
-      "category": "Animation;Kids",
+      "category": "General",
       "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "CartoonitoLatinAmerica.us@Brazil",
-      "name": "Cartoonito Latin America Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Animation;Kids",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "Cinemax.br@SD",
-      "name": "Cinemax (720p)",
-      "url": "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Movies",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
+      "retry_reason": "unavailable"
     },
     {
       "id": "CNNBrasil.br@SD",
@@ -293,72 +303,22 @@
       "retry_reason": "unavailable"
     },
     {
+      "id": "ConecTVBrasil.br@SD",
+      "name": "ConecTV Brasil (720p)",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
       "id": "CulturaPara.br@SD",
       "name": "Cultura Para (720p)",
       "url": "http://170.84.165.204/CANAL_21_HD/index.m3u8",
       "source": "iptv-org",
       "format": "",
       "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "DiscoveryChannelLatinAmerica.us@Brazil",
-      "name": "Discovery Channel Latin America Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Entertainment",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "DiscoveryKidsLatinAmerica.us@Brazil",
-      "name": "Discovery Kids Latin America Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Kids",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "DiscoveryScienceLatinAmerica.us@Brazil",
-      "name": "Discovery Science Latin America Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Science",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "DiscoveryTheater.br@SD",
-      "name": "Discovery Theater (720p)",
-      "url": "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "DiscoveryTurboLatinAmerica.us@Brazil",
-      "name": "Discovery Turbo Latin America Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Auto",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "DiscoveryWorld.us@Brazil",
-      "name": "Discovery World Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Entertainment",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
     },
@@ -374,7 +334,7 @@
     },
     {
       "id": "ESPN.br@SD",
-      "name": "ESPN (1080p)",
+      "name": "ESPN (Brazil) (1080p)",
       "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
       "source": "iptv-org",
       "format": "",
@@ -393,16 +353,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "ESPN3.br@HD",
-      "name": "ESPN 3 HD (720p)",
-      "url": "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Sports",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
       "id": "ESPN4.br@SD",
       "name": "ESPN 4 (1080p)",
       "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
@@ -411,36 +361,6 @@
       "category": "Sports",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
-    },
-    {
-      "id": "ESPN4.br@HD",
-      "name": "ESPN 4 HD (720p)",
-      "url": "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Sports",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "ESPN.br@HD",
-      "name": "ESPN HD (720p)",
-      "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Sports",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "FashionTV.br@SD",
-      "name": "FashionTV (720p)",
-      "url": "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Lifestyle",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
     },
     {
       "id": "ForaTedioTV.br@SD",
@@ -503,88 +423,8 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "HBO2.br@SD",
-      "name": "HBO 2 (720p)",
-      "url": "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Movies;Series",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "HBOFamily.br@SD",
-      "name": "HBO Family (720p)",
-      "url": "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Family",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "HBO.br@HD",
-      "name": "HBO HD (720p)",
-      "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Movies;Series",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "HBOMundi.br@SD",
-      "name": "HBO Mundi (720p)",
-      "url": "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Movies",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "HBOPop.br@SD",
-      "name": "HBO Pop (720p)",
-      "url": "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Movies",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "HBOSignature.br@SD",
-      "name": "HBO Signature (720p)",
-      "url": "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Movies",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "HBOPlus.br@SD",
-      "name": "HBO+ (720p)",
-      "url": "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Movies",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "HGTVLatinAmerica.us@Brazil",
-      "name": "HGTV Latin America Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Lifestyle",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
       "id": "History.br@SD",
-      "name": "History (720p)",
+      "name": "History (Brazil) (720p)",
       "url": "http://45.177.114.114/HISTORY/index.m3u8",
       "source": "iptv-org",
       "format": "",
@@ -601,16 +441,6 @@
       "category": "Documentary",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
-    },
-    {
-      "id": "InvestigationDiscovery.br@SD",
-      "name": "Investigation Discovery (720p)",
-      "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Documentary",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
     },
     {
       "id": "LaboralTV.br@SD",
@@ -643,16 +473,6 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "NSports.br@SD",
-      "name": "N Sports (1080p)",
-      "url": "https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Sports",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "NickOnlineBobEsponja.br@HD",
       "name": "NickOnline Bob Esponja (720p) [Not 24/7]",
       "url": "https://bob.x1co.com.br/hls/stream.m3u8",
@@ -674,7 +494,7 @@
     },
     {
       "id": "PlayTV.br@SD",
-      "name": "Play TV (720p)",
+      "name": "Play TV (Brazil) (720p)",
       "url": "http://45.177.114.115/PLAY_TV/index.m3u8",
       "source": "iptv-org",
       "format": "",
@@ -743,6 +563,16 @@
       "retry_reason": "blocked"
     },
     {
+      "id": "RedeGospel.br@SD",
+      "name": "Rede Gospel (1080p)",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Religious",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
       "id": "RedeRC.br@SD",
       "name": "Rede RC (720p) [Not 24/7]",
       "url": "http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8",
@@ -753,14 +583,14 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "RedeTV.br@HD",
-      "name": "Rede TV! (720p)",
-      "url": "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8",
+      "id": "RedeVida.br@SD",
+      "name": "Rede Vida (720p)",
+      "url": "http://46.151.196.223:14244",
       "source": "iptv-org",
       "format": "",
-      "category": "General",
+      "category": "Religious",
       "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
+      "retry_reason": "unavailable"
     },
     {
       "id": "RetroCartoon.br@SD",
@@ -844,23 +674,13 @@
     },
     {
       "id": "SonyMovies.br@SD",
-      "name": "Sony Movies (720p)",
+      "name": "Sony Movies (Brazil) (720p)",
       "url": "http://45.177.114.115/SONY_MOVIES/index.m3u8",
       "source": "iptv-org",
       "format": "",
       "category": "Movies",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
-    },
-    {
-      "id": "Space.ar@Brazil",
-      "name": "Space Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
     },
     {
       "id": "SporTV2.br@SD",
@@ -883,16 +703,6 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "TCMLatinAmerica.us@Brazil",
-      "name": "TCM Latin America Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
       "id": "TerraViva.br@SD",
       "name": "Terra Viva (720p)",
       "url": "http://45.177.114.115/TERRAVIVA/index.m3u8",
@@ -911,36 +721,6 @@
       "category": "Music",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
-    },
-    {
-      "id": "TNTLatinAmerica.us@Brazil",
-      "name": "TNT Latin America Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Entertainment",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "TNTNovelas.us@Brazil",
-      "name": "TNT Novelas Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Series",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "TNTSeriesLatinAmerica.us@Brazil",
-      "name": "TNT Series Latin America Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Series",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
     },
     {
       "id": "TV3Curitiba.br@SD",
@@ -1001,16 +781,6 @@
       "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVBrasilOeste.br@SD",
-      "name": "TV Brasil Oeste (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
     },
     {
       "id": "TVCamara2.br@SD",
@@ -1119,16 +889,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "TVEscola.br@SD",
-      "name": "TV Escola (720p)",
-      "url": "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
     },
@@ -1333,6 +1093,16 @@
       "retry_reason": "unavailable"
     },
     {
+      "id": "TVVicosa.br@SD",
+      "name": "TV Vicosa (480p)",
+      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
       "id": "TVCRio.br@SD",
       "name": "TVC-Rio",
       "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8",
@@ -1413,26 +1183,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "UrbanDocs.br@SD",
-      "name": "Urban Docs (720p)",
-      "url": "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Documentary",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "UrbanKids.br@SD",
-      "name": "Urban Kids (720p)",
-      "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Kids",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
       "id": "VRTChannel.br@SD",
       "name": "VRT Channel (720p)",
       "url": "https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8",
@@ -1441,16 +1191,6 @@
       "category": "Entertainment",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
-    },
-    {
-      "id": "WarnerChannel.us@Brazil",
-      "name": "Warner Channel Brazil (720p)",
-      "url": "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Movies",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
     }
   ]
 }
