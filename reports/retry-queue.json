@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T12:58:02.004461+00:00",
-  "total_retry_candidates": 119,
+  "updated_at": "2026-12-24T13:01:52.425049+00:00",
+  "total_retry_candidates": 117,
   "items": [
     {
       "id": "CartoonNetworkLatinAmerica.us@Brazil",
@@ -33,16 +33,6 @@
       "retry_reason": "invalid_playlist"
     },
     {
-      "id": "DiscoveryKidsLatinAmerica.us@Brazil",
-      "name": "Discovery Kids Latin America Brazil (720p)",
-      "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Kids",
-      "retry_stage": "hls",
-      "retry_reason": "invalid_playlist"
-    },
-    {
       "id": "MBCBrasilTV.br@SD",
       "name": "MBC Brasil TV",
       "url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
@@ -51,6 +41,26 @@
       "category": "General",
       "retry_stage": "hls",
       "retry_reason": "invalid_playlist"
+    },
+    {
+      "id": "RedBullTV.at@BR",
+      "name": "Red Bull TV BR (1080p)",
+      "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "Outdoor;Sports",
+      "retry_stage": "hls",
+      "retry_reason": "http_error"
+    },
+    {
+      "id": "RedeGospel.br@SD",
+      "name": "Rede Gospel (1080p)",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "Religious",
+      "retry_stage": "hls",
+      "retry_reason": "not_found"
     },
     {
       "id": "TVAFolha.br@SD",
@@ -73,24 +83,14 @@
       "retry_reason": "playlist_without_segments"
     },
     {
-      "id": "TVLatinaSat.br@HD",
-      "name": "TVLatinaSat (720p)",
-      "url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8",
+      "id": "TVBrasilOeste.br@SD",
+      "name": "TV Brasil Oeste (720p)",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "source": "iptv-org",
       "format": "hls",
       "category": "General",
       "retry_stage": "hls",
-      "retry_reason": "not_found"
-    },
-    {
-      "id": "TVNBN.br@SD",
-      "name": "TVNBN (720p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "General",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
+      "retry_reason": "blocked"
     },
     {
       "id": "AgroBrasilTV.br@SD",
@@ -273,16 +273,6 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "CanalSete.br@SD",
-      "name": "Canal Sete (1080p)",
-      "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "CNNBrasil.br@SD",
       "name": "CNN Brasil (1080p)",
       "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8",
@@ -299,16 +289,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Sports",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "ConecTVBrasil.br@SD",
-      "name": "ConecTV Brasil (720p)",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -563,32 +543,12 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "RedeGospel.br@SD",
-      "name": "Rede Gospel (1080p)",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Religious",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "RedeRC.br@SD",
       "name": "Rede RC (720p) [Not 24/7]",
       "url": "http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8",
       "source": "iptv-org",
       "format": "",
       "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "RedeVida.br@SD",
-      "name": "Rede Vida (720p)",
-      "url": "http://46.151.196.223:14244",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Religious",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -701,6 +661,16 @@
       "category": "Sports",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
+    },
+    {
+      "id": "TELE6.bo@SD",
+      "name": "TELE 6 (1080p)",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
     },
     {
       "id": "TerraViva.br@SD",
@@ -1169,6 +1139,16 @@
       "source": "iptv-org",
       "format": "",
       "category": "Undefined",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
+      "id": "TVNBN.br@SD",
+      "name": "TVNBN (720p)",
+      "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },

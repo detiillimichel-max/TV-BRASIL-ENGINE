@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T12:57:29.066037+00:00",
+  "updated_at": "2026-12-24T13:01:24.730529+00:00",
   "total_tested": 380,
-  "total_media_detected": 270,
+  "total_media_detected": 272,
   "results": {
-    "media_detected": 270,
-    "unavailable": 85,
+    "media_detected": 272,
+    "unavailable": 83,
     "blocked": 22,
     "unknown": 3
   },
@@ -478,9 +478,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "CanalUOL.br@SD",
@@ -676,9 +676,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "ConexaoTV.br@SD",
@@ -2403,9 +2403,9 @@
       "category": "Religious",
       "source": "iptv-org",
       "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "RedeMeioNorte.br@SD",
@@ -2502,9 +2502,9 @@
       "category": "Religious",
       "source": "iptv-org",
       "url": "http://46.151.196.223:14244",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "mpegts"
     },
     {
       "id": "RedeTVParana.br@SD",
@@ -2525,7 +2525,7 @@
       "source": "iptv-org",
       "url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8",
       "validation": "unavailable",
-      "http_status": 404,
+      "http_status": null,
       "format": null
     },
     {
@@ -2843,9 +2843,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TelecineAction.br@SD",
@@ -4108,9 +4108,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "UMATV.br@HD",
