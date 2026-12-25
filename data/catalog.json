@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T12:59:50.009170+00:00",
-  "total_channels": 380,
+  "updated_at": "2026-12-25T12:53:05.403649+00:00",
+  "total_channels": 356,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -211,14 +211,6 @@
       "url": "https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8"
     },
     {
-      "id": "BR8TV.br@SD",
-      "name": "BR8 TV",
-      "logo": "https://i.ibb.co/1QZv2q1/Br8-fb-graph.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8"
-    },
-    {
       "id": "CaboFrioTV.br@SD",
       "name": "Cabo Frio TV (720p)",
       "logo": "https://i.imgur.com/mPi6Wp3.png",
@@ -257,14 +249,6 @@
       "category": "Outdoor",
       "source": "iptv-org",
       "url": "https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8"
-    },
-    {
-      "id": "CanaldoInter.br@SD",
-      "name": "Canal do Inter (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/TQFWEIS.png",
-      "category": "Sports",
-      "source": "iptv-org",
-      "url": "https://video01.soultv.com.br/internacional/internacional/playlist.m3u8"
     },
     {
       "id": "CanalEducacao.br@SD",
@@ -731,14 +715,6 @@
       "url": "http://45.235.0.78/Gloob/playlist.m3u8"
     },
     {
-      "id": "GloobWeb.br@SD",
-      "name": "Gloob Web [Not 24/7]",
-      "logo": "https://i.ibb.co/wrQZXZ01/C-pia-de-Blue-Modern-Simple-Logo.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8"
-    },
-    {
       "id": "GNT.br@SD",
       "name": "GNT (1080p)",
       "logo": "https://i.imgur.com/XymcvMy.png",
@@ -865,14 +841,6 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8"
-    },
-    {
-      "id": "LaboralTV.br@SD",
-      "name": "Laboral TV (360p)",
-      "logo": "https://tv.laboralsst.com.br/logo.png",
-      "category": "Business",
-      "source": "iptv-org",
-      "url": "https://tv.laboralsst.com.br/hls/stream.m3u8"
     },
     {
       "id": "LamoreRockShowWebTV.br@SD",
@@ -1128,7 +1096,7 @@
       "logo": "https://x1colegal.com/logo.png",
       "category": "Animation;Kids",
       "source": "iptv-org",
-      "url": "https://x1colegal.com/hls/stream.m3u8"
+      "url": "https://x1co.com.br/hls/stream.m3u8"
     },
     {
       "id": "NovaEraTV.br@SD",
@@ -1827,14 +1795,6 @@
       "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
     },
     {
-      "id": "RetroCartoon.br@SD",
-      "name": "Retro Cartoon (720p)",
-      "logo": "https://i.imgur.com/hIlEfhl.png",
-      "category": "Classic",
-      "source": "iptv-org",
-      "url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8"
-    },
-    {
       "id": "RITTV.br@SD",
       "name": "RIT TV (1080p)",
       "logo": "https://i.imgur.com/Unjs1wi.png",
@@ -2211,14 +2171,6 @@
       "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8"
     },
     {
-      "id": "TVAFolha.br@SD",
-      "name": "TV A Folha (720p)",
-      "logo": "https://i.imgur.com/I7XGMhj.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
-    },
-    {
       "id": "TVAldeia.br@SD",
       "name": "TV Aldeia (720p)",
       "logo": "https://i.imgur.com/rsfnv4Z.png",
@@ -2331,14 +2283,6 @@
       "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
     },
     {
-      "id": "TVCamara2.br@SD",
-      "name": "TV Camara 2 (1080p) [Not 24/7]",
-      "logo": "https://i.imgur.com/dHrUG1R.png",
-      "category": "Legislative",
-      "source": "iptv-org",
-      "url": "https://stream3.camara.gov.br/tv2/manifest.m3u8"
-    },
-    {
       "id": "TVCamaraSalvador.br@SD",
       "name": "TV Camara Salvador (288p) [Not 24/7]",
       "logo": "https://i.imgur.com/VEXEzSx.png",
@@ -2361,14 +2305,6 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8"
-    },
-    {
-      "id": "TVCidadedePetropolis.br@SD",
-      "name": "TV Cidade de Petropolis (1080p) [Not 24/7]",
-      "logo": "https://i.imgur.com/xUs8gHV.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://video01.kshost.com.br:4443/inside2133/inside2133/playlist.m3u8"
     },
     {
       "id": "TVCidadeVerdeCuiaba.br@SD",
@@ -2443,14 +2379,6 @@
       "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8"
     },
     {
-      "id": "TVDifusoraLeste.br@SD",
-      "name": "TV Difusora Leste (1080p)",
-      "logo": "https://i.imgur.com/hEd25Cr.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8"
-    },
-    {
       "id": "TVDigitalBirigui.br@SD",
       "name": "TV Digital Birigui (640p)",
       "logo": "https://i.imgur.com/B5ZTMzY.png",
@@ -2481,22 +2409,6 @@
       "category": "Religious",
       "source": "iptv-org",
       "url": "http://170.83.16.50/TV_EVANGELIZAR/index.m3u8"
-    },
-    {
-      "id": "TVFronteira.br@SD",
-      "name": "TV Fronteira (480i)",
-      "logo": "https://i.imgur.com/NtcoW6G.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8"
-    },
-    {
-      "id": "TVFuturo.br@SD",
-      "name": "TV Futuro (1080p)",
-      "logo": "https://i.imgur.com/xonrNBf.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8"
     },
     {
       "id": "TVGazeta.br@SD",
@@ -2539,14 +2451,6 @@
       "url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8"
     },
     {
-      "id": "TVGraoPara.br@SD",
-      "name": "TV Grao Para (720p)",
-      "logo": "https://i.imgur.com/1drg0E9.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8"
-    },
-    {
       "id": "TVGuara.br@SD",
       "name": "TV Guara (720p) [Not 24/7]",
       "logo": "https://i.imgur.com/8PErNBT.png",
@@ -2579,28 +2483,12 @@
       "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8"
     },
     {
-      "id": "TVLiberdade.br@SD",
-      "name": "TV Liberdade (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/W6bHHqE.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://srv1.paineldevideo.com/liberdaderadioetv/liberdaderadioetv/playlist.m3u8"
-    },
-    {
       "id": "TVLifeAmerica.br@HD",
       "name": "TV Life America (720p)",
       "logo": "https://i.imgur.com/HZI0ilU.png",
       "category": "Culture",
       "source": "iptv-org",
       "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8"
-    },
-    {
-      "id": "TVLitoralRN.br@SD",
-      "name": "TV Litoral RN (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8"
     },
     {
       "id": "TVMaanaim.br@SD",
@@ -2683,22 +2571,6 @@
       "url": "http://186.219.52.187/pai_eterno/index.m3u8"
     },
     {
-      "id": "TVPantanalMS.br@SD",
-      "name": "TV Pantanal MS (360p) [Not 24/7]",
-      "logo": "https://i.imgur.com/0FOmktl.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8"
-    },
-    {
-      "id": "TVParaense.br@HD",
-      "name": "TV Paraense (720p)",
-      "logo": "https://duckduckgo.com/i/e408ea02.png",
-      "category": "Entertainment;Family;General;News",
-      "source": "iptv-org",
-      "url": "https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u"
-    },
-    {
       "id": "TVParanaTurismo.br@SD",
       "name": "TV Parana Turismo (720p) [Not 24/7]",
       "logo": "https://i.imgur.com/I6pKoBd.png",
@@ -2763,68 +2635,12 @@
       "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
     },
     {
-      "id": "TVSimCachoeiro.br@SD",
-      "name": "TV Sim Cachoeiro (720p)",
-      "logo": "https://i.imgur.com/t5oUK3C.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8"
-    },
-    {
-      "id": "TVSimSaoMateus.br@SD",
-      "name": "TV Sim Sao Mateus (720p)",
-      "logo": "https://i.imgur.com/t5oUK3C.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8"
-    },
-    {
-      "id": "TVSolComunidade.br@SD",
-      "name": "TV Sol Comunidade (480p) [Not 24/7]",
-      "logo": "https://i.imgur.com/5cGnb4r.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8"
-    },
-    {
-      "id": "TVSulBahia.br@SD",
-      "name": "TV Sul Bahia (320p)",
-      "logo": "https://i.imgur.com/qM6nMWm.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
-    },
-    {
-      "id": "TVSuldeMinas.br@SD",
-      "name": "TV Sul de Minas (720p)",
-      "logo": "https://i.imgur.com/hPh8cxK.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8"
-    },
-    {
       "id": "TVTerceiroAnjo.br@SD",
       "name": "TV Terceiro Anjo (360p)",
       "logo": "https://i.imgur.com/PExKWNv.png",
       "category": "Religious",
       "source": "iptv-org",
       "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8"
-    },
-    {
-      "id": "TVThathi.br@SD",
-      "name": "TV Thathi (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/w9yKTxE.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://cdn-grupo-10049.ciclano.io:1443/grupo-10049/grupo-10049/playlist.m3u8"
-    },
-    {
-      "id": "TVUFG.br@SD",
-      "name": "TV UFG (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/Yp3dbJo.png",
-      "category": "Education",
-      "source": "iptv-org",
-      "url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8"
     },
     {
       "id": "TVUFOP.br@HD",
@@ -2873,14 +2689,6 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8"
-    },
-    {
-      "id": "TVCRio.br@SD",
-      "name": "TVC-Rio",
-      "logo": "https://i.imgur.com/WDiikWv.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8"
     },
     {
       "id": "TVCOMMaceio.br@SD",
