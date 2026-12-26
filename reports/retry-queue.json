@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T12:55:14.159554+00:00",
-  "total_retry_candidates": 91,
+  "updated_at": "2026-12-26T12:13:36.266636+00:00",
+  "total_retry_candidates": 92,
   "items": [
     {
       "id": "CinturaoVerde.br@SD",
@@ -9,6 +9,16 @@
       "source": "iptv-org",
       "format": "hls",
       "category": "General",
+      "retry_stage": "hls",
+      "retry_reason": "invalid_playlist"
+    },
+    {
+      "id": "DiscoveryKidsLatinAmerica.us@Brazil",
+      "name": "Discovery Kids Latin America Brazil (720p)",
+      "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "Kids",
       "retry_stage": "hls",
       "retry_reason": "invalid_playlist"
     },
@@ -23,16 +33,6 @@
       "retry_reason": "invalid_playlist"
     },
     {
-      "id": "TCM10HD.br@SD",
-      "name": "TCM 10 HD (1080p)",
-      "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "News",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
-    },
-    {
       "id": "TVBahia.br@HD",
       "name": "TV Bahia (1080i)",
       "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
@@ -41,6 +41,16 @@
       "category": "Undefined",
       "retry_stage": "hls",
       "retry_reason": "playlist_without_segments"
+    },
+    {
+      "id": "TVBrasilOeste.br@SD",
+      "name": "TV Brasil Oeste (720p)",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "General",
+      "retry_stage": "hls",
+      "retry_reason": "blocked"
     },
     {
       "id": "AgroBrasilTV.br@SD",
@@ -211,6 +221,16 @@
       "category": "Education;Lifestyle",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
+    },
+    {
+      "id": "CanalSete.br@SD",
+      "name": "Canal Sete (1080p)",
+      "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
     },
     {
       "id": "CNNBrasil.br@SD",
@@ -573,6 +593,16 @@
       "retry_reason": "blocked"
     },
     {
+      "id": "StudioUniversalLatinAmerica.us@Brazil",
+      "name": "Studio Universal Latin America Brazil (720p)",
+      "url": "http://187.102.210.46/universo/index.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Undefined",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
       "id": "TerraViva.br@SD",
       "name": "Terra Viva (720p)",
       "url": "http://45.177.114.115/TERRAVIVA/index.m3u8",
@@ -661,16 +691,6 @@
       "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVBrasilOeste.br@SD",
-      "name": "TV Brasil Oeste (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
     },
     {
       "id": "TVCamaraSalvador.br@SD",
@@ -819,16 +839,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVVicosa.br@SD",
-      "name": "TV Vicosa (480p)",
-      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Entertainment",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },

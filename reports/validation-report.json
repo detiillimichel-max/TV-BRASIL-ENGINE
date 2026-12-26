@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25T12:54:45.154358+00:00",
+  "updated_at": "2026-12-26T12:13:12.651948+00:00",
   "total_tested": 356,
   "total_media_detected": 269,
   "results": {
     "media_detected": 269,
-    "unavailable": 61,
-    "blocked": 23,
+    "unavailable": 62,
+    "blocked": 22,
     "unknown": 3
   },
   "channels": [
@@ -456,9 +456,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "CanalUOL.br@SD",
@@ -664,7 +664,7 @@
       "logo": "https://i.imgur.com/CJ9SPsZ.png",
       "category": "General",
       "source": "iptv-org",
-      "url": "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8",
+      "url": "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -2744,9 +2744,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://187.102.210.46/universo/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "STZTV.br@SD",
@@ -3107,9 +3107,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -3668,9 +3668,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVVilaReal.br@SD",
