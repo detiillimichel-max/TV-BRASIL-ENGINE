@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T12:11:40.080005+00:00",
-  "total_channels": 356,
+  "updated_at": "2026-12-27T12:25:52.170614+00:00",
+  "total_channels": 357,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -1745,6 +1745,14 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8"
+    },
+    {
+      "id": "REDESBC.br@HD",
+      "name": "REDE SBC",
+      "logo": "https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg",
+      "category": "General;Movies;Series",
+      "source": "iptv-org",
+      "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8"
     },
     {
       "id": "RedeSeculo21.br@SD",

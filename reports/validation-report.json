@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26T12:13:12.651948+00:00",
-  "total_tested": 356,
-  "total_media_detected": 269,
+  "updated_at": "2026-12-27T12:27:33.419546+00:00",
+  "total_tested": 357,
+  "total_media_detected": 272,
   "results": {
-    "media_detected": 269,
-    "unavailable": 62,
-    "blocked": 22,
+    "media_detected": 272,
+    "unavailable": 65,
+    "blocked": 17,
     "unknown": 3
   },
   "channels": [
@@ -203,8 +203,8 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://170.84.165.204/BAND_HD/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
+      "validation": "unavailable",
+      "http_status": null,
       "format": null
     },
     {
@@ -280,9 +280,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "BobEsponjaCalcaQuadrada.us@BR",
@@ -313,9 +313,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "Canal38.br@SD",
@@ -456,9 +456,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "CanalUOL.br@SD",
@@ -698,8 +698,8 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://170.84.165.204/CANAL_21_HD/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
+      "validation": "unavailable",
+      "http_status": null,
       "format": null
     },
     {
@@ -2249,8 +2249,8 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://170.84.165.204/Record_HD/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
+      "validation": "unavailable",
+      "http_status": null,
       "format": null
     },
     {
@@ -2315,8 +2315,8 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.84.165.204/CNT_HD/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
+      "validation": "unavailable",
+      "http_status": null,
       "format": null
     },
     {
@@ -2381,9 +2381,9 @@
       "category": "Education",
       "source": "iptv-org",
       "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "RedeNGT.br@SD",
@@ -2406,6 +2406,17 @@
       "validation": "unavailable",
       "http_status": null,
       "format": null
+    },
+    {
+      "id": "REDESBC.br@HD",
+      "name": "REDE SBC",
+      "logo": "https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg",
+      "category": "General;Movies;Series",
+      "source": "iptv-org",
+      "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "RedeSeculo21.br@SD",
@@ -3053,7 +3064,7 @@
       "source": "iptv-org",
       "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
       "validation": "unavailable",
-      "http_status": 503,
+      "http_status": 404,
       "format": null
     },
     {
@@ -3360,8 +3371,8 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.84.165.204/Globo_HD/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
+      "validation": "unavailable",
+      "http_status": null,
       "format": null
     },
     {
