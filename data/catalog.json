@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:25:52.170614+00:00",
+  "updated_at": "2026-12-28T15:14:35.264843+00:00",
   "total_channels": 357,
   "channels": [
     {
@@ -428,11 +428,11 @@
     },
     {
       "id": "Combate.br@SD",
-      "name": "Combate (720p)",
+      "name": "Combate (1080p)",
       "logo": "https://i.imgur.com/ZPYK5jr.png",
       "category": "Sports",
       "source": "iptv-org",
-      "url": "http://143.14.134.107/167/index.m3u8"
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=960"
     },
     {
       "id": "ComedyCentralBrasil.br@SD",
@@ -900,11 +900,11 @@
     },
     {
       "id": "MCMTop.fr@SD",
-      "name": "MCM Top (France) (1080p)",
+      "name": "MCM Top (France)",
       "logo": "https://i.imgur.com/EVtWQLd.png",
       "category": "Music",
       "source": "iptv-org",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8"
+      "url": "http://185.228.163.146:8000/play/a00g/index.m3u8"
     },
     {
       "id": "MKKWebTV.br@SD",

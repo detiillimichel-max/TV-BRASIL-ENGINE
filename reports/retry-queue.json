@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-27T12:28:07.171422+00:00",
-  "total_retry_candidates": 99,
+  "updated_at": "2026-12-28T15:16:51.092411+00:00",
+  "total_retry_candidates": 96,
   "items": [
+    {
+      "id": "1001Noites.br@SD",
+      "name": "1001 Noites (480p)",
+      "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "Shop",
+      "retry_stage": "hls",
+      "retry_reason": "not_found"
+    },
     {
       "id": "BoasNovas.br@SD",
       "name": "Boas Novas (1080p)",
@@ -11,36 +21,6 @@
       "category": "Undefined",
       "retry_stage": "hls",
       "retry_reason": "not_found"
-    },
-    {
-      "id": "CanalMetropolitanodeNoticias.br@SD",
-      "name": "Canal Metropolitano de Noticias",
-      "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "News",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
-    },
-    {
-      "id": "CartoonNetworkLatinAmerica.us@Brazil",
-      "name": "Cartoon Network Latin America Brazil (720p)",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Animation;Kids",
-      "retry_stage": "hls",
-      "retry_reason": "invalid_playlist"
-    },
-    {
-      "id": "CartoonitoLatinAmerica.us@Brazil",
-      "name": "Cartoonito Latin America Brazil (720p)",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Animation;Kids",
-      "retry_stage": "hls",
-      "retry_reason": "invalid_playlist"
     },
     {
       "id": "CinturaoVerde.br@SD",
@@ -83,16 +63,6 @@
       "retry_reason": "not_found"
     },
     {
-      "id": "TooncastBrasil.br@SD",
-      "name": "Tooncast Brasil",
-      "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Kids",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
-    },
-    {
       "id": "TVBahia.br@HD",
       "name": "TV Bahia (1080i)",
       "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
@@ -101,46 +71,6 @@
       "category": "Undefined",
       "retry_stage": "hls",
       "retry_reason": "playlist_without_segments"
-    },
-    {
-      "id": "TVBrasilOeste.br@SD",
-      "name": "TV Brasil Oeste (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "General",
-      "retry_stage": "hls",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "TVGuara.br@SD",
-      "name": "TV Guara (720p) [Not 24/7]",
-      "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Undefined",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
-    },
-    {
-      "id": "TVZoom.br@SD",
-      "name": "TV Zoom (720p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Entertainment;News",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
-    },
-    {
-      "id": "TVLatinaSat.br@HD",
-      "name": "TVLatinaSat (720p)",
-      "url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "General",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
     },
     {
       "id": "AgroBrasilTV.br@SD",
@@ -190,7 +120,7 @@
       "format": "",
       "category": "General",
       "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
+      "retry_reason": "blocked"
     },
     {
       "id": "BandSports.br@SD",
@@ -304,8 +234,8 @@
     },
     {
       "id": "Combate.br@SD",
-      "name": "Combate (720p)",
-      "url": "http://143.14.134.107/167/index.m3u8",
+      "name": "Combate (1080p)",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=960",
       "source": "iptv-org",
       "format": "",
       "category": "Sports",
@@ -320,7 +250,7 @@
       "format": "",
       "category": "General",
       "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
+      "retry_reason": "blocked"
     },
     {
       "id": "ElementalChannel.br@SD",
@@ -443,6 +373,16 @@
       "retry_reason": "blocked"
     },
     {
+      "id": "MCMTop.fr@SD",
+      "name": "MCM Top (France)",
+      "url": "http://185.228.163.146:8000/play/a00g/index.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Music",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
       "id": "MKKWebTV.br@SD",
       "name": "MKK Web TV (720p) [Not 24/7]",
       "url": "https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8",
@@ -500,7 +440,7 @@
       "format": "",
       "category": "General",
       "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
+      "retry_reason": "blocked"
     },
     {
       "id": "RecordNews.br@SD",
@@ -520,7 +460,7 @@
       "format": "",
       "category": "Undefined",
       "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
+      "retry_reason": "blocked"
     },
     {
       "id": "RedeCNTSalvador.br@SD",
@@ -541,16 +481,6 @@
       "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "blocked"
-    },
-    {
-      "id": "RedeMinas.br@SD",
-      "name": "Rede Minas (720p)",
-      "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Education",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
     },
     {
       "id": "RedeRC.br@SD",
@@ -663,12 +593,12 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "StudioUniversalLatinAmerica.us@Brazil",
-      "name": "Studio Universal Latin America Brazil (720p)",
-      "url": "http://187.102.210.46/universo/index.m3u8",
+      "id": "TelecineAction.br@SD",
+      "name": "Telecine Action (1080p)",
+      "url": "http://46.151.196.223:14326",
       "source": "iptv-org",
       "format": "",
-      "category": "Undefined",
+      "category": "Movies",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -713,16 +643,6 @@
       "retry_reason": "unavailable"
     },
     {
-      "id": "TVArapuan.br@SD",
-      "name": "TV Arapuan (720p)",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
       "id": "TVAssembleiaCeara.br@SD",
       "name": "TV Assembleia Ceara (720p)",
       "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
@@ -759,6 +679,26 @@
       "source": "iptv-org",
       "format": "",
       "category": "Undefined",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
+      "id": "TVBrasilOeste.br@SD",
+      "name": "TV Brasil Oeste (720p)",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "General",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "TVCamara.br@SD",
+      "name": "TV Camara (Brazil) (1080p)",
+      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Legislative",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -860,7 +800,7 @@
       "format": "",
       "category": "Undefined",
       "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
+      "retry_reason": "blocked"
     },
     {
       "id": "TVInterlagos.br@SD",
@@ -909,6 +849,36 @@
       "source": "iptv-org",
       "format": "",
       "category": "Undefined",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
+      "id": "TVZoom.br@SD",
+      "name": "TV Zoom (720p)",
+      "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment;News",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
+      "id": "TVEBahia.br@SD",
+      "name": "TVE Bahia (1080p)",
+      "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Undefined",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
+    },
+    {
+      "id": "TVERS.br@SD",
+      "name": "TVE RS (1080p)",
+      "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Culture;Education",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },

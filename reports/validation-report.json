@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T12:27:33.419546+00:00",
+  "updated_at": "2026-12-28T15:16:21.897615+00:00",
   "total_tested": 357,
-  "total_media_detected": 272,
+  "total_media_detected": 268,
   "results": {
-    "media_detected": 272,
-    "unavailable": 65,
-    "blocked": 17,
+    "media_detected": 268,
+    "unavailable": 63,
+    "blocked": 23,
     "unknown": 3
   },
   "channels": [
@@ -203,8 +203,8 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://170.84.165.204/BAND_HD/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
+      "validation": "blocked",
+      "http_status": 403,
       "format": null
     },
     {
@@ -594,13 +594,13 @@
     },
     {
       "id": "Combate.br@SD",
-      "name": "Combate (720p)",
+      "name": "Combate (1080p)",
       "logo": "https://i.imgur.com/ZPYK5jr.png",
       "category": "Sports",
       "source": "iptv-org",
-      "url": "http://143.14.134.107/167/index.m3u8",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=960",
       "validation": "unavailable",
-      "http_status": null,
+      "http_status": 400,
       "format": null
     },
     {
@@ -698,8 +698,8 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://170.84.165.204/CANAL_21_HD/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
+      "validation": "blocked",
+      "http_status": 403,
       "format": null
     },
     {
@@ -1243,14 +1243,14 @@
     },
     {
       "id": "MCMTop.fr@SD",
-      "name": "MCM Top (France) (1080p)",
+      "name": "MCM Top (France)",
       "logo": "https://i.imgur.com/EVtWQLd.png",
       "category": "Music",
       "source": "iptv-org",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "url": "http://185.228.163.146:8000/play/a00g/index.m3u8",
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "MKKWebTV.br@SD",
@@ -2249,8 +2249,8 @@
       "category": "General",
       "source": "iptv-org",
       "url": "http://170.84.165.204/Record_HD/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
+      "validation": "blocked",
+      "http_status": 403,
       "format": null
     },
     {
@@ -2315,8 +2315,8 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.84.165.204/CNT_HD/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
+      "validation": "blocked",
+      "http_status": 403,
       "format": null
     },
     {
@@ -2381,9 +2381,9 @@
       "category": "Education",
       "source": "iptv-org",
       "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "RedeNGT.br@SD",
@@ -2755,9 +2755,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://187.102.210.46/universo/index.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "STZTV.br@SD",
@@ -2810,9 +2810,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "http://46.151.196.223:14326",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "mpegts"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TelecineCult.br@SD",
@@ -3052,9 +3052,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVAssembleiaCeara.br@SD",
@@ -3064,7 +3064,7 @@
       "source": "iptv-org",
       "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
       "validation": "unavailable",
-      "http_status": 404,
+      "http_status": 503,
       "format": null
     },
     {
@@ -3118,9 +3118,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 403,
+      "format": null
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -3151,9 +3151,9 @@
       "category": "Legislative",
       "source": "iptv-org",
       "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "TVCamaraSalvador.br@SD",
@@ -3371,8 +3371,8 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://170.84.165.204/Globo_HD/index.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
+      "validation": "blocked",
+      "http_status": 403,
       "format": null
     },
     {
@@ -3701,9 +3701,9 @@
       "category": "Entertainment;News",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVPlusPet.br@SD",
@@ -3734,9 +3734,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVERS.br@SD",
@@ -3745,9 +3745,9 @@
       "category": "Culture;Education",
       "source": "iptv-org",
       "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "TVideoNews.br@SD",

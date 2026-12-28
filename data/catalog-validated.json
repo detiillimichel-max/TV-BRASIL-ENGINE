@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T12:27:33.419546+00:00",
-  "total_channels": 272,
+  "updated_at": "2026-12-28T15:16:21.897615+00:00",
+  "total_channels": 268,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -902,17 +902,6 @@
       "url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MCMTop.fr@SD",
-      "name": "MCM Top (France) (1080p)",
-      "logo": "https://i.imgur.com/EVtWQLd.png",
-      "category": "Music",
-      "source": "iptv-org",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
       "format": "hls"
     },
     {
@@ -1928,6 +1917,17 @@
       "format": "hls"
     },
     {
+      "id": "RedeMinas.br@SD",
+      "name": "Rede Minas (720p)",
+      "logo": "https://i.imgur.com/MtQWAHv.png",
+      "category": "Education",
+      "source": "iptv-org",
+      "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "RedeNGT.br@SD",
       "name": "Rede NGT (1080p)",
       "logo": "https://i.imgur.com/ZFN1R4B.png",
@@ -2170,6 +2170,17 @@
       "format": "hls"
     },
     {
+      "id": "StudioUniversalLatinAmerica.us@Brazil",
+      "name": "Studio Universal Latin America Brazil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "http://187.102.210.46/universo/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "STZTV.br@SD",
       "name": "STZ TV (1080p)",
       "logo": "https://i.imgur.com/SeF2I7q.png",
@@ -2212,17 +2223,6 @@
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
-    },
-    {
-      "id": "TelecineAction.br@SD",
-      "name": "Telecine Action (1080p)",
-      "logo": "https://i.imgur.com/BHYWG0h.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "http://46.151.196.223:14326",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "mpegts"
     },
     {
       "id": "TelecineCult.br@SD",
@@ -2412,23 +2412,23 @@
       "format": "hls"
     },
     {
+      "id": "TVArapuan.br@SD",
+      "name": "TV Arapuan (720p)",
+      "logo": "https://i.imgur.com/3395A2h.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TVBahia.br@HD",
       "name": "TV Bahia (1080i)",
       "logo": "https://i.imgur.com/sJOrvHg.png",
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVBrasilOeste.br@SD",
-      "name": "TV Brasil Oeste (720p)",
-      "logo": "https://i.imgur.com/noqGfuy.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -2453,17 +2453,6 @@
       "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVCamara.br@SD",
-      "name": "TV Camara (Brazil) (1080p)",
-      "logo": "https://i.imgur.com/Sdou1Ab.png",
-      "category": "Legislative",
-      "source": "iptv-org",
-      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -2841,17 +2830,6 @@
       "format": "hls"
     },
     {
-      "id": "TVZoom.br@SD",
-      "name": "TV Zoom (720p)",
-      "logo": "https://i.imgur.com/jCGrjf5.png",
-      "category": "Entertainment;News",
-      "source": "iptv-org",
-      "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "TVPlusPet.br@SD",
       "name": "TV+Pet",
       "logo": "https://www.tvmaispet.com.br/images/tvpet-logo.png",
@@ -2869,28 +2847,6 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVEBahia.br@SD",
-      "name": "TVE Bahia (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVERS.br@SD",
-      "name": "TVE RS (1080p)",
-      "logo": "https://i.imgur.com/MQ6lJpS.png",
-      "category": "Culture;Education",
-      "source": "iptv-org",
-      "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
