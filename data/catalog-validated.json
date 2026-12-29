@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T15:16:21.897615+00:00",
-  "total_channels": 268,
+  "updated_at": "2026-12-29T14:20:26.931329+00:00",
+  "total_channels": 181,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -23,17 +23,6 @@
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
-    },
-    {
-      "id": "AELatinAmerica.us@Brazil",
-      "name": "A&E Latin America Brazil (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "http://79.127.238.228:14551",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "mpegts"
     },
     {
       "id": "AdessoTV.br@SD",
@@ -597,17 +586,6 @@
       "format": "hls"
     },
     {
-      "id": "FailArmy.us@Brazil",
-      "name": "FailArmy Brazil",
-      "logo": "https://i.imgur.com/VIpQJxL.png",
-      "category": "Comedy",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "FalaLitoral.br@SD",
       "name": "Fala Litoral (480p)",
       "logo": "https://i.imgur.com/NF6PL8O.png",
@@ -627,17 +605,6 @@
       "url": "https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "FilmesSuspense.us@BR",
-      "name": "Filmes Suspense",
-      "logo": "https://images.pluto.tv/channels/5f171d3442a0500007362f22/colorLogoPNG.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -718,17 +685,6 @@
       "format": "hls"
     },
     {
-      "id": "iCarly.us@BR",
-      "name": "iCarly",
-      "logo": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "ISTV.br@SD",
       "name": "ISTV (Brazil) (720p) [Not 24/7]",
       "logo": "https://i.imgur.com/RUKVrOH.png",
@@ -751,39 +707,6 @@
       "format": "hls"
     },
     {
-      "id": "JornadanasEstrelasANovaGeracao.us@BR",
-      "name": "Jornada nas Estrelas: A Nova Geracao",
-      "logo": "https://images.pluto.tv/channels/69162ad79505d0f3b1ebf07d/colorLogoPNG_1766066212478.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "JornadanasEstrelasDeepSpaceNine.us@BR",
-      "name": "Jornada nas Estrelas: Deep Space Nine",
-      "logo": "https://images.pluto.tv/channels/69162af591700f4c4c135c95/colorLogoPNG_1766066526851.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "JornadanasEstrelasVoyager.us@BR",
-      "name": "Jornada nas Estrelas: Voyager",
-      "logo": "https://images.pluto.tv/channels/69162b1ef189e235142b17ab/colorLogoPNG_1766150123044.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "JovemPanNews.br@SD",
       "name": "Jovem Pan News (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png",
@@ -792,17 +715,6 @@
       "url": "http://186.219.52.187/jp_news/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "KenanKel.us@BR",
-      "name": "Kenan & Kel BR",
-      "logo": "https://images.pluto.tv/channels/5ffcc5130fd98c0007f2e216/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -872,28 +784,6 @@
       "format": "hls"
     },
     {
-      "id": "MacGyver.us@BR",
-      "name": "MacGyver",
-      "logo": "https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png",
-      "category": "Classic",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MasterChef.us@Brazil",
-      "name": "MasterChef",
-      "logo": "https://i.imgur.com/lOuySbz.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "MBCBrasilTV.br@SD",
       "name": "MBC Brasil TV",
       "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png",
@@ -916,127 +806,6 @@
       "format": "hls"
     },
     {
-      "id": "MTVBiggestPop.us@BR",
-      "name": "MTV Biggest Pop BR (1080p)",
-      "logo": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png",
-      "category": "Music",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVCatfish.us@BR",
-      "name": "MTV Catfish BR (720p)",
-      "logo": "https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVClassic.us@BR",
-      "name": "MTV Classic BR (720p)",
-      "logo": "https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png",
-      "category": "Music",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVComoEx.us@BR",
-      "name": "MTV Com o Ex",
-      "logo": "https://images.pluto.tv/channels/61a528267e1b8b0007357920/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVDating.us@BR",
-      "name": "MTV Dating",
-      "logo": "https://images.pluto.tv/channels/6851bb3426beced4f2f67ee6/colorLogoPNG_1750686926779.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVDrag.us@BR",
-      "name": "MTV Drag",
-      "logo": "https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoPNG.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVJovenseMaes.us@BR",
-      "name": "MTV Jovens e Maes (720p)",
-      "logo": "https://images.pluto.tv/channels/620fdc7d8a36fc000710e3ba/colorLogoPNG.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVPlutoTV.us@BR",
-      "name": "MTV Pluto TV BR",
-      "logo": "https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVReality.us@BR",
-      "name": "MTV Reality (720p)",
-      "logo": "https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoPNG.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVRocks.us@BR",
-      "name": "MTV Rocks",
-      "logo": "https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVShore.us@BR",
-      "name": "MTV Shore",
-      "logo": "https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoPNG.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "MyTimeMovieNetwork.br@SD",
       "name": "MyTime Movie Network (Brazil) (720p)",
       "logo": "https://i.imgur.com/aiGQtzI.png",
@@ -1048,50 +817,6 @@
       "format": "hls"
     },
     {
-      "id": "Naruto.us@Brazil",
-      "name": "Naruto Brazil",
-      "logo": "https://i.imgur.com/M8X3Kvc.png",
-      "category": "Animation",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "NatureTime.ca@BR",
-      "name": "NatureTime BR (720p)",
-      "logo": "https://i.imgur.com/72JmyjM.png",
-      "category": "Documentary",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "NCIS.us@BR",
-      "name": "NCIS",
-      "logo": "https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "NickJrClub.us@BR",
-      "name": "Nick Jr. Club (United States) BR (720p)",
-      "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "Nickelodeon.br@SD",
       "name": "Nickelodeon (Brazil) (480p)",
       "logo": "https://i.imgur.com/E84jnP8.png",
@@ -1100,39 +825,6 @@
       "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "NickelodeonClassico.us@BR",
-      "name": "Nickelodeon Classico (720p)",
-      "logo": "https://images.pluto.tv/channels/5f12151794c1800007a8ae63/colorLogoPNG_1750157164414.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "NickelodeonTeen.us@BR",
-      "name": "Nickelodeon Teen (720p)",
-      "logo": "https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "NickelodeonToons.us@BR",
-      "name": "Nickelodeon Toons (720p)",
-      "logo": "https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -1169,17 +861,6 @@
       "format": "hls"
     },
     {
-      "id": "Numbers.us@BR",
-      "name": "Numbers",
-      "logo": "https://images.pluto.tv/channels/67f960c5441853fe50e7afc1/colorLogoPNG_1747430170532.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "ODiaTV.br@SD",
       "name": "O Dia TV (450p)",
       "logo": "https://i.imgur.com/1LUbAVP.png",
@@ -1188,50 +869,6 @@
       "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "OEncantadordeCaes.us@Brazil",
-      "name": "O Encantador de Caes",
-      "logo": "https://i.imgur.com/sQn6vvh.png",
-      "category": "Education",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-61099df8cee03b00074b2ecf.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "OReinoInfantil.us@Brazil",
-      "name": "O Reino Infantil",
-      "logo": "https://i.imgur.com/qoVxc13.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "OggyeasBaratasTontas.us@BR",
-      "name": "Oggy e as Baratas Tontas",
-      "logo": "https://images.pluto.tv/channels/63221bafdc6e110007b50270/colorLogoPNG.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "OnePiece.us@BR",
-      "name": "One Piece BR",
-      "logo": "https://i.imgur.com/XsvbAWR.png",
-      "category": "Animation",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -1268,545 +905,6 @@
       "format": "hls"
     },
     {
-      "id": "PlutoTVAliens.us@BR",
-      "name": "Pluto TV Aliens",
-      "logo": "https://images.pluto.tv/channels/6806d65e84f24b70109485fa/colorLogoPNG_1746817107468.png",
-      "category": "Documentary;Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVAnimais.us@BR",
-      "name": "Pluto TV Animais",
-      "logo": "https://images.pluto.tv/channels/6474aa984cfc2c0008883a92/colorLogoPNG.png",
-      "category": "Documentary",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVAnimeAcao.us@BR",
-      "name": "Pluto TV Anime Acao",
-      "logo": "https://images.pluto.tv/channels/604b79c558393100078faeef/colorLogoPNG.png",
-      "category": "Animation",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-604b79c558393100078faeef.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVAnime.us@BR",
-      "name": "Pluto TV Anime BR",
-      "logo": "https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png",
-      "category": "Animation",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVBangBang.us@BR",
-      "name": "Pluto TV Bang Bang",
-      "logo": "https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/colorLogoPNG.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVCanalUOL.us@BR",
-      "name": "Pluto TV Canal UOL (720p)",
-      "logo": "https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoPNG.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVCineClassicos.us@BR",
-      "name": "Pluto TV Cine Classicos",
-      "logo": "https://images.pluto.tv/channels/5fa1612a669ba0000702017b/colorLogoPNG_1733440556804.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVCineComedia.us@BR",
-      "name": "Pluto TV Cine Comedia (United States) BR",
-      "logo": "https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVCineComediaRomantica.us@BR",
-      "name": "Pluto TV Cine Comedia Romantica",
-      "logo": "https://images.pluto.tv/channels/62545ed3dab4380007582f7c/colorLogoPNG.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVCineCrime.us@BR",
-      "name": "Pluto TV Cine Crime",
-      "logo": "https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVCineDrama.us@BR",
-      "name": "Pluto TV Cine Drama",
-      "logo": "https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVCineFamilia.us@BR",
-      "name": "Pluto TV Cine Familia",
-      "logo": "https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1732045254120.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVCineInspiracao.us@BR",
-      "name": "Pluto TV Cine Inspiracao",
-      "logo": "https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoPNG_1748874366972.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVCineRomance.us@BR",
-      "name": "Pluto TV Cine Romance",
-      "logo": "https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVCineSucessos.us@BR",
-      "name": "Pluto TV Cine Sucessos",
-      "logo": "https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoPNG.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVCozinha.us@BR",
-      "name": "Pluto TV Cozinha",
-      "logo": "https://images.pluto.tv/channels/5f1ef23020a5ac0007e5e8ea/colorLogoPNG.png",
-      "category": "Lifestyle",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVDesenhosClassicos.us@BR",
-      "name": "Pluto TV Desenhos Classicos",
-      "logo": "https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png",
-      "category": "Classic",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVEsportes.us@BR",
-      "name": "Pluto TV Esportes",
-      "logo": "https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg",
-      "category": "Sports",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVFiccaoCientifica.us@BR",
-      "name": "Pluto TV Ficcao Cientifica",
-      "logo": "https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/colorLogoPNG.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVFilmesAcao.us@BR",
-      "name": "Pluto TV Filmes Acao",
-      "logo": "https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/colorLogoPNG.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVFilmesAventura.us@BR",
-      "name": "Pluto TV Filmes Aventura",
-      "logo": "https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVFilmesdeLuta.us@BR",
-      "name": "Pluto TV Filmes de Luta",
-      "logo": "https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/colorLogoPNG_1746817781806.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVFilmesNacionais.us@BR",
-      "name": "Pluto TV Filmes Nacionais",
-      "logo": "https://images.pluto.tv/channels/5f5a545d0dbf7f0007c09408/colorLogoPNG_1732044719987.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVHistoria.us@BR",
-      "name": "Pluto TV Historia (United States)",
-      "logo": "https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoPNG_1754405659295.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVInvestigacao.us@BR",
-      "name": "Pluto TV Investigacao",
-      "logo": "https://i.imgur.com/JlQq0YJ.png",
-      "category": "Documentary",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVJunior.us@BR",
-      "name": "Pluto TV Junior",
-      "logo": "https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVKFOOD.us@BR",
-      "name": "Pluto TV KFOOD",
-      "logo": "https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png",
-      "category": "Cooking;Lifestyle",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVKids.us@BR",
-      "name": "Pluto TV Kids",
-      "logo": "https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVKidsClub.us@BR",
-      "name": "Pluto TV Kids Club",
-      "logo": "https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVMisterios.us@BR",
-      "name": "Pluto TV Misterios",
-      "logo": "https://images.pluto.tv/channels/5fac52f142044f00078e2a51/colorLogoPNG.png",
-      "category": "Education",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVNatureza.us@BR",
-      "name": "Pluto TV Natureza",
-      "logo": "https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoPNG.png",
-      "category": "Education",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVNegocioFechado.us@BR",
-      "name": "Pluto TV Negocio Fechado",
-      "logo": "https://images.pluto.tv/channels/64ad7394798def00087b2bfe/colorLogoPNG.png",
-      "category": "Documentary",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVNetmovies.us@BR",
-      "name": "Pluto TV Netmovies",
-      "logo": "https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVNovelas.us@BR",
-      "name": "Pluto TV Novelas BR",
-      "logo": "https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVPaisagensporStingray.us@BR",
-      "name": "Pluto TV Paisagens por Stingray (720p)",
-      "logo": "https://images.pluto.tv/channels/604a8dedbca75b0007b1c753/colorLogoPNG.png",
-      "category": "Education",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVPolicial.us@BR",
-      "name": "Pluto TV Policial",
-      "logo": "https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png",
-      "category": "Documentary",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVRecordNews.us@BR",
-      "name": "Pluto TV Record News (720p)",
-      "logo": "https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVRetro.us@BR",
-      "name": "Pluto TV Retro",
-      "logo": "https://i.imgur.com/wztO3GM.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVSeriesAcao.us@BR",
-      "name": "Pluto TV Series Acao",
-      "logo": "https://images.pluto.tv/channels/6474ab1da51cb80008bfb5f4/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVSeriesComedia.us@BR",
-      "name": "Pluto TV Series Comedia",
-      "logo": "https://images.pluto.tv/channels/655e5bc94261ca000810cb17/colorLogoPNG.png",
-      "category": "Comedy;Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVSeriesCriminais.us@BR",
-      "name": "Pluto TV Series Criminais",
-      "logo": "https://images.pluto.tv/channels/6474ab5cdc7a760008745008/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVSeriesDrama.us@BR",
-      "name": "Pluto TV Series Drama",
-      "logo": "https://images.pluto.tv/channels/65f060d84e01740008d7421f/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVSeriesNovelescas.us@BR",
-      "name": "Pluto TV Series Novelescas",
-      "logo": "https://images.pluto.tv/channels/691627e4a29a6123e400b3e0/colorLogoPNG_1764878235665.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVSeriesSciFi.us@BR",
-      "name": "Pluto TV Series Sci-Fi",
-      "logo": "https://images.pluto.tv/channels/63d2ba2f60bc8f0008981a0e/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVShowsporStingray.us@BR",
-      "name": "Pluto TV Shows por Stingray (720p)",
-      "logo": "https://images.pluto.tv/channels/604b91e0692f770007d9f33f/colorLogoPNG.png",
-      "category": "Music",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVTerrorTrash.us@BR",
-      "name": "Pluto TV Terror Trash",
-      "logo": "https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVTurbo.us@BR",
-      "name": "Pluto TV Turbo",
-      "logo": "https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoPNG.png",
-      "category": "Auto;Documentary",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVViagens.us@BR",
-      "name": "Pluto TV Viagens",
-      "logo": "https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoPNG_1769016717502.png",
-      "category": "Lifestyle",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "PlutoTVVidaReal.us@BR",
-      "name": "Pluto TV Vida Real",
-      "logo": "https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoPNG_1732044921019.png",
-      "category": "Education",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "PrimerTV.br@SD",
       "name": "Primer TV (1080p)",
       "logo": "https://i.imgur.com/PMptSP3.png",
@@ -1815,17 +913,6 @@
       "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "ProntosocorroHistoriasDeEmergencia.us@Brazil",
-      "name": "Pronto-socorro: Historias De Emergencia",
-      "logo": "https://i.imgur.com/0PkyJ3U.png",
-      "category": "Education",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -2082,17 +1169,6 @@
       "format": "hls"
     },
     {
-      "id": "SmithsonianChannelPlutoTV.us@BR",
-      "name": "Smithsonian Channel Pluto TV",
-      "logo": "https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png",
-      "category": "Documentary",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "SonyChannel.br@SD",
       "name": "Sony Channel (Brazil) (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
@@ -2110,61 +1186,6 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "SouthParkColecaoCartman.us@BR",
-      "name": "South Park: Colecao Cartman",
-      "logo": "https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoPNG.png",
-      "category": "Animation;Comedy",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "SouthParkColecaoKenny.us@BR",
-      "name": "South Park: Colecao Kenny",
-      "logo": "https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoPNG.png",
-      "category": "Animation;Comedy",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "SouthParkColecaoKyle.us@BR",
-      "name": "South Park: Colecao Kyle",
-      "logo": "https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoPNG.png",
-      "category": "Animation;Comedy",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "SouthParkColecaoStan.us@BR",
-      "name": "South Park: Colecao Stan",
-      "logo": "https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoPNG.png",
-      "category": "Animation;Comedy",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "StarTrek.us@BR",
-      "name": "Star Trek",
-      "logo": "https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -2192,17 +1213,6 @@
       "format": "hls"
     },
     {
-      "id": "TastemadeBrasil.us@Brazil",
-      "name": "Tastemade Brasil (720p)",
-      "logo": "https://i.imgur.com/FPy4zF4.png",
-      "category": "Cooking",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "TCM10HD.br@SD",
       "name": "TCM 10 HD (1080p)",
       "logo": "https://i.imgur.com/aMuMVvB.png",
@@ -2223,6 +1233,17 @@
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
+    },
+    {
+      "id": "TelecineAction.br@SD",
+      "name": "Telecine Action (1080p)",
+      "logo": "https://i.imgur.com/BHYWG0h.png",
+      "category": "Movies",
+      "source": "iptv-org",
+      "url": "http://46.151.196.223:14326",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "mpegts"
     },
     {
       "id": "TelecineCult.br@SD",
@@ -2269,17 +1290,6 @@
       "format": "hls"
     },
     {
-      "id": "ThePetCollective.us@Brazil",
-      "name": "The Pet Collective Brazil (720p)",
-      "logo": "https://i.imgur.com/yH7n2dF.png",
-      "category": "Family",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "TimesBrasil.br@SD",
       "name": "Times Brasil (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
@@ -2313,17 +1323,6 @@
       "format": "hls"
     },
     {
-      "id": "Tokusato.us@Brazil",
-      "name": "Tokusato",
-      "logo": "https://i.imgur.com/tWpjXtl.png",
-      "category": "Animation",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "TooncastBrasil.br@SD",
       "name": "Tooncast Brasil",
       "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
@@ -2352,17 +1351,6 @@
       "category": "Music",
       "source": "iptv-org",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "TurmadaMonica.us@Brazil",
-      "name": "Turma da Monica (720p)",
-      "logo": "https://i.imgur.com/nrvPPrW.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -2434,6 +1422,17 @@
       "format": "hls"
     },
     {
+      "id": "TVBrasilOeste.br@SD",
+      "name": "TV Brasil Oeste (720p)",
+      "logo": "https://i.imgur.com/noqGfuy.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TVBRICSPortuguese.br@SD",
       "name": "TV BRICS Portuguese (1080p)",
       "logo": "https://i.imgur.com/vLpm8tN.png",
@@ -2453,6 +1452,17 @@
       "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVCamara.br@SD",
+      "name": "TV Camara (Brazil) (1080p)",
+      "logo": "https://i.imgur.com/Sdou1Ab.png",
+      "category": "Legislative",
+      "source": "iptv-org",
+      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -2830,6 +1840,17 @@
       "format": "hls"
     },
     {
+      "id": "TVZoom.br@SD",
+      "name": "TV Zoom (720p)",
+      "logo": "https://i.imgur.com/jCGrjf5.png",
+      "category": "Entertainment;News",
+      "source": "iptv-org",
+      "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "TVPlusPet.br@SD",
       "name": "TV+Pet",
       "logo": "https://www.tvmaispet.com.br/images/tvpet-logo.png",
@@ -2847,6 +1868,28 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVEBahia.br@SD",
+      "name": "TVE Bahia (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVERS.br@SD",
+      "name": "TVE RS (1080p)",
+      "logo": "https://i.imgur.com/MQ6lJpS.png",
+      "category": "Culture;Education",
+      "source": "iptv-org",
+      "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"

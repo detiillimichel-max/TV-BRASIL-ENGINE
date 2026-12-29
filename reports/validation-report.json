@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T15:16:21.897615+00:00",
+  "updated_at": "2026-12-29T14:20:26.931329+00:00",
   "total_tested": 357,
-  "total_media_detected": 268,
+  "total_media_detected": 181,
   "results": {
-    "media_detected": 268,
-    "unavailable": 63,
-    "blocked": 23,
+    "media_detected": 181,
+    "unavailable": 59,
+    "blocked": 114,
     "unknown": 3
   },
   "channels": [
@@ -38,9 +38,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "http://79.127.238.228:14551",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "mpegts"
+      "validation": "unavailable",
+      "http_status": null,
+      "format": null
     },
     {
       "id": "AdessoTV.br@SD",
@@ -852,9 +852,9 @@
       "category": "Comedy",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "FalaLitoral.br@SD",
@@ -885,9 +885,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "FishTV.br@SD",
@@ -1050,9 +1050,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "ISTV.br@SD",
@@ -1083,9 +1083,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "JornadanasEstrelasDeepSpaceNine.us@BR",
@@ -1094,9 +1094,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "JornadanasEstrelasVoyager.us@BR",
@@ -1105,9 +1105,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "JovemPanNews.br@SD",
@@ -1127,9 +1127,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "KpopTVPlay.br@SD",
@@ -1204,9 +1204,9 @@
       "category": "Classic",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MasterChef.us@Brazil",
@@ -1215,9 +1215,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MBCBrasilTV.br@SD",
@@ -1281,9 +1281,9 @@
       "category": "Music",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVCatfish.us@BR",
@@ -1292,9 +1292,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVClassic.us@BR",
@@ -1303,9 +1303,9 @@
       "category": "Music",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVComoEx.us@BR",
@@ -1314,9 +1314,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVDating.us@BR",
@@ -1325,9 +1325,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVDrag.us@BR",
@@ -1336,9 +1336,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVJovenseMaes.us@BR",
@@ -1347,9 +1347,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVPlutoTV.us@BR",
@@ -1358,9 +1358,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVReality.us@BR",
@@ -1369,9 +1369,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVRocks.us@BR",
@@ -1380,9 +1380,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVShore.us@BR",
@@ -1391,9 +1391,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MyTimeMovieNetwork.br@SD",
@@ -1413,9 +1413,9 @@
       "category": "Animation",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "NatureTime.ca@BR",
@@ -1424,9 +1424,9 @@
       "category": "Documentary",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "NCIS.us@BR",
@@ -1435,9 +1435,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "NickJrClub.us@BR",
@@ -1446,9 +1446,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "Nickelodeon.br@SD",
@@ -1468,9 +1468,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "NickelodeonTeen.us@BR",
@@ -1479,9 +1479,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "NickelodeonToons.us@BR",
@@ -1490,9 +1490,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "NickOnlineBobEsponja.br@HD",
@@ -1556,9 +1556,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "ODiaTV.br@SD",
@@ -1578,9 +1578,9 @@
       "category": "Education",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-61099df8cee03b00074b2ecf.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "OReinoInfantil.us@Brazil",
@@ -1589,9 +1589,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "OggyeasBaratasTontas.us@BR",
@@ -1600,9 +1600,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "OnePiece.us@BR",
@@ -1611,9 +1611,9 @@
       "category": "Animation",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PetloversTV.br@SD",
@@ -1666,9 +1666,9 @@
       "category": "Documentary;Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVAnimais.us@BR",
@@ -1677,9 +1677,9 @@
       "category": "Documentary",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVAnimeAcao.us@BR",
@@ -1688,9 +1688,9 @@
       "category": "Animation",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-604b79c558393100078faeef.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVAnime.us@BR",
@@ -1699,9 +1699,9 @@
       "category": "Animation",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVBangBang.us@BR",
@@ -1710,9 +1710,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVCanalUOL.us@BR",
@@ -1721,9 +1721,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVCineClassicos.us@BR",
@@ -1732,9 +1732,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVCineComedia.us@BR",
@@ -1743,9 +1743,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVCineComediaRomantica.us@BR",
@@ -1754,9 +1754,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVCineCrime.us@BR",
@@ -1765,9 +1765,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVCineDrama.us@BR",
@@ -1776,9 +1776,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVCineFamilia.us@BR",
@@ -1787,9 +1787,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVCineInspiracao.us@BR",
@@ -1798,9 +1798,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVCineRomance.us@BR",
@@ -1809,9 +1809,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVCineSucessos.us@BR",
@@ -1820,9 +1820,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVCozinha.us@BR",
@@ -1831,9 +1831,9 @@
       "category": "Lifestyle",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVDesenhosClassicos.us@BR",
@@ -1842,9 +1842,9 @@
       "category": "Classic",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVEsportes.us@BR",
@@ -1853,9 +1853,9 @@
       "category": "Sports",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVFiccaoCientifica.us@BR",
@@ -1864,9 +1864,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVFilmesAcao.us@BR",
@@ -1875,9 +1875,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVFilmesAventura.us@BR",
@@ -1886,9 +1886,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVFilmesdeLuta.us@BR",
@@ -1897,9 +1897,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVFilmesNacionais.us@BR",
@@ -1908,9 +1908,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVHistoria.us@BR",
@@ -1919,9 +1919,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVInvestigacao.us@BR",
@@ -1930,9 +1930,9 @@
       "category": "Documentary",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVJunior.us@BR",
@@ -1941,9 +1941,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVKFOOD.us@BR",
@@ -1952,9 +1952,9 @@
       "category": "Cooking;Lifestyle",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVKids.us@BR",
@@ -1963,9 +1963,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVKidsClub.us@BR",
@@ -1974,9 +1974,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVMisterios.us@BR",
@@ -1985,9 +1985,9 @@
       "category": "Education",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVNatureza.us@BR",
@@ -1996,9 +1996,9 @@
       "category": "Education",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVNegocioFechado.us@BR",
@@ -2007,9 +2007,9 @@
       "category": "Documentary",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVNetmovies.us@BR",
@@ -2018,9 +2018,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVNovelas.us@BR",
@@ -2029,9 +2029,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVPaisagensporStingray.us@BR",
@@ -2040,9 +2040,9 @@
       "category": "Education",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVPolicial.us@BR",
@@ -2051,9 +2051,9 @@
       "category": "Documentary",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVRecordNews.us@BR",
@@ -2062,9 +2062,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVRetro.us@BR",
@@ -2073,9 +2073,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVSeriesAcao.us@BR",
@@ -2084,9 +2084,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVSeriesComedia.us@BR",
@@ -2095,9 +2095,9 @@
       "category": "Comedy;Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVSeriesCriminais.us@BR",
@@ -2106,9 +2106,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVSeriesDrama.us@BR",
@@ -2117,9 +2117,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVSeriesNovelescas.us@BR",
@@ -2128,9 +2128,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVSeriesSciFi.us@BR",
@@ -2139,9 +2139,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVShowsporStingray.us@BR",
@@ -2150,9 +2150,9 @@
       "category": "Music",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVTerrorTrash.us@BR",
@@ -2161,9 +2161,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVTurbo.us@BR",
@@ -2172,9 +2172,9 @@
       "category": "Auto;Documentary",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVViagens.us@BR",
@@ -2183,9 +2183,9 @@
       "category": "Lifestyle",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PlutoTVVidaReal.us@BR",
@@ -2194,9 +2194,9 @@
       "category": "Education",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "PrimerTV.br@SD",
@@ -2216,9 +2216,9 @@
       "category": "Education",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "RBATV.br@SD",
@@ -2634,9 +2634,9 @@
       "category": "Documentary",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "SonyChannel.br@SD",
@@ -2678,9 +2678,9 @@
       "category": "Animation;Comedy",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "SouthParkColecaoKenny.us@BR",
@@ -2689,9 +2689,9 @@
       "category": "Animation;Comedy",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "SouthParkColecaoKyle.us@BR",
@@ -2700,9 +2700,9 @@
       "category": "Animation;Comedy",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "SouthParkColecaoStan.us@BR",
@@ -2711,9 +2711,9 @@
       "category": "Animation;Comedy",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "SporTV2.br@SD",
@@ -2744,9 +2744,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "StudioUniversalLatinAmerica.us@Brazil",
@@ -2777,9 +2777,9 @@
       "category": "Cooking",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "TCM10HD.br@SD",
@@ -2810,9 +2810,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "http://46.151.196.223:14326",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "mpegts"
     },
     {
       "id": "TelecineCult.br@SD",
@@ -2876,9 +2876,9 @@
       "category": "Family",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "TikTokRadioBrasil.br@HD",
@@ -2931,9 +2931,9 @@
       "category": "Animation",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "TooncastBrasil.br@SD",
@@ -2975,9 +2975,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "TV3Curitiba.br@SD",
@@ -3118,9 +3118,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -3151,9 +3151,9 @@
       "category": "Legislative",
       "source": "iptv-org",
       "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVCamaraSalvador.br@SD",
@@ -3701,9 +3701,9 @@
       "category": "Entertainment;News",
       "source": "iptv-org",
       "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVPlusPet.br@SD",
@@ -3734,9 +3734,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVERS.br@SD",
@@ -3745,9 +3745,9 @@
       "category": "Culture;Education",
       "source": "iptv-org",
       "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVideoNews.br@SD",

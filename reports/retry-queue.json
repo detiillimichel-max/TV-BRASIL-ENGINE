@@ -1,27 +1,7 @@
 {
-  "updated_at": "2026-12-28T15:16:51.092411+00:00",
-  "total_retry_candidates": 96,
+  "updated_at": "2026-12-29T14:20:53.034966+00:00",
+  "total_retry_candidates": 186,
   "items": [
-    {
-      "id": "1001Noites.br@SD",
-      "name": "1001 Noites (480p)",
-      "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Shop",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
-    },
-    {
-      "id": "BoasNovas.br@SD",
-      "name": "Boas Novas (1080p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "hls",
-      "category": "Undefined",
-      "retry_stage": "hls",
-      "retry_reason": "not_found"
-    },
     {
       "id": "CinturaoVerde.br@SD",
       "name": "Cinturao Verde",
@@ -33,14 +13,34 @@
       "retry_reason": "invalid_playlist"
     },
     {
-      "id": "DiscoveryKidsLatinAmerica.us@Brazil",
-      "name": "Discovery Kids Latin America Brazil (720p)",
-      "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8",
+      "id": "CSIMiami.us@BR",
+      "name": "CSI: Miami BR",
+      "url": "https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8",
       "source": "iptv-org",
       "format": "hls",
-      "category": "Kids",
+      "category": "Series",
       "retry_stage": "hls",
-      "retry_reason": "invalid_playlist"
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "DetetivesMedicos.us@BR",
+      "name": "Detetives Medicos",
+      "url": "https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "Documentary",
+      "retry_stage": "hls",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "DiffrentStrokesArnold.us@Brazil",
+      "name": "Diff'rent Strokes Arnold",
+      "url": "https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "Series",
+      "retry_stage": "hls",
+      "retry_reason": "blocked"
     },
     {
       "id": "MBCBrasilTV.br@SD",
@@ -53,12 +53,22 @@
       "retry_reason": "invalid_playlist"
     },
     {
-      "id": "TCM10HD.br@SD",
-      "name": "TCM 10 HD (1080p)",
-      "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
+      "id": "MTVAreyoutheOne.us@BR",
+      "name": "MTV Are you the One?",
+      "url": "https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8",
       "source": "iptv-org",
       "format": "hls",
-      "category": "News",
+      "category": "Series",
+      "retry_stage": "hls",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "TVAldeia.br@SD",
+      "name": "TV Aldeia (720p)",
+      "url": "https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "General",
       "retry_stage": "hls",
       "retry_reason": "not_found"
     },
@@ -71,6 +81,36 @@
       "category": "Undefined",
       "retry_stage": "hls",
       "retry_reason": "playlist_without_segments"
+    },
+    {
+      "id": "TVBrasilOeste.br@SD",
+      "name": "TV Brasil Oeste (720p)",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "General",
+      "retry_stage": "hls",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "TVLatinaSat.br@HD",
+      "name": "TVLatinaSat (720p)",
+      "url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8",
+      "source": "iptv-org",
+      "format": "hls",
+      "category": "General",
+      "retry_stage": "hls",
+      "retry_reason": "not_found"
+    },
+    {
+      "id": "AELatinAmerica.us@Brazil",
+      "name": "A&E Latin America Brazil (720p)",
+      "url": "http://79.127.238.228:14551",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "unavailable"
     },
     {
       "id": "AgroBrasilTV.br@SD",
@@ -293,6 +333,26 @@
       "retry_reason": "unavailable"
     },
     {
+      "id": "FailArmy.us@Brazil",
+      "name": "FailArmy Brazil",
+      "url": "https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Comedy",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "FilmesSuspense.us@BR",
+      "name": "Filmes Suspense",
+      "url": "https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
       "id": "ForaTedioTV.br@SD",
       "name": "Fora Tedio TV (720p)",
       "url": "https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8",
@@ -363,6 +423,76 @@
       "retry_reason": "unavailable"
     },
     {
+      "id": "iCarly.us@BR",
+      "name": "iCarly",
+      "url": "https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "JornadanasEstrelasANovaGeracao.us@BR",
+      "name": "Jornada nas Estrelas: A Nova Geracao",
+      "url": "https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "JornadanasEstrelasDeepSpaceNine.us@BR",
+      "name": "Jornada nas Estrelas: Deep Space Nine",
+      "url": "https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "JornadanasEstrelasVoyager.us@BR",
+      "name": "Jornada nas Estrelas: Voyager",
+      "url": "https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "KenanKel.us@BR",
+      "name": "Kenan & Kel BR",
+      "url": "https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "MacGyver.us@BR",
+      "name": "MacGyver",
+      "url": "https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Classic",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "MasterChef.us@Brazil",
+      "name": "MasterChef",
+      "url": "https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
       "id": "MCMPop.fr@SD",
       "name": "MCM Pop",
       "url": "http://176.65.153.78:8201/play/a070/index.m3u8",
@@ -393,6 +523,186 @@
       "retry_reason": "blocked"
     },
     {
+      "id": "MTVBiggestPop.us@BR",
+      "name": "MTV Biggest Pop BR (1080p)",
+      "url": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Music",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "MTVCatfish.us@BR",
+      "name": "MTV Catfish BR (720p)",
+      "url": "https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "MTVClassic.us@BR",
+      "name": "MTV Classic BR (720p)",
+      "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Music",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "MTVComoEx.us@BR",
+      "name": "MTV Com o Ex",
+      "url": "https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "MTVDating.us@BR",
+      "name": "MTV Dating",
+      "url": "https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "MTVDrag.us@BR",
+      "name": "MTV Drag",
+      "url": "https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "MTVJovenseMaes.us@BR",
+      "name": "MTV Jovens e Maes (720p)",
+      "url": "https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "MTVPlutoTV.us@BR",
+      "name": "MTV Pluto TV BR",
+      "url": "https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "MTVReality.us@BR",
+      "name": "MTV Reality (720p)",
+      "url": "https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "MTVRocks.us@BR",
+      "name": "MTV Rocks",
+      "url": "https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "MTVShore.us@BR",
+      "name": "MTV Shore",
+      "url": "https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "Naruto.us@Brazil",
+      "name": "Naruto Brazil",
+      "url": "https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Animation",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "NatureTime.ca@BR",
+      "name": "NatureTime BR (720p)",
+      "url": "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Documentary",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "NCIS.us@BR",
+      "name": "NCIS",
+      "url": "https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "NickJrClub.us@BR",
+      "name": "Nick Jr. Club (United States) BR (720p)",
+      "url": "https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Kids",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "NickelodeonClassico.us@BR",
+      "name": "Nickelodeon Classico (720p)",
+      "url": "https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Kids",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "NickelodeonTeen.us@BR",
+      "name": "Nickelodeon Teen (720p)",
+      "url": "https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Kids",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "NickelodeonToons.us@BR",
+      "name": "Nickelodeon Toons (720p)",
+      "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Kids",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
       "id": "NickOnlineBobEsponja.br@HD",
       "name": "NickOnline Bob Esponja (720p) [Not 24/7]",
       "url": "https://bob.x1co.com.br/hls/stream.m3u8",
@@ -413,6 +723,56 @@
       "retry_reason": "unknown"
     },
     {
+      "id": "Numbers.us@BR",
+      "name": "Numbers",
+      "url": "https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "OEncantadordeCaes.us@Brazil",
+      "name": "O Encantador de Caes",
+      "url": "https://jmp2.uk/plu-61099df8cee03b00074b2ecf.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Education",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "OReinoInfantil.us@Brazil",
+      "name": "O Reino Infantil",
+      "url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Kids",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "OggyeasBaratasTontas.us@BR",
+      "name": "Oggy e as Baratas Tontas",
+      "url": "https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Kids",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "OnePiece.us@BR",
+      "name": "One Piece BR",
+      "url": "https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Animation",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
       "id": "PlayTV.br@SD",
       "name": "Play TV (Brazil) (720p)",
       "url": "http://45.177.114.115/PLAY_TV/index.m3u8",
@@ -421,6 +781,506 @@
       "category": "Undefined",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
+    },
+    {
+      "id": "PlutoTVAliens.us@BR",
+      "name": "Pluto TV Aliens",
+      "url": "https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Documentary;Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVAnimais.us@BR",
+      "name": "Pluto TV Animais",
+      "url": "https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Documentary",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVAnimeAcao.us@BR",
+      "name": "Pluto TV Anime Acao",
+      "url": "https://jmp2.uk/plu-604b79c558393100078faeef.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Animation",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVAnime.us@BR",
+      "name": "Pluto TV Anime BR",
+      "url": "https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Animation",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVBangBang.us@BR",
+      "name": "Pluto TV Bang Bang",
+      "url": "https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVCanalUOL.us@BR",
+      "name": "Pluto TV Canal UOL (720p)",
+      "url": "https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVCineClassicos.us@BR",
+      "name": "Pluto TV Cine Classicos",
+      "url": "https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVCineComedia.us@BR",
+      "name": "Pluto TV Cine Comedia (United States) BR",
+      "url": "https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVCineComediaRomantica.us@BR",
+      "name": "Pluto TV Cine Comedia Romantica",
+      "url": "https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVCineCrime.us@BR",
+      "name": "Pluto TV Cine Crime",
+      "url": "https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVCineDrama.us@BR",
+      "name": "Pluto TV Cine Drama",
+      "url": "https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVCineFamilia.us@BR",
+      "name": "Pluto TV Cine Familia",
+      "url": "https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVCineInspiracao.us@BR",
+      "name": "Pluto TV Cine Inspiracao",
+      "url": "https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVCineRomance.us@BR",
+      "name": "Pluto TV Cine Romance",
+      "url": "https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVCineSucessos.us@BR",
+      "name": "Pluto TV Cine Sucessos",
+      "url": "https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVCozinha.us@BR",
+      "name": "Pluto TV Cozinha",
+      "url": "https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Lifestyle",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVDesenhosClassicos.us@BR",
+      "name": "Pluto TV Desenhos Classicos",
+      "url": "https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Classic",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVEsportes.us@BR",
+      "name": "Pluto TV Esportes",
+      "url": "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Sports",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVFiccaoCientifica.us@BR",
+      "name": "Pluto TV Ficcao Cientifica",
+      "url": "https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVFilmesAcao.us@BR",
+      "name": "Pluto TV Filmes Acao",
+      "url": "https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVFilmesAventura.us@BR",
+      "name": "Pluto TV Filmes Aventura",
+      "url": "https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVFilmesdeLuta.us@BR",
+      "name": "Pluto TV Filmes de Luta",
+      "url": "https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVFilmesNacionais.us@BR",
+      "name": "Pluto TV Filmes Nacionais",
+      "url": "https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVHistoria.us@BR",
+      "name": "Pluto TV Historia (United States)",
+      "url": "https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Undefined",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVInvestigacao.us@BR",
+      "name": "Pluto TV Investigacao",
+      "url": "https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Documentary",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVJunior.us@BR",
+      "name": "Pluto TV Junior",
+      "url": "https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Kids",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVKFOOD.us@BR",
+      "name": "Pluto TV KFOOD",
+      "url": "https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Cooking;Lifestyle",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVKids.us@BR",
+      "name": "Pluto TV Kids",
+      "url": "https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Kids",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVKidsClub.us@BR",
+      "name": "Pluto TV Kids Club",
+      "url": "https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Kids",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVMisterios.us@BR",
+      "name": "Pluto TV Misterios",
+      "url": "https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Education",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVNatureza.us@BR",
+      "name": "Pluto TV Natureza",
+      "url": "https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Education",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVNegocioFechado.us@BR",
+      "name": "Pluto TV Negocio Fechado",
+      "url": "https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Documentary",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVNetmovies.us@BR",
+      "name": "Pluto TV Netmovies",
+      "url": "https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVNovelas.us@BR",
+      "name": "Pluto TV Novelas BR",
+      "url": "https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVPaisagensporStingray.us@BR",
+      "name": "Pluto TV Paisagens por Stingray (720p)",
+      "url": "https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Education",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVPolicial.us@BR",
+      "name": "Pluto TV Policial",
+      "url": "https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Documentary",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVRecordNews.us@BR",
+      "name": "Pluto TV Record News (720p)",
+      "url": "https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "News",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVRetro.us@BR",
+      "name": "Pluto TV Retro",
+      "url": "https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Entertainment",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVSeriesAcao.us@BR",
+      "name": "Pluto TV Series Acao",
+      "url": "https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVSeriesComedia.us@BR",
+      "name": "Pluto TV Series Comedia",
+      "url": "https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Comedy;Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVSeriesCriminais.us@BR",
+      "name": "Pluto TV Series Criminais",
+      "url": "https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVSeriesDrama.us@BR",
+      "name": "Pluto TV Series Drama",
+      "url": "https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVSeriesNovelescas.us@BR",
+      "name": "Pluto TV Series Novelescas",
+      "url": "https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVSeriesSciFi.us@BR",
+      "name": "Pluto TV Series Sci-Fi",
+      "url": "https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Series",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVShowsporStingray.us@BR",
+      "name": "Pluto TV Shows por Stingray (720p)",
+      "url": "https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Music",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVTerrorTrash.us@BR",
+      "name": "Pluto TV Terror Trash",
+      "url": "https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Movies",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVTurbo.us@BR",
+      "name": "Pluto TV Turbo",
+      "url": "https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Auto;Documentary",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVViagens.us@BR",
+      "name": "Pluto TV Viagens",
+      "url": "https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Lifestyle",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "PlutoTVVidaReal.us@BR",
+      "name": "Pluto TV Vida Real",
+      "url": "https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Education",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "ProntosocorroHistoriasDeEmergencia.us@Brazil",
+      "name": "Pronto-socorro: Historias De Emergencia",
+      "url": "https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Education",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
     },
     {
       "id": "RCTVBrasil.br@SD",
@@ -563,6 +1423,16 @@
       "retry_reason": "unavailable"
     },
     {
+      "id": "SmithsonianChannelPlutoTV.us@BR",
+      "name": "Smithsonian Channel Pluto TV",
+      "url": "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Documentary",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
       "id": "SonyMovies.br@SD",
       "name": "Sony Movies (Brazil) (720p)",
       "url": "http://45.177.114.115/SONY_MOVIES/index.m3u8",
@@ -571,6 +1441,46 @@
       "category": "Movies",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
+    },
+    {
+      "id": "SouthParkColecaoCartman.us@BR",
+      "name": "South Park: Colecao Cartman",
+      "url": "https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Animation;Comedy",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "SouthParkColecaoKenny.us@BR",
+      "name": "South Park: Colecao Kenny",
+      "url": "https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Animation;Comedy",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "SouthParkColecaoKyle.us@BR",
+      "name": "South Park: Colecao Kyle",
+      "url": "https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Animation;Comedy",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "SouthParkColecaoStan.us@BR",
+      "name": "South Park: Colecao Stan",
+      "url": "https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Animation;Comedy",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
     },
     {
       "id": "SporTV2.br@SD",
@@ -593,14 +1503,24 @@
       "retry_reason": "blocked"
     },
     {
-      "id": "TelecineAction.br@SD",
-      "name": "Telecine Action (1080p)",
-      "url": "http://46.151.196.223:14326",
+      "id": "StarTrek.us@BR",
+      "name": "Star Trek",
+      "url": "https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8",
       "source": "iptv-org",
       "format": "",
-      "category": "Movies",
+      "category": "Series",
       "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "TastemadeBrasil.us@Brazil",
+      "name": "Tastemade Brasil (720p)",
+      "url": "https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Cooking",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
     },
     {
       "id": "TerraViva.br@SD",
@@ -613,6 +1533,16 @@
       "retry_reason": "unavailable"
     },
     {
+      "id": "ThePetCollective.us@Brazil",
+      "name": "The Pet Collective Brazil (720p)",
+      "url": "https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Family",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
       "id": "TikTokRadioBrasil.br@HD",
       "name": "TikTok Radio Brasil (1080p)",
       "url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529",
@@ -621,6 +1551,26 @@
       "category": "Music",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
+    },
+    {
+      "id": "Tokusato.us@Brazil",
+      "name": "Tokusato",
+      "url": "https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Animation",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
+    },
+    {
+      "id": "TurmadaMonica.us@Brazil",
+      "name": "Turma da Monica (720p)",
+      "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8",
+      "source": "iptv-org",
+      "format": "",
+      "category": "Kids",
+      "retry_stage": "stream_probe",
+      "retry_reason": "blocked"
     },
     {
       "id": "TV3Curitiba.br@SD",
@@ -679,26 +1629,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVBrasilOeste.br@SD",
-      "name": "TV Brasil Oeste (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "General",
-      "retry_stage": "stream_probe",
-      "retry_reason": "blocked"
-    },
-    {
-      "id": "TVCamara.br@SD",
-      "name": "TV Camara (Brazil) (1080p)",
-      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Legislative",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
@@ -849,36 +1779,6 @@
       "source": "iptv-org",
       "format": "",
       "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVZoom.br@SD",
-      "name": "TV Zoom (720p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Entertainment;News",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVEBahia.br@SD",
-      "name": "TVE Bahia (1080p)",
-      "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Undefined",
-      "retry_stage": "stream_probe",
-      "retry_reason": "unavailable"
-    },
-    {
-      "id": "TVERS.br@SD",
-      "name": "TVE RS (1080p)",
-      "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
-      "source": "iptv-org",
-      "format": "",
-      "category": "Culture;Education",
       "retry_stage": "stream_probe",
       "retry_reason": "unavailable"
     },
