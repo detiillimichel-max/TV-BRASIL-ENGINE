@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T14:18:56.238411+00:00",
-  "total_collected": 357,
-  "total_unique": 357,
+  "updated_at": "2026-12-30T13:28:14.525996+00:00",
+  "total_collected": 359,
+  "total_unique": 359,
   "sources": [
     {
       "source": "iptv-org",
       "status": "success",
-      "channels": 357
+      "channels": 359
     }
   ]
 }
