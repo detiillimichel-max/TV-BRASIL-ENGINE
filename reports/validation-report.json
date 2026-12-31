@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T13:29:54.247755+00:00",
-  "total_tested": 359,
-  "total_media_detected": 182,
+  "updated_at": "2026-12-31T13:44:38.215393+00:00",
+  "total_tested": 361,
+  "total_media_detected": 187,
   "results": {
-    "media_detected": 182,
-    "unavailable": 65,
-    "blocked": 109,
+    "media_detected": 187,
+    "unavailable": 60,
+    "blocked": 111,
     "unknown": 3
   },
   "channels": [
@@ -209,24 +209,24 @@
     },
     {
       "id": "BandSports.br@SD",
-      "name": "Band Sports (1080p)",
+      "name": "Band Sports (720p)",
       "logo": "https://i.imgur.com/EuPvzJe.png",
       "category": "Sports",
       "source": "iptv-org",
-      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "BandNews.br@SD",
-      "name": "BandNews (1080p)",
+      "name": "BandNews (720p)",
       "logo": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
       "category": "News",
       "source": "iptv-org",
-      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
+      "url": "http://45.177.114.115/BAND_NEWS/index.m3u8",
+      "validation": "unavailable",
+      "http_status": null,
       "format": null
     },
     {
@@ -248,7 +248,7 @@
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8",
       "validation": "media_detected",
-      "http_status": 200,
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -313,9 +313,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
+      "validation": "unavailable",
+      "http_status": 404,
+      "format": null
     },
     {
       "id": "Canal38.br@SD",
@@ -742,9 +742,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8",
-      "validation": "blocked",
-      "http_status": 429,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "DiscoveryKidsLatinAmerica.us@Brazil",
@@ -755,6 +755,28 @@
       "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "DiscoveryScienceLatinAmerica.us@Brazil",
+      "name": "Discovery Science Latin America Brazil (720p)",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Science_Channel_logo.svg/1920px-Science_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "category": "Science",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "DiscoveryTurboLatinAmerica.us@Brazil",
+      "name": "Discovery Turbo Latin America Brazil (720p)",
+      "logo": "https://i.imgur.com/1pQPxu3.png",
+      "category": "Auto",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -1204,9 +1226,9 @@
       "category": "Classic",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8",
-      "validation": "blocked",
-      "http_status": 429,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "MasterChef.us@Brazil",
@@ -1215,9 +1237,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8",
-      "validation": "blocked",
-      "http_status": 429,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "MBCBrasilTV.br@SD",
@@ -1270,9 +1292,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVBiggestPop.us@BR",
@@ -1281,9 +1303,9 @@
       "category": "Music",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVCatfish.us@BR",
@@ -1292,9 +1314,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVClassic.us@BR",
@@ -1303,9 +1325,9 @@
       "category": "Music",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVComoEx.us@BR",
@@ -1314,9 +1336,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVDating.us@BR",
@@ -1325,9 +1347,9 @@
       "category": "Series",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVDrag.us@BR",
@@ -1336,9 +1358,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "MTVJovenseMaes.us@BR",
@@ -2799,9 +2821,9 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TCMLatinAmerica.us@Brazil",
@@ -2832,9 +2854,9 @@
       "category": "Movies",
       "source": "iptv-org",
       "url": "http://46.151.196.223:14326",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "mpegts"
     },
     {
       "id": "TelecineCult.br@SD",
@@ -2997,9 +3019,9 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
+      "validation": "blocked",
+      "http_status": 429,
+      "format": null
     },
     {
       "id": "TV3Curitiba.br@SD",
@@ -3140,9 +3162,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "blocked",
-      "http_status": 403,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVBRICSPortuguese.br@SD",
@@ -3470,9 +3492,9 @@
       "category": "Religious",
       "source": "iptv-org",
       "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
     },
     {
       "id": "TVMackenzie.br@SD",
@@ -3492,9 +3514,9 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVManaBrasil.pt@SD",
@@ -3701,9 +3723,9 @@
       "category": "Entertainment",
       "source": "iptv-org",
       "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": 404,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVVilaReal.br@SD",
@@ -3756,9 +3778,9 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVERS.br@SD",
@@ -3767,9 +3789,9 @@
       "category": "Culture;Education",
       "source": "iptv-org",
       "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
-      "validation": "unavailable",
-      "http_status": null,
-      "format": null
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVideoNews.br@SD",

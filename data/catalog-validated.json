@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T13:29:54.247755+00:00",
-  "total_channels": 182,
+  "updated_at": "2026-12-31T13:44:38.215393+00:00",
+  "total_channels": 187,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -146,6 +146,17 @@
       "format": "hls"
     },
     {
+      "id": "BandSports.br@SD",
+      "name": "Band Sports (720p)",
+      "logo": "https://i.imgur.com/EuPvzJe.png",
+      "category": "Sports",
+      "source": "iptv-org",
+      "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "BemMaisTV.br@HD",
       "name": "Bem Mais TV (1080p)",
       "logo": "https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg",
@@ -164,7 +175,7 @@
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8",
       "validation": "media_detected",
-      "http_status": 200,
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -198,17 +209,6 @@
       "url": "https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8",
       "validation": "media_detected",
       "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "Canal25Jundiai.br@SD",
-      "name": "Canal 25 Jundiai (404p) [Not 24/7]",
-      "logo": "https://i.imgur.com/7igGMwH.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
       "format": "hls"
     },
     {
@@ -531,6 +531,17 @@
       "format": "hls"
     },
     {
+      "id": "DiffrentStrokesArnold.us@Brazil",
+      "name": "Diff'rent Strokes Arnold",
+      "logo": "https://i.imgur.com/jkmouY3.png",
+      "category": "Series",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "DiscoveryKidsLatinAmerica.us@Brazil",
       "name": "Discovery Kids Latin America Brazil (720p)",
       "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
@@ -539,6 +550,28 @@
       "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "DiscoveryScienceLatinAmerica.us@Brazil",
+      "name": "Discovery Science Latin America Brazil (720p)",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Science_Channel_logo.svg/1920px-Science_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "category": "Science",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "DiscoveryTurboLatinAmerica.us@Brazil",
+      "name": "Discovery Turbo Latin America Brazil (720p)",
+      "logo": "https://i.imgur.com/1pQPxu3.png",
+      "category": "Auto",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -784,89 +817,34 @@
       "format": "hls"
     },
     {
+      "id": "MacGyver.us@BR",
+      "name": "MacGyver",
+      "logo": "https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png",
+      "category": "Classic",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "MasterChef.us@Brazil",
+      "name": "MasterChef",
+      "logo": "https://i.imgur.com/lOuySbz.png",
+      "category": "Series",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "MBCBrasilTV.br@SD",
       "name": "MBC Brasil TV",
       "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png",
       "category": "General",
       "source": "iptv-org",
       "url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVAreyoutheOne.us@BR",
-      "name": "MTV Are you the One?",
-      "logo": "https://images.pluto.tv/channels/5f6108d8cc331900075e98e4/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVBiggestPop.us@BR",
-      "name": "MTV Biggest Pop BR (1080p)",
-      "logo": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png",
-      "category": "Music",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVCatfish.us@BR",
-      "name": "MTV Catfish BR (720p)",
-      "logo": "https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVClassic.us@BR",
-      "name": "MTV Classic BR (720p)",
-      "logo": "https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png",
-      "category": "Music",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVComoEx.us@BR",
-      "name": "MTV Com o Ex",
-      "logo": "https://images.pluto.tv/channels/61a528267e1b8b0007357920/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVDating.us@BR",
-      "name": "MTV Dating",
-      "logo": "https://images.pluto.tv/channels/6851bb3426beced4f2f67ee6/colorLogoPNG_1750686926779.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MTVDrag.us@BR",
-      "name": "MTV Drag",
-      "logo": "https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoPNG.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -1290,6 +1268,17 @@
       "format": "hls"
     },
     {
+      "id": "TCM10HD.br@SD",
+      "name": "TCM 10 HD (1080p)",
+      "logo": "https://i.imgur.com/aMuMVvB.png",
+      "category": "News",
+      "source": "iptv-org",
+      "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TCMLatinAmerica.us@Brazil",
       "name": "TCM Latin America Brazil (1306p)",
       "logo": "https://i.imgur.com/QpDkrmT.png",
@@ -1310,6 +1299,17 @@
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
+    },
+    {
+      "id": "TelecineAction.br@SD",
+      "name": "Telecine Action (1080p)",
+      "logo": "https://i.imgur.com/BHYWG0h.png",
+      "category": "Movies",
+      "source": "iptv-org",
+      "url": "http://46.151.196.223:14326",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "mpegts"
     },
     {
       "id": "TelecineCult.br@SD",
@@ -1422,17 +1422,6 @@
       "format": "hls"
     },
     {
-      "id": "TurmadaMonica.us@Brazil",
-      "name": "Turma da Monica (720p)",
-      "logo": "https://i.imgur.com/nrvPPrW.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "TVACritica.br@SD",
       "name": "TV A Critica (1080p)",
       "logo": "https://i.imgur.com/j51rBro.png",
@@ -1494,6 +1483,17 @@
       "category": "Undefined",
       "source": "iptv-org",
       "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVBrasilOeste.br@SD",
+      "name": "TV Brasil Oeste (720p)",
+      "logo": "https://i.imgur.com/noqGfuy.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -1697,6 +1697,28 @@
       "format": "hls"
     },
     {
+      "id": "TVMaanaim.br@SD",
+      "name": "TV Maanaim (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/PZhdHvf.png",
+      "category": "Religious",
+      "source": "iptv-org",
+      "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "TVMaisMarica.br@SD",
+      "name": "TV Mais Marica (1080p)",
+      "logo": "https://i.imgur.com/lgCRX7q.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TVManaBrasil.pt@SD",
       "name": "TV Mana Brasil (1080p)",
       "logo": "https://i.imgur.com/AFb712e.png",
@@ -1862,6 +1884,17 @@
       "format": "hls"
     },
     {
+      "id": "TVVicosa.br@SD",
+      "name": "TV Vicosa (480p)",
+      "logo": "https://i.imgur.com/TZF55f9.png",
+      "category": "Entertainment",
+      "source": "iptv-org",
+      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TVVilaReal.br@SD",
       "name": "TV Vila Real (720p)",
       "logo": "https://i.imgur.com/Z1uWe7g.png",
@@ -1901,6 +1934,28 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVEBahia.br@SD",
+      "name": "TVE Bahia (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "TVERS.br@SD",
+      "name": "TVE RS (1080p)",
+      "logo": "https://i.imgur.com/MQ6lJpS.png",
+      "category": "Culture;Education",
+      "source": "iptv-org",
+      "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"

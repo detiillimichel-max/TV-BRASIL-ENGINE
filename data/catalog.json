@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T13:28:14.525996+00:00",
-  "total_channels": 359,
+  "updated_at": "2026-12-31T13:43:07.498802+00:00",
+  "total_channels": 361,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -148,19 +148,19 @@
     },
     {
       "id": "BandSports.br@SD",
-      "name": "Band Sports (1080p)",
+      "name": "Band Sports (720p)",
       "logo": "https://i.imgur.com/EuPvzJe.png",
       "category": "Sports",
       "source": "iptv-org",
-      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8"
+      "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8"
     },
     {
       "id": "BandNews.br@SD",
-      "name": "BandNews (1080p)",
+      "name": "BandNews (720p)",
       "logo": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
       "category": "News",
       "source": "iptv-org",
-      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8"
+      "url": "http://45.177.114.115/BAND_NEWS/index.m3u8"
     },
     {
       "id": "BemMaisTV.br@HD",
@@ -545,6 +545,22 @@
       "category": "Kids",
       "source": "iptv-org",
       "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
+    },
+    {
+      "id": "DiscoveryScienceLatinAmerica.us@Brazil",
+      "name": "Discovery Science Latin America Brazil (720p)",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Science_Channel_logo.svg/1920px-Science_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "category": "Science",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8"
+    },
+    {
+      "id": "DiscoveryTurboLatinAmerica.us@Brazil",
+      "name": "Discovery Turbo Latin America Brazil (720p)",
+      "logo": "https://i.imgur.com/1pQPxu3.png",
+      "category": "Auto",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8"
     },
     {
       "id": "DiscoveryWorld.us@Brazil",
