@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T13:44:38.215393+00:00",
-  "total_channels": 187,
+  "updated_at": "2027-01-01T14:17:34.847919+00:00",
+  "total_channels": 186,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -175,7 +175,7 @@
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8",
       "validation": "media_detected",
-      "http_status": 206,
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -373,7 +373,7 @@
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8",
       "validation": "media_detected",
-      "http_status": 200,
+      "http_status": 206,
       "format": "hls"
     },
     {
@@ -517,28 +517,6 @@
       "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "DetetivesMedicos.us@BR",
-      "name": "Detetives Medicos",
-      "logo": "https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png",
-      "category": "Documentary",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "DiffrentStrokesArnold.us@Brazil",
-      "name": "Diff'rent Strokes Arnold",
-      "logo": "https://i.imgur.com/jkmouY3.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -740,6 +718,28 @@
       "format": "hls"
     },
     {
+      "id": "JornadanasEstrelasANovaGeracao.us@BR",
+      "name": "Jornada nas Estrelas: A Nova Geracao",
+      "logo": "https://images.pluto.tv/channels/69162ad79505d0f3b1ebf07d/colorLogoPNG_1766066212478.png",
+      "category": "Series",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "JornadanasEstrelasVoyager.us@BR",
+      "name": "Jornada nas Estrelas: Voyager",
+      "logo": "https://images.pluto.tv/channels/69162b1ef189e235142b17ab/colorLogoPNG_1766150123044.png",
+      "category": "Series",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "JovemPanNews.br@SD",
       "name": "Jovem Pan News (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png",
@@ -748,6 +748,17 @@
       "url": "http://186.219.52.187/jp_news/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "KenanKel.us@BR",
+      "name": "Kenan & Kel BR",
+      "logo": "https://images.pluto.tv/channels/5ffcc5130fd98c0007f2e216/colorLogoPNG.png",
+      "category": "Series",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -1367,17 +1378,6 @@
       "format": "hls"
     },
     {
-      "id": "TLCLatinAmerica.us@Brazil",
-      "name": "TLC Latin America Brazil (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
-      "category": "Lifestyle",
-      "source": "iptv-org",
-      "url": "http://79.127.238.228:14433",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "mpegts"
-    },
-    {
       "id": "TNTLatinAmerica.us@Brazil",
       "name": "TNT Latin America Brazil (720p) [Geo-blocked]",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
@@ -1413,10 +1413,21 @@
     {
       "id": "TraceBrazuca.fr@HD",
       "name": "Trace Brazuca HD (1080p)",
-      "logo": "https://i.imgur.com/DFBocPu.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG",
       "category": "Music",
       "source": "iptv-org",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "TurmadaMonica.us@Brazil",
+      "name": "Turma da Monica (720p)",
+      "logo": "https://i.imgur.com/nrvPPrW.png",
+      "category": "Kids",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -1494,28 +1505,6 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVBRICSPortuguese.br@SD",
-      "name": "TV BRICS Portuguese (1080p)",
-      "logo": "https://i.imgur.com/vLpm8tN.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVBrusque.br@SD",
-      "name": "TV Brusque (720p)",
-      "logo": "https://i.imgur.com/J2EAZPS.png",
-      "category": "News",
-      "source": "iptv-org",
-      "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
