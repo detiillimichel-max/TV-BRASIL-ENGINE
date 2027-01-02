@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T14:17:34.847919+00:00",
-  "total_channels": 186,
+  "updated_at": "2027-01-02T12:52:00.430913+00:00",
+  "total_channels": 177,
   "channels": [
     {
       "id": "PlusMaisUm.br@HD",
@@ -135,28 +135,6 @@
       "format": "hls"
     },
     {
-      "id": "AXN.br@SD",
-      "name": "AXN (Brazil) (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "http://170.83.16.50/AXN/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "BandSports.br@SD",
-      "name": "Band Sports (720p)",
-      "logo": "https://i.imgur.com/EuPvzJe.png",
-      "category": "Sports",
-      "source": "iptv-org",
-      "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "BemMaisTV.br@HD",
       "name": "Bem Mais TV (1080p)",
       "logo": "https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg",
@@ -223,14 +201,14 @@
       "format": "hls"
     },
     {
-      "id": "CanaldoBoi.br@SD",
-      "name": "Canal do Boi (720p)",
-      "logo": "https://i.imgur.com/pVM5MhS.png",
-      "category": "Undefined",
+      "id": "CanalEducacao.br@SD",
+      "name": "Canal Educacao (720p)",
+      "logo": "https://i.imgur.com/OOB7nrS.png",
+      "category": "Education",
       "source": "iptv-org",
-      "url": "http://170.83.16.50/CANAL_DO_BOI/index.m3u8",
+      "url": "https://canaleducacao-stream.ebc.com.br/index.m3u8",
       "validation": "media_detected",
-      "http_status": 206,
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -245,14 +223,14 @@
       "format": "hls"
     },
     {
-      "id": "CanalFutura.br@SD",
-      "name": "Canal Futura (720p)",
-      "logo": "https://i.imgur.com/LgynEBC.png",
-      "category": "Education",
+      "id": "CanalGov.br@SD",
+      "name": "Canal Gov (720p)",
+      "logo": "https://i.imgur.com/rHPY0Yv.png",
+      "category": "Legislative",
       "source": "iptv-org",
-      "url": "http://170.83.16.50/FUTURA/index.m3u8",
+      "url": "https://canalgov-stream.ebc.com.br/index.m3u8",
       "validation": "media_detected",
-      "http_status": 206,
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -373,17 +351,6 @@
       "source": "iptv-org",
       "url": "https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8",
       "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "CinturaoVerde.br@SD",
-      "name": "Cinturao Verde",
-      "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://play.redecinturaoverde.com.br/playlist.m3u8",
-      "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
     },
@@ -399,12 +366,23 @@
       "format": "hls"
     },
     {
+      "id": "CNNBrasil.br@SD",
+      "name": "CNN Brasil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png",
+      "category": "News",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "COMBrasil.br@SD",
-      "name": "COM Brasil (720p)",
+      "name": "COM Brasil (1080p) [Not 24/7]",
       "logo": "https://i.imgur.com/GrjGwKM.png",
       "category": "General",
       "source": "iptv-org",
-      "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8",
+      "url": "https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -575,6 +553,17 @@
       "format": "hls"
     },
     {
+      "id": "ElementalChannel.br@SD",
+      "name": "Elemental Channel",
+      "logo": "https://i.imgur.com/8upyApg.png",
+      "category": "Entertainment",
+      "source": "iptv-org",
+      "url": "https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "ElyTV.br@SD",
       "name": "ElyTV (360p)",
       "logo": "https://i.imgur.com/1eHNe91.png",
@@ -614,17 +603,6 @@
       "category": "Sports",
       "source": "iptv-org",
       "url": "https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "FishTV.br@SD",
-      "name": "Fish TV (720p)",
-      "logo": "https://www.fishtv.com/public/site/images/logos/fishtv.svg",
-      "category": "Outdoor",
-      "source": "iptv-org",
-      "url": "http://170.83.16.50/FISH_TV/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -718,28 +696,6 @@
       "format": "hls"
     },
     {
-      "id": "JornadanasEstrelasANovaGeracao.us@BR",
-      "name": "Jornada nas Estrelas: A Nova Geracao",
-      "logo": "https://images.pluto.tv/channels/69162ad79505d0f3b1ebf07d/colorLogoPNG_1766066212478.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "JornadanasEstrelasVoyager.us@BR",
-      "name": "Jornada nas Estrelas: Voyager",
-      "logo": "https://images.pluto.tv/channels/69162b1ef189e235142b17ab/colorLogoPNG_1766150123044.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
       "id": "JovemPanNews.br@SD",
       "name": "Jovem Pan News (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png",
@@ -748,17 +704,6 @@
       "url": "http://186.219.52.187/jp_news/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "KenanKel.us@BR",
-      "name": "Kenan & Kel BR",
-      "logo": "https://images.pluto.tv/channels/5ffcc5130fd98c0007f2e216/colorLogoPNG.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -806,17 +751,6 @@
       "format": "hls"
     },
     {
-      "id": "LifetimeLatinAmerica.us@Brazil",
-      "name": "Lifetime Latin America Brazil (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",
-      "category": "Entertainment",
-      "source": "iptv-org",
-      "url": "http://170.83.16.50/LIFETIME/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "Loading.br@SD",
       "name": "Loading (720p)",
       "logo": "https://i.imgur.com/R0aflu1.png",
@@ -825,39 +759,6 @@
       "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "MacGyver.us@BR",
-      "name": "MacGyver",
-      "logo": "https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png",
-      "category": "Classic",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MasterChef.us@Brazil",
-      "name": "MasterChef",
-      "logo": "https://i.imgur.com/lOuySbz.png",
-      "category": "Series",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "MBCBrasilTV.br@SD",
-      "name": "MBC Brasil TV",
-      "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
       "format": "hls"
     },
     {
@@ -949,6 +850,17 @@
       "format": "hls"
     },
     {
+      "id": "PlayTV.br@SD",
+      "name": "Play TV (Brazil) (720p)",
+      "logo": "https://i.imgur.com/Ikrj3lk.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://isaocorp.cloudecast.com/playtv/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "PlenaTV.br@SD",
       "name": "Plena TV (720p)",
       "logo": "https://i.imgur.com/lH4RT7b.png",
@@ -993,6 +905,17 @@
       "format": "hls"
     },
     {
+      "id": "Record.br@SD",
+      "name": "Record",
+      "logo": "https://i.imgur.com/sz9gTTr.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
       "id": "RecordTVInteriorSP.br@SD",
       "name": "RecordTV Interior SP",
       "logo": "https://i.imgur.com/VcHy0fu.png",
@@ -1032,6 +955,17 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
+      "id": "RedeCNTRiodeJaneiro.br@SD",
+      "name": "Rede CNT Rio de Janeiro (720p)",
+      "logo": "https://i.imgur.com/jcasAmw.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "http://186.219.52.187/cnt/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -1136,17 +1070,6 @@
       "format": "hls"
     },
     {
-      "id": "RedeTV.br@SD",
-      "name": "Rede TV! SD (720p)",
-      "logo": "https://i.imgur.com/ZJgD38F.png",
-      "category": "General",
-      "source": "iptv-org",
-      "url": "http://170.83.16.50/REDE_TV/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "RedeVida.br@SD",
       "name": "Rede Vida (720p)",
       "logo": "https://i.imgur.com/mP1qfp2.png",
@@ -1235,14 +1158,14 @@
       "format": "hls"
     },
     {
-      "id": "SonyChannel.br@SD",
-      "name": "Sony Channel (Brazil) (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
-      "category": "Entertainment",
+      "id": "SmithsonianChannelPlutoTV.us@BR",
+      "name": "Smithsonian Channel Pluto TV",
+      "logo": "https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png",
+      "category": "Documentary",
       "source": "iptv-org",
-      "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
+      "url": "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8",
       "validation": "media_detected",
-      "http_status": 206,
+      "http_status": 200,
       "format": "hls"
     },
     {
@@ -1252,6 +1175,61 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "SouthParkColecaoCartman.us@BR",
+      "name": "South Park: Colecao Cartman",
+      "logo": "https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoPNG.png",
+      "category": "Animation;Comedy",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "SouthParkColecaoKenny.us@BR",
+      "name": "South Park: Colecao Kenny",
+      "logo": "https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoPNG.png",
+      "category": "Animation;Comedy",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "SouthParkColecaoKyle.us@BR",
+      "name": "South Park: Colecao Kyle",
+      "logo": "https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoPNG.png",
+      "category": "Animation;Comedy",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "SouthParkColecaoStan.us@BR",
+      "name": "South Park: Colecao Stan",
+      "logo": "https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoPNG.png",
+      "category": "Animation;Comedy",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "StarTrek.us@BR",
+      "name": "Star Trek",
+      "logo": "https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png",
+      "category": "Series",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -1274,6 +1252,17 @@
       "category": "Culture;News",
       "source": "iptv-org",
       "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "hls"
+    },
+    {
+      "id": "TastemadeBrasil.us@Brazil",
+      "name": "Tastemade Brasil (720p)",
+      "logo": "https://i.imgur.com/FPy4zF4.png",
+      "category": "Cooking",
+      "source": "iptv-org",
+      "url": "https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -1323,50 +1312,6 @@
       "format": "mpegts"
     },
     {
-      "id": "TelecineCult.br@SD",
-      "name": "Telecine Cult",
-      "logo": "https://i.imgur.com/6GuHXnr.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "http://45.185.15.154:9080/stream/64/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TelecineFun.br@SD",
-      "name": "Telecine Fun",
-      "logo": "https://i.imgur.com/MO2Ynki.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "http://45.185.15.154:9080/stream/63/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TelecinePremium.br@SD",
-      "name": "Telecine Premium",
-      "logo": "https://i.imgur.com/uVFgIr8.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "http://45.185.15.154:9080/stream/28/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TelecineTouch.br@SD",
-      "name": "Telecine Touch",
-      "logo": "https://i.imgur.com/Nky0hRo.png",
-      "category": "Movies",
-      "source": "iptv-org",
-      "url": "http://45.185.15.154:9080/stream/29/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TimesBrasil.br@SD",
       "name": "Times Brasil (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
@@ -1376,6 +1321,17 @@
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
+    },
+    {
+      "id": "TLCLatinAmerica.us@Brazil",
+      "name": "TLC Latin America Brazil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+      "category": "Lifestyle",
+      "source": "iptv-org",
+      "url": "http://79.127.238.228:14433",
+      "validation": "media_detected",
+      "http_status": 200,
+      "format": "mpegts"
     },
     {
       "id": "TNTLatinAmerica.us@Brazil",
@@ -1400,34 +1356,12 @@
       "format": "hls"
     },
     {
-      "id": "Tooncast.us@Brazil",
-      "name": "Tooncast Brazil (720p)",
-      "logo": "https://i.imgur.com/3yXRbQy.png",
-      "category": "Animation;Kids",
-      "source": "iptv-org",
-      "url": "http://170.83.16.50/TOONCAST/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TraceBrazuca.fr@HD",
       "name": "Trace Brazuca HD (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG",
       "category": "Music",
       "source": "iptv-org",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "TurmadaMonica.us@Brazil",
-      "name": "Turma da Monica (720p)",
-      "logo": "https://i.imgur.com/nrvPPrW.png",
-      "category": "Kids",
-      "source": "iptv-org",
-      "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8",
       "validation": "media_detected",
       "http_status": 200,
       "format": "hls"
@@ -1488,12 +1422,12 @@
       "format": "hls"
     },
     {
-      "id": "TVBahia.br@HD",
-      "name": "TV Bahia (1080i)",
-      "logo": "https://i.imgur.com/sJOrvHg.png",
+      "id": "TVBrasil.br@SD",
+      "name": "TV Brasil (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png",
       "category": "Undefined",
       "source": "iptv-org",
-      "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
+      "url": "http://186.219.52.187/tv_brasil/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -1510,6 +1444,17 @@
       "format": "hls"
     },
     {
+      "id": "TVBRICSPortuguese.br@SD",
+      "name": "TV BRICS Portuguese (1080p)",
+      "logo": "https://i.imgur.com/vLpm8tN.png",
+      "category": "General",
+      "source": "iptv-org",
+      "url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TVCamara.br@SD",
       "name": "TV Camara (Brazil) (1080p)",
       "logo": "https://i.imgur.com/Sdou1Ab.png",
@@ -1518,17 +1463,6 @@
       "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
       "validation": "media_detected",
       "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "TVCancaoNova.br@SD",
-      "name": "TV Cancao Nova (720p)",
-      "logo": "https://i.imgur.com/OaM9hkH.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "http://170.83.16.50/CANCAO_NOVA/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
       "format": "hls"
     },
     {
@@ -1598,17 +1532,6 @@
       "format": "hls"
     },
     {
-      "id": "TVEvangelizar.br@SD",
-      "name": "TV Evangelizar (720p)",
-      "logo": "https://i.imgur.com/IrYR7Kp.png",
-      "category": "Religious",
-      "source": "iptv-org",
-      "url": "http://170.83.16.50/TV_EVANGELIZAR/index.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
       "id": "TVGazeta.br@SD",
       "name": "TV Gazeta (720p)",
       "logo": "https://i.imgur.com/0sksWse.png",
@@ -1629,6 +1552,17 @@
       "validation": "media_detected",
       "http_status": 200,
       "format": "mpegts"
+    },
+    {
+      "id": "TVGloboSaoPaulo.br@SD",
+      "name": "TV Globo Sao Paulo (720p)",
+      "logo": "https://i.imgur.com/OoSUg78.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
     },
     {
       "id": "TVGRANDENATALHDTVBRASIL.br@SD",
@@ -1659,17 +1593,6 @@
       "category": "General",
       "source": "iptv-org",
       "url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVJustica.br@SD",
-      "name": "TV Justica (720p)",
-      "logo": "https://i.imgur.com/rOQKiMO.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -1807,23 +1730,23 @@
       "format": "hls"
     },
     {
+      "id": "TVRaTimBum.br@SD",
+      "name": "TV Ra Tim Bum (720p)",
+      "logo": "https://i.imgur.com/JIQwz0w.png",
+      "category": "Undefined",
+      "source": "iptv-org",
+      "url": "http://186.219.52.187/ratimbum/index.m3u8",
+      "validation": "media_detected",
+      "http_status": 206,
+      "format": "hls"
+    },
+    {
       "id": "TVSaoRaimundo.br@SD",
       "name": "TV Sao Raimundo (268p)",
       "logo": "https://i.imgur.com/f34CQIG.png",
       "category": "General",
       "source": "iptv-org",
       "url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "TVSenado.br@SD",
-      "name": "TV Senado (Brazil) (720p)",
-      "logo": "https://i.imgur.com/duy6waL.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "http://170.83.16.50/TV_SENADO/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
@@ -1848,17 +1771,6 @@
       "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8",
       "validation": "media_detected",
       "http_status": 200,
-      "format": "hls"
-    },
-    {
-      "id": "TVUFOP.br@HD",
-      "name": "TV UFOP (1080p)",
-      "logo": "https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",
-      "category": "Culture;Education;Public",
-      "source": "iptv-org",
-      "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
       "format": "hls"
     },
     {
@@ -2022,17 +1934,6 @@
       "category": "News",
       "source": "iptv-org",
       "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
-      "validation": "media_detected",
-      "http_status": 206,
-      "format": "hls"
-    },
-    {
-      "id": "WooHoo.br@SD",
-      "name": "WooHoo (720p)",
-      "logo": "https://i.imgur.com/me622pa.png",
-      "category": "Undefined",
-      "source": "iptv-org",
-      "url": "http://170.83.16.50/WOOHOO/index.m3u8",
       "validation": "media_detected",
       "http_status": 206,
       "format": "hls"
